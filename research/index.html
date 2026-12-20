@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research · LATTIVANE</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090c11;color:#eff4fa;font:16px/1.5 system-ui,sans-serif;--mint:#76f6d2;--line:#27313c}
+main{width:min(1120px,92%);margin:auto;padding-bottom:64px}header,.row,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{padding:24px 0;border-bottom:1px solid var(--line)}header a:first-child{margin-right:auto;letter-spacing:3px;color:white;font-weight:800}
+a{color:var(--mint);text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}h1{font-size:clamp(34px,5vw,62px);letter-spacing:-.05em;line-height:1.04;margin:16px 0}h2{letter-spacing:-.03em;margin:0 0 12px;font-size:25px}p,small,summary{color:#afbecf}small{font:13px/1.5 monospace}article,section{border:1px solid var(--line);border-radius:18px;padding:clamp(15px,2.4vw,30px);background:#10151d;margin-top:18px}article{padding:16px;margin:0;min-width:0}section{scroll-margin:12px}nav{margin:26px 0;gap:10px 20px;font-size:14px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.big{font-size:clamp(26px,4vw,43px);font-weight:550;letter-spacing:-.05em;display:block}.mint{color:var(--mint)}input,select,button,.action{font:inherit;border:1px solid #394758;border-radius:10px;background:#171f2b;color:white;padding:10px 14px;max-width:100%}button,summary{cursor:pointer}.action,button:hover,button[aria-pressed=true]{color:#091214;background:var(--mint)}input{flex:1;min-width:155px}details{border-top:1px solid var(--line);padding:14px 0}summary b{color:white}details a{display:block;margin:10px 0;font-size:14px}details a.action{display:inline-block}#plot{display:flex;gap:5px;align-items:end;margin:28px 0 18px}#plot button{position:relative;flex:1;min-width:0;border:0;padding:0;background:none;color:white;font:12px monospace}#plot i{display:block;background:linear-gradient(#73a5ec,#213553);margin:7px auto;border-radius:5px 5px 0 0;width:85%}#plot button[aria-pressed=true] i,#plot button:hover i{background:linear-gradient(var(--mint),#215454)}#plot span{color:#b3c2d7}#diff{max-height:240px;overflow:auto}#diff div{border-top:1px solid var(--line);padding:8px 0}#diff b{display:inline-block;min-width:80px}pre{overflow:auto;background:#080b10;padding:15px;border-radius:10px;color:#c5dafa}#api a{display:inline-block;margin:6px 16px 6px 0}.eyebrow{display:block;color:var(--mint);margin-top:42px}
+@media(max-width:720px){.grid{grid-template-columns:1fr 1fr}#plot{gap:2px}#plot button{font-size:10px}#plot span{writing-mode:vertical-rl}header{font-size:14px}.row>*{font-size:14px}#diff b{min-width:60px}}
+</style>
+<main id="root">LATTIVANE · …</main>
+<script>
+const $=id=>document.getElementById(id),ru=new URLSearchParams(location.search).get('lang')==='ru',t=(en,r)=>ru?r:en
+document.documentElement.lang=t('en','ru')
+const repo='https://github.com/Lattivane/quantum-intelligence',base=document.querySelector('meta[name=feed]')?.content||'../data/'
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const stage=s=>s===null||s===''?t('Unclassified','Нет оценки'):[t('No initiative documented','Нет данных об инициативе'),t('Proposal','План'),t('Test deployment','Тестовая сеть'),t('Mainnet option','Опция в основной сети'),t('Default','По умолчанию')][Number(s)]
+async function get(name){
+ const response=await fetch(base+name,{cache:'no-cache'})
+ if(!response.ok)throw Error(name)
+ return response.json()
+}
+async function init(){
+ const [data,doc,cat]=await Promise.all(['research.json','networks.json','catalog.json'].map(get))
+ const rows=doc.networks,m=data.snapshot,q=data.quality,series=cat.archive.concat(cat.snapshots)
+ const same=a=>Object.keys(m).every(k=>m[k]===a[k])
+ const pending=rows.filter(r=>r.stage===null),refs=rows.flatMap(r=>r.sources)
+ const tests=[
+ [t('Snapshot dates and totals','Даты и итоги'),[doc,cat,data].every(o=>o.schema===1)&&same(doc.snapshot)&&same(series.at(-1))],
+ [t('Unique tickers','Уникальные тикеры'),rows.length===m.total&&new Set(rows.map(r=>r.ticker)).size===m.total&&q.records===m.total],
+ [t('Stages and mainnet count','Этапы и основная сеть'),rows.every(r=>[null,0,1,2,3,4].includes(r.stage))&&rows.length-pending.length===m.classified&&rows.filter(r=>r.stage>=3).length===m.mainnet&&Math.round(1000*m.mainnet/m.classified)/10===m.percent],
+ [t('Review queue','Очередь проверки'),rows.every(r=>!!r.question===(r.stage===null))&&pending.length===q.questions&&JSON.stringify(pending.map(r=>r.ticker))===JSON.stringify(data.open_tickers)],
+ [t('HTTPS references','Ссылки HTTPS'),refs.every(u=>{const a=new URL(u);return a.protocol==='https:'&&!a.username&&!a.password})&&refs.length===q.references&&new Set(refs).size===q.unique_urls&&new Set(refs.map(u=>new URL(u).hostname)).size===q.domains&&rows.filter(r=>r.sources.length).length===q.with_sources],
+ [t('Release sequence','Порядок версий'),data.transitions.length===series.length-1&&data.transitions.every((v,i)=>[v.from,v.to].every((id,j)=>{const a=series[i+j];return id===a.reviewed+(a.version?'@'+a.version:'')}))]
+ ]
+ const bad=tests.filter(x=>!x[1])
+ if(bad.length)throw Error(bad.map(x=>x[0]).join(', '))
+ const cards=items=>'<div class="grid">'+items.map(([a,b])=>`<article><small>${a}</small><span class="big">${b}</span></article>`).join('')+'</div>'
+ const names=[t('History','История'),t('Evidence','Источники'),t('Data quality','Качество данных'),'API',t('Open research','Участие')]
+ $('root').innerHTML=`<header><a href="https://lattivane.com/${ru?'ru.html':''}">◈ LATTIVANE</a><a href="${repo}">GitHub ↗</a><a href="?lang=${t('ru','en')}">${t('RU','EN')}</a></header>
+ <small class="eyebrow">${t('RESEARCH SNAPSHOT','ДАТА ОБЗОРА')}　/　${m.reviewed}</small>
+ <h1>${t('Research dashboard','Панель исследований')}</h1>
+ <p>${t('Track documented changes in transaction authorization. Each release reflects the evidence available at review.','Здесь показано, как менялись сведения о подписи транзакций. Каждый выпуск отражает данные на дату проверки.')}</p>
+ <nav>${['history','evidence','quality','api','open'].map((k,i)=>`<a href="#${k}">${names[i]} ↓</a>`).join('')}</nav>
+ ${cards([[t('Tracked','Всего сетей'),m.total],[t('Classified','Изучено'),m.classified],[t('Open questions','Открытых вопросов'),q.questions],[t('Mainnet','Основная сеть'),m.mainnet+' / '+m.classified]])}
+ <section id="history"><h2>${t('Classified networks by release','Число изученных сетей по версиям')}</h2>
+ <p>${t('Select a bar to see changes since the previous release. The horizontal axis follows publication order.','Выберите столбец для сравнения с предыдущей версией. Выпуски расположены в порядке публикации.')}</p>
+ <div id="plot"></div><div id="summary" aria-live="polite"></div><div id="diff"></div></section>
+ <section id="evidence"><h2>${names[1]}</h2><p>${t('Search network names, tickers or source domains. Open a row to inspect references.','Поиск по названию сети, тикеру или домену. Раскройте строку для просмотра ссылок.')}</p>
+ <div class="row"><input type="search" id="search" aria-label="${t('Search','Поиск')}" placeholder="BTC, Ethereum, github.com"><select id="filter" aria-label="${t('Stage','Этап')}"><option value="all">${t('All stages','Все этапы')}</option>${[null,0,1,2,3,4].map(v=>`<option value="${v}">${stage(v)}</option>`).join('')}</select></div>
+ <p id="count" aria-live="polite"></p><div id="list"></div><div class="row"><button id="prev" aria-label="${t('Previous','Назад')}">←</button><small id="page"></small><button id="next" aria-label="${t('Next','Вперёд')}">→</button></div></section>
+ <section id="quality"><h2>${names[2]} · <span class="mint">${tests.length}/${tests.length}</span></h2>
+ ${cards([[t('References','Упоминания'),q.references],[t('Distinct URLs','Уникальные URL'),q.unique_urls],[t('Domains','Домены'),q.domains],[t('With sources','С источниками'),q.with_sources]])}
+ <p>${tests.map(([label])=>'✓ '+label).join('　')}</p><small>${t('Rechecked on page load. URL format does not confirm availability, evidence quality or network security.','Проверки выполняются при загрузке. Формат URL не подтверждает доступность страницы, качество доказательств или безопасность сети.')}</small></section>
+ <section id="api"><h2>Research API · v1</h2><p>${t('Static JSON and CSV files. Open an endpoint or try this Python example.','Откройте статические данные JSON и CSV или попробуйте пример на Python.')}</p>
+ ${['research.json','networks.json','catalog.json','sources.csv','history.csv'].map(f=>`<a href="${base+f}">${f} ↗</a>`).join('')}
+ <pre>import json
+from urllib.request import urlopen
+url = "https://lattivane.com/api/research/v1/research.json"
+with urlopen(url, timeout=15) as response:
+    print(json.load(response)["open_tickers"])</pre><a href="${repo}/blob/main/RESEARCH.md">${t('API guide','Документация API')} ↗</a></section>
+ <section id="open"><h2>${names[4]}</h2><p>${t('Pick an open question, read the sources and prepare a public GitHub issue. Include a dated primary source, deployment scope and uncertainties. Never include secrets. You review and submit the draft yourself.','Выберите вопрос, изучите источники и подготовьте публичное предложение на GitHub. Укажите дату и раздел первоисточника, условия внедрения и спорные моменты. Не публикуйте секретные данные. Черновик отправляется только вами.')}</p>
+ <div class="row"><button id="queue">${t('Review open questions','Открыть вопросы')} · ${q.questions}</button><a href="${repo}/blob/main/CONTRIBUTING.md">${t('Contributor guide','Как участвовать')} ↗</a></div></section>`
+ const events={added:t('Added','Добавлена'),removed:t('Removed','Исключена'),reopened:t('Reopened','Повторная проверка'),classified:t('Classified','Оценена'),revised:t('Revised','Пересмотр')}
+ const val=v=>v===null?'—':stage(v)
+ function show(i){
+  const s=series[i],changes=data.transitions[i-1]?.changes||[]
+  Array.from($('plot').children).forEach((el,k)=>el.setAttribute('aria-pressed',String(k===i)))
+  $('summary').innerHTML=`<small>${s.reviewed} · ${s.version||t('Snapshot','Срез')}</small><p>${t('Classified','Изучено')} ${s.classified}/${s.total}　·　${t('Mainnet','Основная сеть')} ${s.mainnet}/${s.classified} (${s.classified?(100*s.mainnet/s.classified).toFixed(1)+'%':'—'})　·　${i?t('Changes','Изменений')+' '+changes.length:t('Baseline','Первый выпуск')}</p>`
+  $('diff').innerHTML=changes.map(c=>`<div><b>${esc(c.ticker)}</b> ${events[c.event]} · ${val(c.before)} → ${val(c.after)}</div>`).join('')
+ }
+ const max=Math.max(...series.map(s=>s.classified),1)
+ series.forEach((s,i)=>{
+  const el=document.createElement('button'),label=s.version||s.reviewed.slice(5)
+  el.innerHTML=`${s.classified}<i style="height:${Math.max(3,140*s.classified/max)}px"></i><span>${label}</span>`
+  el.onclick=()=>show(i);$('plot').append(el)
+ })
+ show(series.length-1)
+ let page=0,questions={}
+ if(ru&&document.querySelector('meta[name=feed]')){
+  try{
+   const r=await fetch('/checks52.txt')
+   if(r.ok)for(const line of (await r.text()).trim().split('\n')){
+    const [key,en,local]=line.split('|')
+    if(rows.some(x=>x.ticker===key&&x.question===en))questions[key]=local
+   }
+  }catch{}
+ }
+ function draw(n=0){
+  const term=$('search').value.trim().toLowerCase(),f=$('filter').value
+  const hits=rows.filter(r=>(f==='all'||String(r.stage)===f)&&[r.network,r.ticker,...r.sources].some(v=>v.toLowerCase().includes(term)))
+  const pages=Math.ceil(hits.length/8)
+  page=Math.max(0,Math.min(n,pages-1))
+  $('count').textContent=t('Networks','Сетей')+' · '+hits.length
+  $('list').innerHTML=hits.slice(page*8,page*8+8).map(r=>{
+   const issue=new URL(repo+'/issues/new')
+   issue.searchParams.set('title','[Evidence] '+r.ticker+' · '+m.reviewed)
+   issue.searchParams.set('body',`**Network** ${r.network} (${r.ticker}) · ${m.reviewed}
+**Current stage** ${r.stage??'unclassified'}
+${r.question||''}
+
+**Proposed change**
+
+**Primary source URL, date, version and section**
+
+**What can a user do today?** Describe wallet or script requirements, optional or default support.
+
+**Uncertainty, conflicting evidence or affiliation**
+
+Public issue. Do not include private information. Use SECURITY.md for security reports.`)
+   return `<details><summary><b>${esc(r.ticker)} · ${esc(r.network)}</b>　${stage(r.stage)} · ${r.sources.length} ↗</summary>
+   <p>${esc(questions[r.ticker]||r.question||'')}</p>
+   ${r.sources.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u)} ↗</a>`).join('')}
+   <a class="action" href="${esc(issue.href)}" target="_blank" rel="noopener">${t('Draft a public GitHub issue','Создать публичный черновик на GitHub')} ↗</a></details>`
+  }).join('')||t('No matches. Try another ticker or stage.','Совпадений нет. Измените запрос или этап.')
+  $('page').textContent=(pages?page+1:0)+' / '+pages
+  $('prev').disabled=!page;$('next').disabled=page+1>=pages
+ }
+ $('prev').onclick=()=>draw(page-1);$('next').onclick=()=>draw(page+1)
+ $('search').oninput=$('filter').onchange=()=>draw()
+ $('queue').onclick=()=>{$('search').value='';$('filter').value='null';draw();$('evidence').scrollIntoView();$('search').focus({preventScroll:true})}
+ draw()
+ if(location.hash)$(location.hash.slice(1))?.scrollIntoView()
+}
+init().catch(e=>{$('root').textContent=t('Research data unavailable or inconsistent. Check the files on GitHub. ','Данные недоступны или не согласованы. Проверьте файлы на GitHub. ')+e.message;$('root').append(Object.assign(document.createElement('a'),{href:repo+'/tree/main/data',textContent:' GitHub ↗'}))})
+</script></html>
