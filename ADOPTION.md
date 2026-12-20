@@ -4,7 +4,7 @@
 
 ## Coverage and provenance
 
-The original 100 records keep their dated stages. A second collection contains 50 candidates from [Cosmos Chain Registry](https://github.com/cosmos/chain-registry). Their IDs, chain metadata blob SHA, first listed asset symbol and directory links are in plus/registry.json. The symbol is a display hint and may not be the native token. Use slug or chain ID for identity. Registry metadata, repositories and explorers do not establish deployment or continued operation. None of these candidates affect the market index. The sphere shows the original sample, with illustrative positions unrelated to geography or connections.
+The original 100 records keep their dated stages. The 150 directory candidates include 100 EVM records from [the cross-referenced registry](authority/evm.json) and 50 candidates from [Cosmos Chain Registry](https://github.com/cosmos/chain-registry). Their IDs, chain metadata blob SHA, first listed asset symbol and directory links are in plus/registry.json. The symbol is a display hint and may not be the native token. Use slug or chain ID for identity. Registry metadata, repositories and explorers do not establish deployment or continued operation. None of these candidates affect the market index. The sphere shows the original sample, with illustrative positions unrelated to geography or connections.
 
 The December source log samples the first URL per open question. Keyword matches in excerpts are leads for human review. Access failures are inconclusive. The [interim digest](https://lattivane.com/plus/monthly.md) is tied to these dates. The browser flags a 30-day-old dataset. A monthly review in chat is separate from site publication. Confirm new evidence before changing a label.
 
@@ -48,3 +48,9 @@ First contribution tasks using [the template](.github/ISSUE_TEMPLATE/starter.md)
 - Verify a registry chain ID against project documentation before proposing inclusion.
 
 Next priorities are manual evidence review, accessibility feedback and schema stability. Keep credentials, private information and security reports out of issues.
+
+## Shared comparisons
+
+[Open three records](https://lattivane.com/plus/index.html?lang=en&compare=btc,eth,eip155-2741#terminal). A comparison URL carries one to ten unique slugs and the interface language. It opens the current publication. It does not contain favorites or overwrite the personal comparison. Anyone with the URL can see the chosen identifiers.
+
+Use directory(feed).byPassport('LV-EIP155-2741') for precise lookup. Symbols can repeat. The feed includes passport_id on every record. Only the indexed sample contributes to the sphere and percentage. Rebuild the passport site after the terminal with python3 tools/authority.py bundle.

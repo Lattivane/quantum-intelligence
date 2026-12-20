@@ -25,9 +25,9 @@ def write(p,s):
 def records(feed):
     labels=load(SRC/'copy.json')['en']
     entries=feed['records'].copy()
-    for a in load(SRC/'evm.json'):
-        entries.append(dict(network=a['name'],ticker=a['symbol'],slug='eip155-'+str(a['id']),chain='eip155:'+str(a['id']),
-                            stage=None,candidate=True,sources=[a['ref'],a['directory'],*a['links']],timeline=[]))
+    expected={'eip155-'+str(x['id']) for x in load(SRC/'evm.json')}
+    if expected!={x['slug'] for x in entries if x['slug'].startswith('eip155-')}:
+        raise ValueError('Rebuild with tools/adoption.py before generating passports')
     ids=set()
     for a in entries:
         slug=a['slug']
@@ -80,9 +80,11 @@ def profile(out,r,lang,l):
     refs=''.join(f'<p><a href="{h(u)}" rel="noreferrer">{h(u)} ↗</a></p>' for u in r['sources'])
     note=l[18] if r['candidate'] else l[4]
     detail=h(r['chain'] or r['symbol'])
+    terminal='ru' if lang=='ru' else 'en'
+    compare='Сравнить в терминале' if lang=='ru' else 'Terminal Pro'
     body=f'''<header class="hero"><div><small>QUANTUM PASSPORT　 /　 {r['id']}</small><h1>{name}</h1>
 <p>{l[0]} · {detail}<br>{l[9]} · {r['date']}</p><h2>{state}</h2><p>{note}</p>
-<div class="line"><a class="cta" href="../files/{slug}.pdf" download>{l[10]} ↓</a><a href="../files/{slug}.json">JSON</a></div></div>
+<div class="line"><a class="cta" href="../files/{slug}.pdf" download>{l[10]} ↓</a><a href="../files/{slug}.json">JSON</a><a href="/plus/index.html?lang={terminal}&amp;compare={slug}#terminal">{compare} ↗</a></div></div>
 <aside><a href="../files/{slug}.svg">{qr}</a><p>{l[21]}</p></aside></header>
 <p>{l[8]}</p><section><h2>{l[6]}</h2>{line or l[7]}</section><section><h2>{l[5]} · {len(r['sources'])}</h2>{refs}</section>
 <section><details><summary>{l[11]}</summary><textarea readonly id="code" aria-label="HTML">{h(iframe)}</textarea><button data-copy="code">{l[11]}</button> <a href="card-{slug}.html">Card ↗</a></details>
@@ -152,6 +154,13 @@ def create(root,with_pdf=True):
     rows=list(records(feed))
     langs=load(SRC/'copy.json')
     write(out/'catalog.json',json.dumps(dict(schema=1,records=rows),ensure_ascii=False))
+    for r in rows:
+        for code in ('en','ru','tr'):
+            page=root/'gri'/code/(r['slug']+'.html')
+            dest=f"/authority/{code}/{r['slug']}.html"
+            html=page.read_text(encoding="utf8")
+            if dest not in html:
+                write(page,html.replace('</nav>',f'<a href="{dest}">Quantum Passport ↗</a></nav>',1))
     urls=[]
     if with_pdf:
         from passport_pdf import passport,publication

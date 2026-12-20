@@ -17,7 +17,7 @@ def create(root):
     out = root/'plus'
     for name in ['index.html','app.js','style.css','registry.json','review.json','sdk.mjs']:
         write(out/name,(SRC/name).read_text(encoding='utf8'))
-    write(out/'app.js',(SRC/'app.js').read_text(encoding='utf8').replace('./sdk.mjs','./sdk.js'))
+    write(out/'app.js',(SRC/'app.js').read_text(encoding='utf8').replace('./sdk.mjs','./sdk.js?v=passport1'))
     write(out/'sdk.js',(SRC/'sdk.mjs').read_text(encoding='utf8'))
     def read(path):
         return json.loads(path.read_text(encoding='utf8'))
@@ -45,6 +45,16 @@ def create(root):
         candidates.append(dict(ticker=r['symbol'],network=r['name'],slug='registry-'+r['id'],
                                chain=r['chain'],stage=None,candidate=True,
                                sources=[r['registry'],r['assets'],*r['links']],timeline=[]))
+    for r in read(DATA.parent/'authority/evm.json'):
+        if type(r['id']) is not int or r['id']<=0:
+            raise ValueError('Invalid EIP-155 chain ID')
+        candidates.append(dict(network=r['name'],ticker=r['symbol'],slug='eip155-'+str(r['id']),
+                               chain='eip155:'+str(r['id']),stage=None,candidate=True,
+                               sources=[r['ref'],r['directory'],*r['links']],timeline=[]))
+    for r in rows+candidates:
+        r['passport_id']='LV-'+r['slug'].upper()
+    if len({r['passport_id'] for r in rows+candidates})!=len(rows+candidates):
+        raise ValueError('Duplicate passport ID')
     total_urls = len({u for r in rows+candidates for u in r['sources']})
     bundle = dict(schema=1,snapshot=meta,registry_date='2026-12-21',records=rows+candidates,
                   releases=archive['archive']+archive['snapshots'],unique_urls=total_urls,

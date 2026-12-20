@@ -40,3 +40,8 @@ assert.equal(catalog.find('BTC').length,2);
 assert.equal(catalog.ranked().length,1);
 assert.throws(()=>passports({schema:1,records:[{id:'LV-X'},{id:'LV-X'}]}));
 for(const file of ['ui.js','embed.js'])execFileSync(process.execPath,['--check',new URL('../authority/'+file,import.meta.url).pathname]);
+
+const shared = directory({schema:1,records:[{slug:'btc',passport_id:'LV-BTC'},{slug:'eip155-2741',passport_id:'LV-EIP155-2741'}]});
+assert.equal(shared.byPassport(' lv-eip155-2741 ').slug,'eip155-2741');
+assert.deepEqual(shared.selection('BTC,eip155-2741'),['btc','eip155-2741']);
+for(const text of ['btc,BTC','btc,unknown','','btc,','<img>'])assert.equal(shared.selection(text),null);

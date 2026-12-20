@@ -15,6 +15,11 @@ class AuthorityTests(unittest.TestCase):
             create(folder,with_pdf=False)
             root=folder/'authority'
             rows=load(root/'catalog.json')['records']
+            terminal=load(folder/'plus/feed.json')
+            self.assertEqual({r['passport_id'] for r in terminal['records']},{r['id'] for r in rows})
+            self.assertEqual(len(rows),terminal['snapshot']['total']+150)
+            self.assertEqual(sum(r['rank'] is not None for r in rows),terminal['snapshot']['classified'])
+            self.assertEqual(len({u for r in rows for u in r['sources']}),terminal['unique_urls'])
             ids={r['id'] for r in rows}
             self.assertEqual(len(ids),len(rows))
             self.assertEqual(len({x['id'] for x in load(SRC/'evm.json')}),100)

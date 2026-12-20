@@ -51,21 +51,35 @@ function globe(){
  run();stop=()=>{io.disconnect();cancelAnimationFrame(frame);document.removeEventListener('visibilitychange',run)};
 }
 function terminal(){
- root.innerHTML='<div class="hero"><div><small>GLOBAL INTELLIGENCE　/　'+m.reviewed+'</small><h1>Terminal Pro</h1><p>'+t('100 indexed networks + 50 registry candidates outside the index.','100 сетей в выборке и 50 кандидатов вне индекса.')+'</p>'+widget('index')+'<small>'+t('Sphere: one point per indexed network. Green = mainnet, blue = other classified, grey = unknown. Positions are illustrative.','На сфере по точке на сеть из выборки. Зелёный — основная сеть, синий — прочие оценки, серый — нет оценки. Позиции условные.')+'</small></div><div><canvas id="sphere" tabindex="0" aria-label="100 networks" width="600" height="390"></canvas><div class="row"><button id="spin"></button><span id="point"></span></div></div></div>'+
- '<section id="paper"></section><div class="row"><input type="search" id="q" placeholder="BTC, Juno, ETH…" aria-label="Search"><select id="group" aria-label="Filter">'+options([['all',t('All','Все')],['star','★ '+t('Watchlist','Избранное')],['candidate',t('Candidates','Кандидаты')],['null',stage({stage:null})],...labels.map((v,i)=>[String(i),v])],get('filter','all'))+'</select><output id="num"></output></div><div id="list" class="grid"></div>';
- const fav=new Set(get('stars',[])),selected=new Set(get('compare',['btc','eth','sol']).filter(k=>db.find(k)).slice(0,10));
+ root.innerHTML='<div class="hero"><div><small>GLOBAL INTELLIGENCE　/　'+m.reviewed+'</small><h1>Terminal Pro</h1><p>'+m.total+t(' indexed networks · ',' сетей в выборке · ')+(all.length-m.total)+t(' candidates outside the index',' кандидатов вне индекса')+'</p>'+widget('index')+'<small>'+t('Sphere: one point per indexed network. Green = mainnet, blue = other classified, grey = unknown. Positions are illustrative.','На сфере по точке на сеть из выборки. Зелёный — основная сеть, синий — прочие оценки, серый — нет оценки. Позиции условные.')+'</small></div><div><canvas id="sphere" tabindex="0" aria-label="100 networks" width="600" height="390"></canvas><div class="row"><button id="spin"></button><span id="point"></span></div></div></div>'+
+ '<section id="paper"></section><div class="row"><input type="search" id="q" placeholder="BTC, LV-ETH, eip155:2741…" aria-label="Search"><select id="group" aria-label="Filter">'+options([['all',t('All','Все')],['star','★ '+t('Watchlist','Избранное')],['candidate',t('Candidates','Кандидаты')],['null',stage({stage:null})],...labels.map((v,i)=>[String(i),v])],get('filter','all'))+'</select><output id="num"></output></div><div id="list" class="grid"></div>';
+ const shared=params.has('compare');let keys=shared?(params.get('compare')===''?[]:db.selection(params.get('compare'))):null;
+ const fav=new Set(get('stars',[])),selected=new Set(shared?(keys||[]):get('compare',['btc','eth','sol']).filter(k=>db.find(k)).slice(0,10));
+ function persist(){
+  if(!shared){put('compare',[...selected]);return}
+  keys=[...selected];params.set('compare',[...selected].join(','));
+  history.replaceState(null,'','?'+params+'#terminal');
+  $('language').href='?lang='+(ru?'en':'ru')+'&compare='+encodeURIComponent(params.get('compare'))+'#terminal';
+ }
+ if(shared)$('group').value='all';
  function refresh(){
   const f=$('group').value,q=$('q').value.trim().toLowerCase();
-  const hits=all.filter(r=>(r.network+' '+r.ticker+' '+r.slug+' '+(r.chain||'')).toLowerCase().includes(q)&&(f==='all'||(f==='star'?fav.has(r.slug):f===(r.candidate?'candidate':String(r.stage)))));
+  const hits=all.filter(r=>(r.passport_id+' '+r.network+' '+r.ticker+' '+r.slug+' '+(r.chain||'')).toLowerCase().includes(q)&&(f==='all'||(f==='star'?fav.has(r.slug):f===(r.candidate?'candidate':String(r.stage)))));
   $('num').textContent=hits.length+' / '+all.length;
-  $('list').innerHTML=hits.map(r=>'<article>'+anchor(r)+'<small>'+stage(r)+'</small><div class="row"><button aria-label="Watch '+r.slug+'" data-star="'+r.slug+'">'+(fav.has(r.slug)?'★':'☆')+'</button><button data-add="'+r.slug+'" '+(selected.has(r.slug)?'class="on"':selected.size>=10?'disabled':'')+'>'+(selected.has(r.slug)?'−':'+')+' '+t('Compare','Сравнить')+'</button></div></article>').join('')||t('No results','Нет совпадений');
+  $('list').innerHTML=hits.map(r=>'<article>'+anchor(r)+'<small>'+stage(r)+' · '+esc(r.chain||r.ticker)+'</small><a href="/authority/'+lang+'/'+r.slug+'.html">'+esc(r.passport_id)+' ↗</a> · <a href="/authority/files/'+r.slug+'.pdf" download>PDF ↓</a><div class="row"><button aria-label="Watch '+r.slug+'" data-star="'+r.slug+'">'+(fav.has(r.slug)?'★':'☆')+'</button><button data-add="'+r.slug+'" '+(selected.has(r.slug)?'class="on"':selected.size>=10?'disabled':'')+'>'+(selected.has(r.slug)?'−':'+')+' '+t('Compare','Сравнить')+'</button></div></article>').join('')||t('No results','Нет совпадений');
   const chosen=selected.size?db.compare([...selected]):[];
-  const table=[[t('Network','Сеть'),t('Stage','Этап'),t('Links','Ссылки'),t('Date','Дата')],...chosen.map(r=>[r.network,stage(r),r.sources.length,r.candidate?feed.registry_date:m.reviewed])];
-  $('paper').innerHTML='<h2>'+t('Comparison','Сравнение')+' · '+selected.size+'/10</h2><small>'+t('Documented options only. No security rating.','Только документированные возможности. Не оценка безопасности.')+'</small><div class="scroll"><table>'+table.map((row,i)=>'<tr>'+row.map(v=>'<td>'+esc(v)+'</td>').join('')+(i?'<td class="noPrint"><button aria-label="Remove '+chosen[i-1].slug+'" data-add="'+chosen[i-1].slug+'">×</button></td>':'')+'</tr>').join('')+'</table></div><div class="row"><button id="csv">CSV ↓</button><button id="print">'+t('Print / PDF','Печать / PDF')+'</button><button id="clear">'+t('Clear','Очистить')+'</button></div>';
-  $('csv').onclick=()=>save('comparison.csv','\ufeff'+csv(table),'text/csv');$('print').onclick=print;
-  $('clear').onclick=()=>{selected.clear();put('compare',[]);refresh()};
+  const table=[['ID',t('Network','Сеть'),t('Stage','Этап'),t('Links','Ссылки'),t('Date','Дата')],...chosen.map(r=>[r.passport_id,r.network,stage(r),r.sources.length,r.candidate?feed.registry_date:m.reviewed])];
+  const url='https://lattivane.com/plus/index.html?lang='+lang+'&compare='+[...selected].join(',')+'#terminal';
+  const notice=shared?'<p class="noPrint">'+(!keys?t('Invalid comparison link.','Некорректная ссылка на сравнение.'):t('Shared view. Your personal selection is unchanged.','Режим по ссылке. Личный список сравнения сохранён.'))+' <a href="?lang='+lang+'#terminal">'+t('My comparison','Моё сравнение')+'</a></p>':'';
+  $('paper').innerHTML=notice+'<h2>'+t('Comparison','Сравнение')+' · '+selected.size+'/10</h2><small>'+t('Documented options only. No security rating.','Только документированные возможности. Не оценка безопасности.')+'</small><div class="scroll"><table>'+table.map((row,i)=>'<tr>'+row.map((v,j)=>'<td>'+(i&&j===0?'<a href="/authority/'+lang+'/'+chosen[i-1].slug+'.html">'+esc(v)+'</a>':esc(v))+'</td>').join('')+(i?'<td class="noPrint"><button aria-label="Remove '+chosen[i-1].slug+'" data-add="'+chosen[i-1].slug+'">×</button></td>':'')+'</tr>').join('')+'</table></div><div class="row"><button id="share" '+(chosen.length?'':'disabled')+'>'+t('Copy link','Скопировать ссылку')+'</button><button id="csv">CSV ↓</button><button id="print">'+t('Print / PDF','Печать / PDF')+'</button><button id="clear">'+t('Clear','Очистить')+'</button></div>';
+  $('share').onclick=async()=>{
+   try{await navigator.clipboard.writeText(url);$('share').textContent=t('Copied','Скопировано')}
+   catch{const input=document.createElement('input');input.readOnly=true;input.value=url;$('share').replaceWith(input);input.select()}
+  };
+  $('csv').onclick=()=>save('comparison.csv','\ufeff'+csv(table.map((line,i)=>[...line,i?'https://lattivane.com/authority/'+lang+'/'+chosen[i-1].slug+'.html':'Quantum Passport'])),'text/csv');$('print').onclick=print;
+  $('clear').onclick=()=>{selected.clear();persist();refresh()};
  }
- function toggle(e){const {star,add}=e.target.dataset,key=star||add;if(!key)return;const set=star?fav:selected;if(set.has(key))set.delete(key);else if(star||set.size<10)set.add(key);put(star?'stars':'compare',[...set]);refresh()}
+ function toggle(e){const {star,add}=e.target.dataset,key=star||add;if(!key)return;const set=star?fav:selected;if(set.has(key))set.delete(key);else if(star||set.size<10)set.add(key);if(star)put('stars',[...set]);else persist();refresh()}
  $('list').onclick=$('paper').onclick=toggle;$('q').oninput=refresh;$('group').onchange=()=>{put('filter',$('group').value);refresh()};refresh();globe();
 }
 function watch(){
@@ -129,12 +143,12 @@ function render(){
  const current=Object.hasOwn(tabs,location.hash.slice(1))?location.hash.slice(1):'terminal';
  $('nav').innerHTML=Object.entries(tabs).map(([id,name])=>'<a class="'+(id===current?'on':'')+'" href="#'+id+'">'+name+'</a>').join('');
  $('nav').insertAdjacentHTML('beforeend','<a href="/authority/'+lang+'/index.html">Passport ↗</a>');
- $('language').textContent=ru?'EN':'RU';$('language').href='?lang='+(ru?'en':'ru')+'#'+current;
+ $('language').textContent=ru?'EN':'RU';$('language').href='?lang='+(ru?'en':'ru')+(params.has('compare')?'&compare='+encodeURIComponent(params.get('compare')):'')+'#'+current;
  ({terminal,watch,academy,enterprise,widgets,api})[current]();window.scrollTo(0,0);
 }
 try{
  const response=await fetch('feed.json',{cache:'no-cache'});if(!response.ok)throw Error();
  feed=await response.json();db=directory(feed);all=feed.records;rows=all.filter(r=>!r.candidate);m=feed.snapshot;
- if(rows.length!==m.total||rows.filter(r=>r.stage!==null).length!==m.classified)throw Error();
+ if(all.some(r=>r.passport_id!=='LV-'+r.slug.toUpperCase()||(r.candidate&&r.stage!==null))||rows.length!==m.total||rows.filter(r=>r.stage!==null).length!==m.classified)throw Error();
  render();window.addEventListener('hashchange',render);
 }catch(err){console.error(err);root.innerHTML='<a href="/research-desk.html">Research dashboard ↗</a> · '+t('Unable to load this view','Не удалось открыть раздел')}
