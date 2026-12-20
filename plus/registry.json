@@ -1,0 +1,696 @@
+[
+  {
+    "id": "archway",
+    "name": "Archway",
+    "chain": "archway-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/archway/chain.json",
+    "sha": "d8c0bea2da6b79c08595799e7ad24b4d12023d53",
+    "links": [
+      "https://archway.io/",
+      "https://github.com/archway-network/archway",
+      "https://archway.explorers.guru/"
+    ],
+    "symbol": "ARCH",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/archway/assetlist.json"
+  },
+  {
+    "id": "axone",
+    "name": "Axone",
+    "chain": "axone-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/axone/chain.json",
+    "sha": "b8148044c2e505ee6e128f030c1c039056e89e71",
+    "links": [
+      "https://github.com/axone-protocol/axoned",
+      "https://axone.valopers.com/"
+    ],
+    "symbol": "AXONE",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/axone/assetlist.json"
+  },
+  {
+    "id": "bandchain",
+    "name": "Band Protocol",
+    "chain": "laozi-mainnet",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/bandchain/chain.json",
+    "sha": "b854cac67408ddf21906f128b6b43d1fe71d9528",
+    "links": [
+      "https://bandprotocol.com/",
+      "https://github.com/bandprotocol/chain",
+      "https://cosmoscan.io"
+    ],
+    "symbol": "BAND",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/bandchain/assetlist.json"
+  },
+  {
+    "id": "bitcanna",
+    "name": "BitCanna",
+    "chain": "bitcanna-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/bitcanna/chain.json",
+    "sha": "ff5543ff19cc901406f5bb442db49bb3c1e6b21f",
+    "links": [
+      "https://www.bitcanna.network/",
+      "https://github.com/BitCanna-Network/bcna",
+      "https://main.anode.team/bitcanna"
+    ],
+    "symbol": "BCNA",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/bitcanna/assetlist.json"
+  },
+  {
+    "id": "bitsong",
+    "name": "BitSong",
+    "chain": "bitsong-2b",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/bitsong/chain.json",
+    "sha": "709eadb1955f0182e9501e563e63f10ea2b2e08c",
+    "links": [
+      "https://bitsong.io/",
+      "https://github.com/bitsongofficial/go-bitsong",
+      "https://ezstaking.app/bitsong"
+    ],
+    "symbol": "BTSG",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/bitsong/assetlist.json"
+  },
+  {
+    "id": "bluzelle",
+    "name": "Bluzelle",
+    "chain": "bluzelle-9",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/bluzelle/chain.json",
+    "sha": "2164b0ba4daeb93f194e66dc93d5f4e9d62edfcd",
+    "links": [
+      "https://bluzelle.com/",
+      "https://github.com/bluzelle/bluzelle-public",
+      "https://ping.explorer.net.bluzelle.com/bluzelle"
+    ],
+    "symbol": "BLZ",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/bluzelle/assetlist.json"
+  },
+  {
+    "id": "canto",
+    "name": "Canto",
+    "chain": "canto_7700-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/canto/chain.json",
+    "sha": "9b78b3bd67a2548a69103e4ab3a065e5c83cbe67",
+    "links": [
+      "https://canto.io/",
+      "https://github.com/Canto-Network/Canto",
+      "https://cosmos-explorers.neobase.one/canto"
+    ],
+    "symbol": "CANTO",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/canto/assetlist.json"
+  },
+  {
+    "id": "carbon",
+    "name": "Carbon",
+    "chain": "carbon-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/carbon/chain.json",
+    "sha": "b1424af38930639256bd9458fb8f0dede7c8e6e7",
+    "links": [
+      "https://www.carbon.network/",
+      "https://github.com/Switcheo/carbon-bootstrap",
+      "https://scan.carbon.network"
+    ],
+    "symbol": "SWTH",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/carbon/assetlist.json"
+  },
+  {
+    "id": "cheqd",
+    "name": "Cheqd",
+    "chain": "cheqd-mainnet-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/cheqd/chain.json",
+    "sha": "4966b5ab67e7820a91f260f218999ac743482742",
+    "links": [
+      "https://www.cheqd.io/",
+      "https://github.com/cheqd/cheqd-node",
+      "https://explorer.cheqd.io"
+    ],
+    "symbol": "CHEQ",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/cheqd/assetlist.json"
+  },
+  {
+    "id": "chihuahua",
+    "name": "Chihuahua",
+    "chain": "chihuahua-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/chihuahua/chain.json",
+    "sha": "0b67210303463bfd8ddd41a17949e2572bc773d9",
+    "links": [
+      "https://chihuahua.wtf/",
+      "https://github.com/ChihuahuaChain/chihuahua/",
+      "https://ping.pub/chihuahua"
+    ],
+    "symbol": "HUAHUA",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/chihuahua/assetlist.json"
+  },
+  {
+    "id": "coreum",
+    "name": "TX",
+    "chain": "coreum-mainnet-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/coreum/chain.json",
+    "sha": "b8e56f22fb054dfd560db157689731dfe9b96281",
+    "links": [
+      "https://tx.org/",
+      "https://github.com/tokenize-x/tx-chain",
+      "https://explorer.tx.org/tx"
+    ],
+    "symbol": "TX",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/coreum/assetlist.json"
+  },
+  {
+    "id": "crescent",
+    "name": "Crescent",
+    "chain": "crescent-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/crescent/chain.json",
+    "sha": "16c3b02d68e237c31bb19a93876643258d55d56f",
+    "links": [
+      "https://github.com/crescent-network/crescent",
+      "https://ezstaking.app/crescent"
+    ],
+    "symbol": "CRE",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/crescent/assetlist.json"
+  },
+  {
+    "id": "decentr",
+    "name": "Decentr",
+    "chain": "mainnet-3",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/decentr/chain.json",
+    "sha": "78d820c5560aad251a81bddb3e4273ff7ecf1beb",
+    "links": [
+      "https://github.com/Decentr-net/decentr",
+      "https://explorer.decentr.net"
+    ],
+    "symbol": "DEC",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/decentr/assetlist.json"
+  },
+  {
+    "id": "desmos",
+    "name": "Desmos",
+    "chain": "desmos-mainnet",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/desmos/chain.json",
+    "sha": "15cb7ff438c49781b363648005a1db07b29021c4",
+    "links": [
+      "https://desmos.network/",
+      "https://github.com/desmos-labs/desmos",
+      "https://ezstaking.app/desmos"
+    ],
+    "symbol": "DSM",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/desmos/assetlist.json"
+  },
+  {
+    "id": "dydx",
+    "name": "dYdX Protocol",
+    "chain": "dydx-mainnet-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/dydx/chain.json",
+    "sha": "fcc1629f56d81bea96257cf05bd3be1b08d12475",
+    "links": [
+      "https://dydx.trade/",
+      "https://github.com/dydxprotocol/v4-chain/",
+      "https://www.mintscan.io/dydx"
+    ],
+    "symbol": "DYDX",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/dydx/assetlist.json"
+  },
+  {
+    "id": "dymension",
+    "name": "Dymension Hub",
+    "chain": "dymension_1100-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/dymension/chain.json",
+    "sha": "802cedec793e7d71c09ffdf56f39fe999e47025a",
+    "links": [
+      "https://portal.dymension.xyz",
+      "https://github.com/dymensionxyz/dymension",
+      "https://www.mintscan.io/dymension"
+    ],
+    "symbol": "DYM",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/dymension/assetlist.json"
+  },
+  {
+    "id": "fetchhub",
+    "name": "Fetch.ai",
+    "chain": "fetchhub-4",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/fetchhub/chain.json",
+    "sha": "e57b32280af6decf75dfa4239cfa26a6c6018436",
+    "links": [
+      "https://github.com/fetchai/fetchd",
+      "https://www.mintscan.io/fetchai"
+    ],
+    "symbol": "FET",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/fetchhub/assetlist.json"
+  },
+  {
+    "id": "firmachain",
+    "name": "FIRMACHAIN",
+    "chain": "colosseum-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/firmachain/chain.json",
+    "sha": "13c74ebc30b8261e269e91c0301d3985d28a3261",
+    "links": [
+      "https://firmachain.org/",
+      "https://github.com/firmachain/firmachain",
+      "https://staking-explorer.com/explorer/firmachain"
+    ],
+    "symbol": "FCT",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/firmachain/assetlist.json"
+  },
+  {
+    "id": "gravitybridge",
+    "name": "Gravity Bridge",
+    "chain": "gravity-bridge-3",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/gravitybridge/chain.json",
+    "sha": "3854706b16209f45346818f1c101acf3755bfad4",
+    "links": [
+      "https://www.gravitybridge.net/",
+      "https://github.com/Gravity-Bridge/Gravity-Bridge",
+      "https://ezstaking.app/gravitybridge"
+    ],
+    "symbol": "GRAV",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/gravitybridge/assetlist.json"
+  },
+  {
+    "id": "haqq",
+    "name": "Haqq Network",
+    "chain": "haqq_11235-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/haqq/chain.json",
+    "sha": "dc9e06cc95142da306fe1e03c3a609cd816d745a",
+    "links": [
+      "https://haqq.network/",
+      "https://github.com/haqq-network/haqq",
+      "https://mintscan.io/haqq/"
+    ],
+    "symbol": "ISLM",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/haqq/assetlist.json"
+  },
+  {
+    "id": "humans",
+    "name": "Humans.ai",
+    "chain": "humans_1089-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/humans/chain.json",
+    "sha": "7d1204a1a9f28039c5238e085f554a38dc9ad6df",
+    "links": [
+      "https://humans.ai/",
+      "https://github.com/humansdotai/",
+      "https://mintscan.io/humans"
+    ],
+    "symbol": "HEART",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/humans/assetlist.json"
+  },
+  {
+    "id": "impacthub",
+    "name": "Impact Hub",
+    "chain": "ixo-5",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/impacthub/chain.json",
+    "sha": "b174f1110db5d49f62bdcd719e732881873a7387",
+    "links": [
+      "https://www.ixo.world/",
+      "https://github.com/ixofoundation/ixo-blockchain",
+      "https://explorer.ixo.earth/ixo"
+    ],
+    "symbol": "IXO",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/impacthub/assetlist.json"
+  },
+  {
+    "id": "irisnet",
+    "name": "IRISnet",
+    "chain": "irishub-2",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/irisnet/chain.json",
+    "sha": "b31588eca29907f8c460a1ddd7f8ece117dea80f",
+    "links": [
+      "https://github.com/irisnet/irishub",
+      "https://mintscan.io/iris/"
+    ],
+    "symbol": "IRIS",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/irisnet/assetlist.json"
+  },
+  {
+    "id": "juno",
+    "name": "Juno",
+    "chain": "juno-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/juno/chain.json",
+    "sha": "32a8fc0a6b40f56f4c8bb74f6c214f534f3b4105",
+    "links": [
+      "https://www.junonetwork.io/",
+      "https://github.com/CosmosContracts/juno",
+      "https://ezstaking.app/juno"
+    ],
+    "symbol": "JUNO",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/juno/assetlist.json"
+  },
+  {
+    "id": "kujira",
+    "name": "Kujira",
+    "chain": "kaiyo-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/kujira/chain.json",
+    "sha": "6c6018581624f30df40bfd9d145f9f265e77d643",
+    "links": [
+      "https://kujira.app/",
+      "https://github.com/Team-Kujira/core",
+      "https://finder.kujira.app"
+    ],
+    "symbol": "KUJI",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/kujira/assetlist.json"
+  },
+  {
+    "id": "kyve",
+    "name": "KYVE",
+    "chain": "kyve-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/kyve/chain.json",
+    "sha": "9965b5c7d01764c80c75f8fe764db8b840b28c3a",
+    "links": [
+      "https://www.kyve.network/",
+      "https://github.com/KYVENetwork/chain",
+      "https://ezstaking.app/kyve"
+    ],
+    "symbol": "KYVE",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/kyve/assetlist.json"
+  },
+  {
+    "id": "likecoin",
+    "name": "LikeCoin",
+    "chain": "likecoin-mainnet-2",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/likecoin/chain.json",
+    "sha": "1019799bf0b5e92cfa81753a1204c35bfc02f176",
+    "links": [
+      "https://like.co/",
+      "https://github.com/likecoin/likecoin-chain",
+      "https://staking-explorer.com/explorer/likecoin"
+    ],
+    "symbol": "LIKE",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/likecoin/assetlist.json"
+  },
+  {
+    "id": "lumera",
+    "name": "Lumera",
+    "chain": "lumera-mainnet-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/lumera/chain.json",
+    "sha": "0e605183e8f65e653a75ef0b294a6c75e61ac418",
+    "links": [
+      "https://lumera.protocol",
+      "https://github.com/LumeraProtocol/lumera",
+      "https://portal.lumera.io/lumera-mainnet-1/"
+    ],
+    "symbol": "LUME",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/lumera/assetlist.json"
+  },
+  {
+    "id": "migaloo",
+    "name": "Migaloo",
+    "chain": "migaloo-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/migaloo/chain.json",
+    "sha": "df62faf940d6354580306d4a7d4693107a9d9514",
+    "links": [
+      "https://www.whitewhale.money/",
+      "https://github.com/White-Whale-Defi-Platform/migaloo-chain",
+      "https://migaloo.explorers.guru"
+    ],
+    "symbol": "WHALE",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/migaloo/assetlist.json"
+  },
+  {
+    "id": "neutron",
+    "name": "Neutron",
+    "chain": "neutron-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/neutron/chain.json",
+    "sha": "92f3954f778bb71edd9c71199b9d00098baa1fc9",
+    "links": [
+      "https://neutron.org/",
+      "https://github.com/solva-solutions/neutron",
+      "https://www.mintscan.io/neutron"
+    ],
+    "symbol": "NTRN",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/neutron/assetlist.json"
+  },
+  {
+    "id": "noble",
+    "name": "Noble",
+    "chain": "noble-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/noble/chain.json",
+    "sha": "e9bc664af1c9a9a4caf865de226986a62e1a229f",
+    "links": [
+      "https://nobleassets.xyz/",
+      "https://github.com/strangelove-ventures/noble",
+      "https://www.mintscan.io/noble"
+    ],
+    "symbol": "STAKE",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/noble/assetlist.json"
+  },
+  {
+    "id": "nolus",
+    "name": "Nolus",
+    "chain": "pirin-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/nolus/chain.json",
+    "sha": "d529b4c8b335786e37af12331c48c48e65de815c",
+    "links": [
+      "https://nolus.io/",
+      "https://github.com/nolus-protocol/nolus-core",
+      "https://mintscan.io/nolus/"
+    ],
+    "symbol": "NLS",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/nolus/assetlist.json"
+  },
+  {
+    "id": "nyx",
+    "name": "Nym",
+    "chain": "nyx",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/nyx/chain.json",
+    "sha": "e56e736e4f7ca2bd96099a69bf2d42a1811983b2",
+    "links": [
+      "https://nymtech.net/",
+      "https://github.com/nymtech/nyxd/",
+      "https://nym.explorers.guru/"
+    ],
+    "symbol": "NYX",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/nyx/assetlist.json"
+  },
+  {
+    "id": "oraichain",
+    "name": "Oraichain",
+    "chain": "Oraichain",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/oraichain/chain.json",
+    "sha": "525b33fc74ea09d2b9027134773c4ce69e0c9dcd",
+    "links": [
+      "https://orai.io/",
+      "https://github.com/oraichain/orai",
+      "https://mintscan.io/oraichain/"
+    ],
+    "symbol": "ORAI",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/oraichain/assetlist.json"
+  },
+  {
+    "id": "passage",
+    "name": "Passage",
+    "chain": "passage-2",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/passage/chain.json",
+    "sha": "ac479807e715b805ec036b2fce34818cb6f3a9d7",
+    "links": [
+      "https://passage3d.com/",
+      "https://github.com/envadiv/Passage3D",
+      "https://passage.aneka.io"
+    ],
+    "symbol": "PASG",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/passage/assetlist.json"
+  },
+  {
+    "id": "persistence",
+    "name": "Persistence",
+    "chain": "core-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/persistence/chain.json",
+    "sha": "b4544244316a0415fe32c1ed7492d6aca87024a4",
+    "links": [
+      "https://persistence.one/",
+      "https://github.com/persistenceOne/persistenceCore",
+      "https://www.mintscan.io/persistence"
+    ],
+    "symbol": "XPRT",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/persistence/assetlist.json"
+  },
+  {
+    "id": "planq",
+    "name": "Planq",
+    "chain": "planq_7070-2",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/planq/chain.json",
+    "sha": "717c9c5b29171d9d9b4127b9da860e4137c65a41",
+    "links": [
+      "https://planq.network/",
+      "https://github.com/planq-network/planq",
+      "https://explorer.planq.network"
+    ],
+    "symbol": "PLQ",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/planq/assetlist.json"
+  },
+  {
+    "id": "point",
+    "name": "Point Network",
+    "chain": "point_10687-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/point/chain.json",
+    "sha": "cca9385ac3bbec7c2e85c4abf6c1047d6a68d091",
+    "links": [
+      "https://github.com/pointnetwork/point-chain",
+      "https://explorer.pointnetwork.io/"
+    ],
+    "symbol": "POINT",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/point/assetlist.json"
+  },
+  {
+    "id": "quicksilver",
+    "name": "Quicksilver",
+    "chain": "quicksilver-2",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/quicksilver/chain.json",
+    "sha": "24c921ed014e8adc5062d534811be6e325b9e964",
+    "links": [
+      "https://quicksilver.zone/",
+      "https://github.com/quicksilver-zone/quicksilver",
+      "https://explorer.quicksilver.zone"
+    ],
+    "symbol": "QCK",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/quicksilver/assetlist.json"
+  },
+  {
+    "id": "regen",
+    "name": "Regen",
+    "chain": "regen-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/regen/chain.json",
+    "sha": "bd8769510890c71c954d491bf523cbbd133dd5fa",
+    "links": [
+      "https://www.regen.network/",
+      "https://github.com/regen-network/regen-ledger",
+      "https://ezstaking.app/regen"
+    ],
+    "symbol": "REGEN",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/regen/assetlist.json"
+  },
+  {
+    "id": "saga",
+    "name": "Saga",
+    "chain": "ssc-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/saga/chain.json",
+    "sha": "b671d4dd9aba1a407f54ce0d9ac1b91aa6e57a8e",
+    "links": [
+      "https://www.saga.xyz/",
+      "https://github.com/sagaxyz/ssc",
+      "https://www.mintscan.io/saga"
+    ],
+    "symbol": "SAGA",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/saga/assetlist.json"
+  },
+  {
+    "id": "sentinel",
+    "name": "Sentinel",
+    "chain": "sentinelhub-2",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/sentinel/chain.json",
+    "sha": "48b63c9320e68c986100c724a64fe2f42aa6541c",
+    "links": [
+      "https://sentinel.co",
+      "https://github.com/sentinel-official/hub",
+      "https://explorer.sentinel.co"
+    ],
+    "symbol": "P2P",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/sentinel/assetlist.json"
+  },
+  {
+    "id": "shentu",
+    "name": "Shentu",
+    "chain": "shentu-2.2",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/shentu/chain.json",
+    "sha": "75a8d4b523c8f45e2eb663dab0cd0916c5f5618b",
+    "links": [
+      "https://www.shentu.org/",
+      "https://github.com/ShentuChain/shentu",
+      "https://ezstaking.app/shentu"
+    ],
+    "symbol": "CTK",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/shentu/assetlist.json"
+  },
+  {
+    "id": "sifchain",
+    "name": "Sifchain",
+    "chain": "sifchain-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/sifchain/chain.json",
+    "sha": "01b6d83d2722a6795d992602098d37a699a21a49",
+    "links": [
+      "https://sifchain.finance/",
+      "https://github.com/Sifchain/sifnode.git",
+      "https://ping.pub/sifchain"
+    ],
+    "symbol": "ROWAN",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/sifchain/assetlist.json"
+  },
+  {
+    "id": "sommelier",
+    "name": "Sommelier",
+    "chain": "sommelier-3",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/sommelier/chain.json",
+    "sha": "128216c95bd07bf6f9f41db0b301dbeb6867f3e6",
+    "links": [
+      "https://sommelier.finance/",
+      "https://github.com/PeggyJV/sommelier",
+      "https://sommscan.io"
+    ],
+    "symbol": "SOMM",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/sommelier/assetlist.json"
+  },
+  {
+    "id": "stride",
+    "name": "Stride",
+    "chain": "stride-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/stride/chain.json",
+    "sha": "e5f2b8c11b6a8f194354ccb01337c81aaabd0183",
+    "links": [
+      "https://stride.zone/",
+      "https://github.com/Stride-Labs/stride",
+      "https://explorer.bccnodes.com/stride-M"
+    ],
+    "symbol": "STRD",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/stride/assetlist.json"
+  },
+  {
+    "id": "teritori",
+    "name": "Teritori",
+    "chain": "teritori-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/teritori/chain.json",
+    "sha": "0be045bb2834eb6a93f7521892b4f058b6986a30",
+    "links": [
+      "https://teritori.com/",
+      "https://github.com/TERITORI/teritori-chain",
+      "https://ezstaking.app/teritori"
+    ],
+    "symbol": "TORI",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/teritori/assetlist.json"
+  },
+  {
+    "id": "terra",
+    "name": "Terra Classic",
+    "chain": "columbus-5",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/terra/chain.json",
+    "sha": "c4bcaaf62e45d228ef6770569bd52c6e2e45436c",
+    "links": [
+      "https://www.terra-classic.io/",
+      "https://github.com/classic-terra/core",
+      "https://mintscan.io/terra-classic/"
+    ],
+    "symbol": "LUNC",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/terra/assetlist.json"
+  },
+  {
+    "id": "terra2",
+    "name": "Terra",
+    "chain": "phoenix-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/terra2/chain.json",
+    "sha": "3a4ac97debfe36828617d8c3ae50ad4353853a6c",
+    "links": [
+      "https://www.phoenix.money/",
+      "https://github.com/phoenix-directive/core/",
+      "https://www.mintscan.io/terra"
+    ],
+    "symbol": "LUNA",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/terra2/assetlist.json"
+  },
+  {
+    "id": "thorchain",
+    "name": "THORChain",
+    "chain": "thorchain-1",
+    "registry": "https://github.com/cosmos/chain-registry/blob/master/thorchain/chain.json",
+    "sha": "40412ea192232ec5337df7d96a2c09befa93aef5",
+    "links": [
+      "https://thorchain.org/",
+      "https://gitlab.com/thorchain/thornode",
+      "https://thorchain.net"
+    ],
+    "symbol": "RUNE",
+    "assets": "https://github.com/cosmos/chain-registry/blob/master/thorchain/assetlist.json"
+  }
+]

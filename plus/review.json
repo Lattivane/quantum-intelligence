@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-21",
+  "scope": "First URL per open ticker. Excerpts only. Keyword matches require human review. Unconfirmed does not mean dead.",
+  "checks": [
+    {
+      "ticker": "A",
+      "url": "https://docs.vaulta.com/docs/latest/advanced-topics/",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "ACA",
+      "url": "https://wiki.acala.network/",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "ALPH",
+      "url": "https://docs.alephium.org/frequently-asked-questions/",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "ARB",
+      "url": "https://forum.arbitrum.foundation/t/security-council-key-exposure-across-three-chains-draft-for-review/31491",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "ASTR",
+      "url": "https://docs.astar.network/docs/build/wasm/chainide-for-astar-wasm/setup/",
+      "result": "unconfirmed",
+      "keyword": false
+    },
+    {
+      "ticker": "AXL",
+      "url": "https://github.com/axelarnetwork/arcs",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "BERA",
+      "url": "https://docs.berachain.com/build/guides/community/layerzero-oft",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "BLAST",
+      "url": "https://github.com/blast-io/blast",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "BNC",
+      "url": "https://docs.bifrost.io/faq/what-are-vtokens/mint-redeem-vtoken-without-dapp",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "BOBA",
+      "url": "https://docs.boba.network/notices/isthmus-jovian-breaking-changes",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "BTTC",
+      "url": "https://doc.bt.io/docs/quickstart",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "CHZ",
+      "url": "https://docs.chiliz.com/develop/developers-faq",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "CORE",
+      "url": "https://docs.coredao.org/",
+      "result": "unconfirmed",
+      "keyword": false
+    },
+    {
+      "ticker": "CRO",
+      "url": "https://blog.cronos.com/p/whats-coming-on-cronos-network-v19",
+      "result": "excerpt",
+      "keyword": true
+    },
+    {
+      "ticker": "DCR",
+      "url": "https://docs.decred.org/research/elliptic-curve-signature-algorithms/",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "DGB",
+      "url": "https://github.com/digibyte/digibyte",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "ERG",
+      "url": "https://ergoforum.org/t/post-quantum-readiness-on-ergo-measured-exposure-a-no-fork-hash-based-spend-and-what-it-costs/5369",
+      "result": "excerpt",
+      "keyword": true
+    },
+    {
+      "ticker": "FLOW",
+      "url": "https://www.flow.com/post/what-makes-flow-different-a-safe-resource-oriented-approach-to-digital-assets",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "FUEL",
+      "url": "https://docs.fuel.network/docs/specs/protocol/tx-validity/",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "GLMR",
+      "url": "https://docs.moonbeam.network/learn/features/eth-compatibility/",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "GNO",
+      "url": "https://forum.gnosis.io/t/should-gnosisdao-prepare-its-safes-and-infrastructure-for-post-quantum-keys-before-hegota/12894",
+      "result": "excerpt",
+      "keyword": true
+    },
+    {
+      "ticker": "INJ",
+      "url": "https://devnet.docs.injective.dev/learn/basic-concepts/accounts/",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "KAVA",
+      "url": "https://docs.kava.io/docs/ethereum/overview/",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "KSM",
+      "url": "https://forum.polkadot.network/t/our-post-quantum-and-ai-resilience-transition-after-the-advances-in-nov-2026/19829",
+      "result": "excerpt",
+      "keyword": true
+    },
+    {
+      "ticker": "LINEA",
+      "url": "https://linea.build/security",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "LTC",
+      "url": "https://github.com/litecoin-project/litecoin/issues/1104",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "METIS",
+      "url": "https://www.metis.io/blog/the-metis-post-quantum-hybrid-rollup-goes-live-on-devnet",
+      "result": "excerpt",
+      "keyword": true
+    },
+    {
+      "ticker": "MNT",
+      "url": "https://github.com/mantlenetworkio/documents",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "MODE",
+      "url": "https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains",
+      "result": "excerpt",
+      "keyword": true
+    },
+    {
+      "ticker": "NEO",
+      "url": "https://docs.neo.org/docs/n3/foundation/Cryptography/encryption_algorithm.html",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "ONE",
+      "url": "https://docs.harmony.one/home/developers/getting-started",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "OSMO",
+      "url": "https://github.com/cosmos/chain-registry/blob/master/osmosis/chain.json",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "RON",
+      "url": "https://docs.roninchain.com/blog",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "ROSE",
+      "url": "https://docs.oasis.io/general/manage-tokens/",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "SCR",
+      "url": "https://docs.scroll.io/en/developers/",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "SCRT",
+      "url": "https://docs.scrt.network/secret-zone/user-journey/",
+      "result": "unconfirmed",
+      "keyword": false
+    },
+    {
+      "ticker": "TAIKO",
+      "url": "https://github.com/taikoxyz",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "TLOS",
+      "url": "https://telos.net/posts/telos-zero-quantum-testnet",
+      "result": "excerpt",
+      "keyword": true
+    },
+    {
+      "ticker": "TON",
+      "url": "https://github.com/ton-blockchain/docs/blob/main/content/contracts/techniques/signing.mdx",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "VET",
+      "url": "https://docs.vechain.org/developer-resources/sdks-and-providers/sdk/transactions",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "WAVES",
+      "url": "https://docs.waves.tech/en/blockchain/waves-protocol/cryptographic-practical-details",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "WAXP",
+      "url": "https://docs.wax.io/learn/getting-started/anchor/",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "WORLD",
+      "url": "https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains",
+      "result": "excerpt",
+      "keyword": true
+    },
+    {
+      "ticker": "XNO",
+      "url": "https://docs.nano.org/integration-guides/the-basics/",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "XYM",
+      "url": "https://docs.symbol.dev/concepts/cryptography.html",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "ZK",
+      "url": "https://docs.zksync.io/zksync-protocol/era-vm/account-abstraction/signature-validation",
+      "result": "excerpt",
+      "keyword": false
+    },
+    {
+      "ticker": "ZORA",
+      "url": "https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains",
+      "result": "excerpt",
+      "keyword": true
+    }
+  ]
+}

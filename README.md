@@ -10,6 +10,12 @@ Independent research platform tracking post-quantum readiness across blockchain 
 
 [Research dashboard](https://lattivane.com/research-desk.html) · [Панель исследований](https://lattivane.com/research-desk.html?lang=ru) · [Research API and contribution guide](RESEARCH.md) · [Dashboard source](research/index.html)
 
+## Global Intelligence & Adoption
+
+[Terminal Pro](https://lattivane.com/plus/index.html) · [Русская версия](https://lattivane.com/plus/index.html?lang=ru) · [Academy](https://lattivane.com/plus/index.html#academy) · [Enterprise](https://lattivane.com/plus/index.html#enterprise) · [Widget builder](https://lattivane.com/plus/index.html#widgets)
+
+[SDK and first contributions](ADOPTION.md) · [API explorer](https://lattivane.com/plus/index.html#api) · [Research log](plus/review.json) · [Candidate provenance](plus/registry.json)
+
 ## Global Research Intelligence
 
 [Network directory](https://lattivane.com/gri/en/index.html) · [Каталог сетей](https://lattivane.com/gri/ru/index.html) · [Reports, API and SDK](GLOBAL.md) · [Rebuild the site data](tools/global_build.py)

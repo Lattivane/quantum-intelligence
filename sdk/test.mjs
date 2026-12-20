@@ -20,3 +20,15 @@ const record = profile({ticker:'TEST',schema:1,timeline:[
 ]},' test ');
 assert.equal(changes(record).length,2);
 assert.throws(()=>profile(record,'../TEST'));
+
+import {directory} from '../plus/sdk.mjs';
+const demo = directory({schema:1,records:[{slug:'abc'},{slug:'new',candidate:true}]});
+assert.equal(demo.find(' Abc ').slug,'abc');
+assert.equal(demo.candidates().length,1);
+assert.equal(demo.compare(['new','abc']).length,2);
+assert.throws(()=>demo.compare(['abc','abc']));
+assert.throws(()=>demo.compare(Array.from({length:11},(_,i)=>String(i))));
+assert.throws(()=>demo.compare(['missing']));
+
+import {execFileSync} from 'node:child_process';
+execFileSync(process.execPath,['--input-type=module','--check'],{input:readFileSync(new URL('../plus/app.js',import.meta.url))});
