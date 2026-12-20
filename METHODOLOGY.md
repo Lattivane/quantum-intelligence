@@ -1,6 +1,6 @@
 # LATTIVANE Research Methodology
 
-**Document Version 1.0**
+**Document Version 1.1**
 
 **December 2026**
 
@@ -43,7 +43,20 @@ the overall security of any blockchain network.
 ## 4. Classification Framework
 
 The following categories describe different
-levels of documented implementation.
+levels of documented implementation. Each network has one account authorization stage per snapshot.
+
+| Stage | Meaning | December 18, 2026 count |
+| --- | --- | ---: |
+| 4 | Native default | 1 |
+| 3 | Mainnet option | 5 |
+| 2 | Testing | 6 |
+| 1 | Proposal | 41 |
+| 0 | No initiative evidenced | 0 |
+| Blank | Unclassified | 47 |
+
+Stages 3 and 4 count toward the numerator. Stages 0 through 4 count toward the denominator. A blank is excluded from both. If the denominator is zero, the index is undefined.
+
+[Snapshot and reproduction instructions](data/README.md)
 
 ### Mainnet Default
 
@@ -67,11 +80,9 @@ research or experimental environment.
 A publicly documented research initiative,
 proposal or migration roadmap exists.
 
-### No Documented Mainnet Support
+### No Initiative Evidenced
 
-Reviewed evidence does not establish an
-available mainnet post-quantum transaction
-authorization option.
+Stage 0 means no initiative was evidenced in the reviewed material. No network has this label in the December snapshot. A documented proposal or test belongs to its own stage. Missing or inconclusive evidence alone is insufficient to assign stage 0.
 
 ### Unclassified
 
@@ -243,6 +254,7 @@ financial decisions.
 
 | Version | Date | Description |
 |---|---|---|
+| 1.1 | December 2026 | Map stage codes to the dated snapshot and clarify exclusions |
 | 1.0 | December 2026 | Initial methodology document |
 
 ## 14. Official Resources

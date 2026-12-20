@@ -1,0 +1,101 @@
+ticker,network,stage,source_urls,open_question
+A,Vaulta,,https://docs.vaulta.com/docs/latest/advanced-topics/ https://docs.vaulta.com/,Which algorithms can authorize a multisig action?
+ACA,Acala,,https://wiki.acala.network/ https://developer.acala.network/,Compare EVM+ and native extrinsics.
+ADA,Cardano,1,https://cardano.org/roadmap/ https://docs.cardano.org/about-cardano/evolution/upgrades/valentine,
+AKT,Akash,1,https://akash.network/roadmap/aep-97/ https://akash.network/docs/developers/akt/queries-and-transactions/ https://akash.network/docs/,
+ALGO,Algorand,3,https://algorand.co/blog/algorand-post-quantum-cryptography-roadmap https://algorand.co/blog/pq-matters-december-2026 https://specs.algorand.co/crypto/crypto-falcon,
+ALPH,Alephium,,https://docs.alephium.org/frequently-asked-questions/ https://docs.alephium.org/wallet/Basic%20functions/,Separate address generation from spend verification.
+APT,Aptos,2,https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-137-post-quantum-aptos-accounts-via-slh-dsa-sha2-128s.md https://aptos.dev/network/blockchain/accounts https://balance0014.github.io/post-quantum-blockchains/changes/2026-12-16/,
+ARB,Arbitrum One,,https://forum.arbitrum.foundation/t/security-council-key-exposure-across-three-chains-draft-for-review/31491 https://docs.arbitrum.io/stylus/gentle-introduction https://docs.arbitrum.io/chain-info,Distinguish council keys from user accounts.
+ASTR,Astar,,https://docs.astar.network/docs/build/wasm/chainide-for-astar-wasm/setup/ https://docs.astar.network/,Find current EVM and WASM verification rules.
+ATOM,Cosmos Hub,1,https://forum.cosmos.network/t/the-cosmos-hub-and-post-quantum-readiness/17721 https://github.com/cosmos/gaia/releases https://github.com/cosmos/cosmos-sdk/blob/main/proto/cosmos/crypto/secp256k1/keys.proto,
+AVAX,Avalanche,1,https://www.avalanche.com/about/blog/avalanche-publishes-working-proof-of-concept-post-quantum-signature-verification https://academy.avax.network/docs/rpcs/p-chain/txn-format https://docs.avax.network/docs/rpcs/c-chain/txn-format,
+AXL,Axelar,,https://github.com/axelarnetwork/arcs https://github.com/axelarnetwork/audits https://docs.axelar.dev/infrastructure,Identify an adopted ARC covering user signatures.
+BASE,Base,1,https://www.base.org/blog/post-quantum-roadmap https://docs.base.org/base-chain/api-reference/ethereum-json-rpc-api/eth_getTransactionCount https://docs.base.org/base-chain/api-reference/ethereum-json-rpc-api/eth_chainId,
+BCH,Bitcoin Cash,1,https://bitcoincashresearch.org/t/chip-2026-06-post-quantum-and-hybrid-signatures/1864 https://documentation.cash/protocol/blockchain/cryptography/signatures https://reference.cash/protocol/blockchain/transaction/transaction-signing,
+BERA,Berachain,,https://docs.berachain.com/build/guides/community/layerzero-oft https://github.com/berachain/docs,Check native verification independently of Solidity tooling.
+BLAST,Blast,,https://github.com/blast-io/blast,Compare deployed client rules with upstream OP Stack.
+BNB,BNB Smart Chain,1,https://www.bnbchain.org/en/blog/bnb-chains-next-steps-in-post-quantum-security https://docs.bnbchain.org/bnb-smart-chain/developers/quick-guide/,
+BNC,Bifrost (Polkadot ecosystem),,https://docs.bifrost.io/faq/what-are-vtokens/mint-redeem-vtoken-without-dapp https://docs.bifrost.io/,Identify the signature type for the mint extrinsic.
+BOBA,Boba Network,,https://docs.boba.network/notices/isthmus-jovian-breaking-changes https://docs.boba.network/,Check which transaction types the migrated client accepts.
+BTC,Bitcoin,1,https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki,
+BTTC,BitTorrent Chain,,https://doc.bt.io/docs/quickstart https://doc.bt.io/,Locate active sender recovery code.
+CELL,Cellframe,3,https://cellframe.net/blog/new-feature-in-cellframe-wallet/ https://github.com/demlabs-cellframe/cellframe-sdk https://quantumalliance.foundation/registry/blockchains/cellframe/,
+CELO,Celo,1,https://forum.celo.org/t/quantum-safe-accounts-on-celo-ml-dsa-65-precompile-and-launch-partnership/14432 https://github.com/celo-org/charts/blob/main/charts/op-node/README.md https://github.com/celo-org/docs,
+CHZ,Chiliz Chain,,https://docs.chiliz.com/develop/developers-faq https://docs.chiliz.com/,Compare signature validation with the BSC base version.
+CKB,Nervos CKB,3,https://docs.nervos.org/docs/ckb-features/native-quantum-resistance https://docs.nervos.org/docs/getting-started/ckb-networks,
+CORE,Core,,https://docs.coredao.org/ https://docs.coredao.org/docs/learn/core-concepts/overview,Find an active client release and signed transaction format.
+CRO,Cronos EVM,,https://blog.cronos.com/p/whats-coming-on-cronos-network-v19 https://github.com/crypto-org-chain/cronos/pull/2263 https://cronos.com/?r=zUSwx https://cronos.com/network/,Separate Cosmos account keys from EVM authorization.
+DASH,Dash,1,https://www.dash.org/blog/dash-post-quantum-cryptography/ https://docs.dash.org/en/stable/docs/core/dips/dip-0006/bls_signature_scheme.html https://docs.dash.org/en/stable/docs/core/guide/transactions.html,
+DCR,Decred,,https://docs.decred.org/research/elliptic-curve-signature-algorithms/ https://docs.decred.org/glossary/,Check which alternative signature IDs are active.
+DGB,DigiByte,,https://github.com/digibyte/digibyte,Trace current script checks in the maintained repository.
+DOGE,Dogecoin,1,https://github.com/dogecoinfoundation/libdogecoin/blob/0.1.5-dev/doc/spec/bip-post-quantum-signature-commitments.mediawiki https://github.com/dogecoin/dogecoin/blob/master/src/pubkey.h https://github.com/dogecoin/dogecoin/blob/master/src/secp256k1/README.md,
+DOT,Polkadot,1,https://forum.polkadot.network/t/our-post-quantum-and-ai-resilience-transition-after-the-advances-in-nov-2026/19829 https://developers.polkadot.com/chain-interactions/accounts/create-account/ https://docs.polkadot.com/develop/toolkit/api-libraries/polkadart/,
+EGLD,MultiversX,1,https://multiversx.com/quantum-proof https://docs.multiversx.com/developers/signing-transactions/,
+ERG,Ergo,,https://ergoforum.org/t/post-quantum-readiness-on-ergo-measured-exposure-a-no-fork-hash-based-spend-and-what-it-costs/5369 https://docs.ergoplatform.com/fud-faq/ https://docs.ergoplatform.com/crypto/ https://www.ergoblockchain.org/docs/introduction/faq,Verify mainnet script costs and wallet support.
+ETC,Ethereum Classic,1,https://github.com/ethereumclassic/ECIPs/pull/592 https://github.com/ethereumclassic/ECIPs/pull/557 https://docs.ethereumclassic.org/docs/doc1 https://www.ethereumclassic.org/faqs/researchers/,
+ETH,Ethereum,2,https://ethereum.org/roadmap/security/quantum-resistance/ https://pq.ethereum.org/plan/ https://pq.ethereum.org/transition/,
+FIL,Filecoin,1,https://filecoin.io/blog/filecoins-plan-for-quantum-safety https://docs.filecoin.io/reference/exchanges/exchange-integration,
+FLOW,Flow,,https://www.flow.com/post/what-makes-flow-different-a-safe-resource-oriented-approach-to-digital-assets https://developers.flow.com/build/tools/clients/flow-go-sdk https://developers.flow.com/build/cadence/basics/transactions,List enabled algorithms separately from key rotation.
+FUEL,Fuel Ignition,,https://docs.fuel.network/docs/specs/protocol/tx-validity/ https://docs.fuel.network/docs/specs/fuel-vm/ https://docs.fuel.network/docs/sway/blockchain-development/hashing_and_cryptography/ https://docs.fuel.network/docs/node-operator/fuel-ignition/,Distinguish predicates from default signed inputs.
+GLMR,Moonbeam,,https://docs.moonbeam.network/learn/features/eth-compatibility/ https://docs.moonbeam.network/,Compare native and Ethereum transaction paths.
+GNO,Gnosis Chain,,https://forum.gnosis.io/t/should-gnosisdao-prepare-its-safes-and-infrastructure-for-post-quantum-keys-before-hegota/12894 https://www.gnosis.io/blog/building-one-ethereum-at-gnosis-chain https://docs.gnosis.io/developers https://docs.gnosis.io/about/,Check Safe owner migration independently of EOA changes.
+HASH,Provenance Blockchain,1,https://investors.figure.com/node/8441/pdf#page=1 https://docs.provenance.io/22c23393565480149684e834217e6bf5 https://developer.provenance.io/docs/,
+HBAR,Hedera,1,https://hedera.com/blog/roadmap-to-post-quantum-cryptography-on-hedera/ https://hashgraph.github.io/hedera-protobufs/,
+ICP,Internet Computer,1,https://github.com/dfinity/ic/pull/12460 https://github.com/dfinity/ic/actions/workflows/ci-kickoff.yml https://docs.internetcomputer.org/references/ic-interface-spec/https-interface/ https://legacy.internetcomputer.org/docs/references/ic-interface-spec,
+INJ,Injective,,https://devnet.docs.injective.dev/learn/basic-concepts/accounts/ https://docs.injective.network/developers/modules/injective/evm/08_params https://docs.injective.network/developers-native/injective/exchange/04_state_transitions,Check enabled key types of the custom account.
+INK,Ink,1,https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml https://docs.inkonchain.com/faq https://docs.inkonchain.com/general/about,
+IOTA,IOTA,1,https://blog.iota.org/iota-looking-ahead-2027/ https://docs.iota.org/developer/iota-sdk/references/wasm/types/SignatureScheme https://docs.iota.org/developer/iota-sdk/references/python/classes/TRANSACTIONS_SIGNATURES,
+IOTX,IoTeX,1,https://docs.iotex.io/,
+KAIA,Kaia,1,https://blog.kaia.io/how-kaia-becomes-post-quantum-ready-by-q1-2027/ https://docs.kaia.io/references/json-rpc/kaia/sign-transaction/ https://docs.kaia.io/build/get-started/foundation-setup/,
+KAS,Kaspa,1,https://github.com/kaspanet/kips/pull/37 https://github.com/kaspanet/kips/pull/48 https://kaspanet.github.io/kaspa-python-sdk/2.0.2.rc2/learn/transactions/signing/ https://github.com/kaspanet/go-secp256k1,
+KAVA,Kava,,https://docs.kava.io/docs/ethereum/overview/ https://docs.kava.io/docs/using-kava-endpoints/endpoints/,Separate Cosmos SDK and EVM signing modes.
+KSM,Kusama,,https://forum.polkadot.network/t/our-post-quantum-and-ai-resilience-transition-after-the-advances-in-nov-2026/19829 https://forum.polkadot.network/t/a-proposal-for-a-kusama-future-on-jam-prime/18683 https://forum.polkadot.network/t/post-quantum-cryptography-roadmap-for-polkadot-and-jam/13232 https://kusama.network/smart-contracts https://kusama.network/,Distinguish consensus key trials from extrinsic signing.
+LINEA,Linea,,https://linea.build/security https://docs.linea.build/network,Distinguish proof verification from sender authorization.
+LTC,Litecoin,,https://github.com/litecoin-project/litecoin/issues/1104 https://github.com/AMA-CSharp-Code/blazecoin-pq-toolkit/tree/v1.1/litecoin https://github.com/litecoin-project/litecoin/blob/master/doc/README.md https://github.com/tectonic-labs/quantum-tracker-data/blob/main/chains/l1/litecoin.md,Check upstream inclusion and public activation flags.
+METIS,Metis Andromeda,,https://www.metis.io/blog/the-metis-post-quantum-hybrid-rollup-goes-live-on-devnet https://docs.metis.io/andromeda,Verify the user signing path outside the sequencer.
+MINA,Mina,1,https://minaprotocol.com/blog/mina-post-quantum-security-roadmap https://docs.minaprotocol.com/using-mina/how-to-send-and-receive https://docs.minaprotocol.com/mina-protocol,
+MNT,Mantle,,https://github.com/mantlenetworkio/documents,Separate threshold operator keys from account validation.
+MODE,Mode,,https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml https://docs.mode.network/ https://docs.mode.network/user-guides/using-mode-mainnet,Check chain-specific activation of OP Stack changes.
+NEAR,NEAR Protocol,3,https://www.near.org/blog/near-quantum-safe-roadmap https://near-nodes.io/intro/keys,
+NEO,Neo N3,,https://docs.neo.org/docs/n3/foundation/Cryptography/encryption_algorithm.html https://github.com/neo-project/neo/issues/4239 https://github.com/neo-project/neo/blob/master-n3/docs/neo-core.md https://neo.org/dev,Inspect enabled verification contracts beyond curve support.
+ONE,Harmony,,https://docs.harmony.one/home/developers/getting-started https://docs.harmony.one/home/general/introduction/what-is-harmony,Separate staking signatures and user transactions.
+OP,OP Mainnet,1,https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains https://optimism.io/blog/a-post-quantum-roadmap-for-the-superchain https://docs.optimism.io/rust/kona/intro/why https://optimism.io/blog/what-is-op-mainnet,
+OSMO,Osmosis,,https://github.com/cosmos/chain-registry/blob/master/osmosis/chain.json https://github.com/cosmos/cosmos-sdk/blob/main/UPGRADING.md https://github.com/osmosis-labs/osmosis/releases https://docs.osmosis.zone/overview/educate/getting-started/ https://docs.osmosis.zone/learn/get-started/,Inspect account key registration in the Osmosis SDK fork.
+POL,Polygon PoS,1,https://www.polygon.technology/blog/polygon-post-quantum-readiness https://github.com/0xPolygon/bor https://docs.polygon.technology/pos/how-to/full-node/full-node-ansible,
+QAN,QANplatform,2,https://docs.qanplatform.com/testnet/what-is-the-qan-testnet,
+QRL,Quantum Resistant Ledger,4,https://docs.theqrl.org/use/wallet/overview/ https://docs.theqrl.org/build/fundamentals/ots-keys/ https://github.com/theQRL/QRL/blob/master/README.md,
+RBTC,Rootstock,1,https://rootstock.io/post-quantum-roadmap/ https://dev.rootstock.io/developers/requirements/ https://dev.rootstock.io/concepts/account-based-addresses/,
+RON,Ronin,,https://docs.roninchain.com/blog https://docs.roninchain.com/developers,Compare legacy Ronin and rollup account rules.
+ROSE,Oasis Network,,https://docs.oasis.io/general/manage-tokens/ https://docs.oasis.io/general/oasis-network/,Separate consensus accounts and EVM ParaTimes.
+RVN,Ravencoin,1,https://github.com/RavenProject/Ravencoin/issues/1280 https://github.com/RavenProject/Ravencoin,
+S,Sonic,1,https://www.soniclabs.com/blog/sonics-post-quantum-roadmap-what-changes-and-when/ https://docs.soniclabs.com/technology/evm-compatibility https://docs.soniclabs.com/,
+SCR,Scroll,,https://docs.scroll.io/en/developers/ https://docs.scroll.io/en/technology/chain/rollup/,Identify wallet verification outside the zk proof.
+SCRT,Secret Network,,https://docs.scrt.network/secret-zone/user-journey/ https://docs.scrt.network/operators/register/,Compare public and Secret Money signing paths.
+SEI,Sei,1,https://blog.sei.io/keeping-the-sei-network-safe-from-quantum-computers/ https://github.com/sei-protocol/sips/blob/main/sips/sip-5.md https://docs.sei.io/evm/precompiles/cosmwasm-precompiles/addr https://docs.sei.io/evm/sei-global-wallet,
+SOL,Solana,2,https://solana.com/news/post-quantum-update-december-14 https://solana.com/news/solana-is-going-post-quantum https://solana.com/news/announcing-solanas-post-quantum-working-group,
+SONEIUM,Soneium,1,https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml https://docs.soneium.org/docs/users/faq https://docs.soneium.org/,
+STRK,Starknet,2,https://community.starknet.io/t/moving-existing-starknet-accounts-to-post-quantum-signatures-without-changing-address/116448 https://docs.starknet.io/build/starknet-by-example https://www.starknet.io/developers/,
+STX,Stacks,1,https://www.stacks.co/blog/next-on-the-stacks-pq-roadmap-protected-block-production-and-assets-by-april-2027 https://docs.stacks.co/more-guides/onboarding/signing-with-turnkey https://docs.stacks.co/learn/transactions/how-transactions-work,
+SUI,Sui,3,https://www.sui.io/blog/post-quantum-signatures-mainnet https://docs.sui.io/develop/cryptography/,
+TAIKO,Taiko,,https://github.com/taikoxyz,Check which L2 transaction envelopes are active.
+TIA,Celestia,1,https://blog.celestia.org/celestias-transition-to-post-quantum-cryptography/ https://docs.celestia.org/learn/TIA/staking-governance-supply/?view=full https://docs.celestia.org/,
+TLOS,Telos EVM,,https://telos.net/posts/telos-zero-quantum-testnet https://docs.telos.net/evm/about/evm-compatibility/ https://docs.telos.net/overview/what-is-telos/evm/,Find direct Telos EVM evidence beyond Zero testnet.
+TON,TON,,https://github.com/ton-blockchain/docs/blob/main/content/contracts/techniques/signing.mdx https://docs.ton.org/contracts/standard/wallets/mnemonics,Compare standard and highload wallet contract versions.
+TRX,TRON,1,https://github.com/tronprotocol/tips/issues/899 https://github.com/tron-nile-testnet/nile-testnet/releases https://developers.tron.network/docs/transaction-signature-validation,
+UNI-CHAIN,Unichain,1,https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml https://developers.uniswap.org/docs/unichain/getting-started/set-up-a-node https://developers.uniswap.org/docs/unichain,
+VET,VeChainThor,,https://docs.vechain.org/developer-resources/sdks-and-providers/sdk/transactions https://vechain.org/vechain-roadmap-2026-agentic-foundations-for-tomorrow-beyond https://docs.vechain.org/developer-resources/how-to-build-on-vechain/read-data/read-transactions https://docs.vechain.org/core-concepts/transactions/transaction-model,Check signature rules for delegated fee transactions.
+WAVES,Waves,,https://docs.waves.tech/en/blockchain/waves-protocol/cryptographic-practical-details https://docs.waves.tech/en/blockchain/transaction/transaction-proof,Distinguish scripted and ordinary accounts.
+WAXP,WAX,,https://docs.wax.io/learn/getting-started/anchor/ https://docs.wax.io/learn/about-wax/what-is-wax.html,Identify accepted key prefixes in the deployed client.
+WORLD,World Chain,,https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml https://github.com/worldcoin/world-chain/blob/main/README.md https://world.org/world-chain,Check wallet-specific deployment beyond OP Stack plans.
+XDC,XDC Network,1,https://xdc.network/labs/quantum-faq/ https://docs.xdc.network/xdcchain/introduction/ https://docs.xdc.network/smartcontract/xdcstats/,
+XLM,Stellar,1,https://stellar.org/blog/foundation-news/stellars-quantum-preparedness-update https://developers.stellar.org/docs/learn/fundamentals/contract-development/contract-interactions/tests,
+XMR,Monero,1,https://github.com/monero-project/research-lab/issues/172 https://web.getmonero.org/resources/moneropedia/ringsignatures.html,
+XNO,Nano,,https://docs.nano.org/integration-guides/the-basics/ https://github.com/nanocurrency/nano-node/issues/2027 https://github.com/nanocurrency/roadmap https://docs.nano.org/protocol-design/signing-hashing-and-key-derivation/ https://docs.nano.org/protocol-design/blocks/,Confirm the verifier used for signed state blocks.
+XRP,XRP Ledger,1,https://ripple.com/insights/post-quantum-readiness-on-the-xrp-ledger/ https://xrpl.org/docs/concepts/accounts/cryptographic-keys,
+XTZ,Tezos,2,https://tezos.com/press/2026/tezos-evolves-for-the-post-quantum-era/ https://docs.tezos.com/architecture/governance/amendment-history https://docs.tezos.com/architecture/accounts,
+XYM,Symbol,,https://docs.symbol.dev/concepts/cryptography.html https://docs.symbol.dev/concepts/transfer-transaction.html,Check active transaction versions and signing rules.
+ZEC,Zcash,1,https://zips.z.cash/zip-0273 https://zips.z.cash/protocol/nu7-dark.pdf https://balance0014.github.io/post-quantum-blockchains/changes/2026-12-16/,
+ZIL,Zilliqa,1,https://gov.zilliqa.com/t/introduction-of-post-quantum-digital-signatures-via-pluggable-cryptography/1989 https://dev.zilliqa.com/zilliqa2/sdk/ https://www.zilliqa.com/,
+ZK,ZKsync Era,,https://docs.zksync.io/zksync-protocol/era-vm/account-abstraction/signature-validation https://docs.zksync.io/zksync-protocol/era-vm/account-abstraction https://docs.zksync.io/zksync-network/zksync-era,Compare custom validation with default EraVM accounts.
+ZORA,Zora Network,,https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml https://nft-docs.zora.co/zora-network/intro,Find a Zora release enabling specific account changes.
