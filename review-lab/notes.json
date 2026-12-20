@@ -1,0 +1,128 @@
+[
+  {
+    "ticker": "ALGO",
+    "url": "https://algorand.co/blog/algorand-post-quantum-cryptography-roadmap",
+    "reviewed": "2026-12-21",
+    "kind": "direct",
+    "section": "Mainnet · v5.0.0",
+    "en": "Algorand dates native account support to the August 2026 mainnet upgrade. Confirm the account type and activation date.",
+    "ru": "Algorand связывает поддержку нового типа аккаунтов с обновлением основной сети в августе 2026 года. Сверьте тип аккаунта и дату."
+  },
+  {
+    "ticker": "SUI",
+    "url": "https://www.sui.io/blog/post-quantum-signatures-mainnet",
+    "reviewed": "2026-12-21",
+    "kind": "direct",
+    "section": "Mainnet · ML-DSA-65",
+    "en": "The mainnet announcement explicitly names ML-DSA-65. Check the wallet prerequisites before generalizing to all accounts.",
+    "ru": "В сообщении о запуске в основной сети прямо указан ML-DSA-65. Проверьте требования к кошельку, прежде чем делать вывод для всех аккаунтов."
+  },
+  {
+    "ticker": "CELL",
+    "url": "https://cellframe.net/blog/new-feature-in-cellframe-wallet/",
+    "reviewed": "2026-12-21",
+    "kind": "partial",
+    "section": "Wallet · Node 6.0",
+    "en": "The wallet displays signature types. Look for an active mainnet release identifying a supported account transaction.",
+    "ru": "Кошелёк показывает тип подписи. Нужна ссылка на действующую версию основной сети с примером поддерживаемой операции аккаунта."
+  },
+  {
+    "ticker": "CKB",
+    "url": "https://docs.nervos.org/docs/ckb-features/native-quantum-resistance",
+    "reviewed": "2026-12-21",
+    "kind": "partial",
+    "section": "Lock Script · SPHINCS+",
+    "en": "The documentation describes an implemented script. Find a deployment identifier and an account example for the production network.",
+    "ru": "Документация описывает реализацию скрипта. Нужны идентификатор развёртывания и пример использования в основной сети."
+  },
+  {
+    "ticker": "NEAR",
+    "url": "https://www.near.org/blog/near-quantum-safe-roadmap",
+    "reviewed": "2026-12-21",
+    "kind": "partial",
+    "section": "Roadmap · ML-DSA",
+    "en": "The roadmap describes protocol signing support. Look for a dated activation record and compatible wallet version.",
+    "ru": "План описывает поддержку подписи на уровне протокола. Найдите дату активации и версию совместимого кошелька."
+  },
+  {
+    "ticker": "QRL",
+    "url": "https://docs.theqrl.org/use/wallet/overview/",
+    "reviewed": "2026-12-21",
+    "kind": "partial",
+    "section": "Wallet · XMSS",
+    "en": "The wallet guide describes XMSS. Check the active protocol specification for the default account rule.",
+    "ru": "Руководство кошелька описывает XMSS. Для проверки стандартного способа подписи нужен раздел действующей спецификации."
+  },
+  {
+    "ticker": "BTC",
+    "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+    "reviewed": "2026-12-21",
+    "kind": "proposal",
+    "section": "BIP 360 · Status",
+    "en": "The BIP is marked Draft. Its publication documents a proposal. Check the status field before citing deployment.",
+    "ru": "В поле Status указано Draft. Документ подтверждает наличие предложения. Сверьте статус перед выводом о внедрении."
+  },
+  {
+    "ticker": "ETH",
+    "url": "https://pq.ethereum.org/plan/",
+    "reviewed": "2026-12-21",
+    "kind": "test",
+    "section": "Roadmap · devnets",
+    "en": "The roadmap distinguishes development networks and target milestones. Look for a dated user account deployment outside development environments.",
+    "ru": "План разделяет сети разработки и целевые сроки. Нужна датированная запись о поддержке пользовательских аккаунтов за пределами тестовой среды."
+  },
+  {
+    "ticker": "TLOS",
+    "url": "https://telos.net/posts/telos-zero-quantum-testnet",
+    "reviewed": "2026-12-21",
+    "kind": "scope",
+    "section": "Telos Zero · testnet",
+    "en": "The separate test environment does not establish a Telos EVM account rollout. Identify the EVM release.",
+    "ru": "Отдельная тестовая среда Zero не подтверждает внедрение для аккаунтов Telos EVM. Найдите версию EVM."
+  },
+  {
+    "ticker": "CRO",
+    "url": "https://blog.cronos.com/p/whats-coming-on-cronos-network-v19",
+    "reviewed": "2026-12-21",
+    "kind": "scope",
+    "section": "Consensus · validator keys",
+    "en": "The announcement describes validator keys. Check account authorization separately for Cosmos and EVM.",
+    "ru": "В объявлении речь о ключах валидаторов. Отдельно проверьте подпись транзакций аккаунтов Cosmos и EVM."
+  },
+  {
+    "ticker": "METIS",
+    "url": "https://www.metis.io/blog/the-metis-post-quantum-hybrid-rollup-goes-live-on-devnet",
+    "reviewed": "2026-12-21",
+    "kind": "scope",
+    "section": "Hybrid Rollup · Devnet",
+    "en": "The development release concerns rollup proofs. Look for documentation of a user wallet signing a transaction.",
+    "ru": "Выпуск для сети разработки касается доказательств роллапа. Нужна документация о подписи операции кошельком пользователя."
+  },
+  {
+    "ticker": "WAVES",
+    "url": "https://docs.waves.tech/en/blockchain/transaction/transaction-proof",
+    "reviewed": "2026-12-21",
+    "kind": "scope",
+    "section": "Transaction proofs",
+    "en": "The guide separates ordinary and scripted accounts. Identify the account type before assessing a signing option.",
+    "ru": "Руководство различает обычные аккаунты и аккаунты со скриптом. Укажите тип аккаунта, для которого действует способ подписи."
+  },
+  {
+    "ticker": "XNO",
+    "url": "https://docs.nano.org/protocol-design/blocks/",
+    "reviewed": "2026-12-21",
+    "kind": "partial",
+    "section": "State block · signature",
+    "en": "The state block table describes the signature field. A format alone does not document a migration plan.",
+    "ru": "Таблица блока описывает поле подписи. Формат поля сам по себе не подтверждает план перехода."
+  },
+  {
+    "ticker": "ZK",
+    "url": "https://docs.zksync.io/zksync-protocol/era-vm/account-abstraction/signature-validation",
+    "reviewed": "2026-12-21",
+    "kind": "scope",
+    "section": "Account abstraction",
+    "en": "The guide discusses custom account validation. Verify the default account path and custom account deployment independently.",
+    "ru": "Руководство описывает настраиваемую проверку аккаунтов. Отдельно проверьте стандартный путь и внедрение пользовательского аккаунта."
+  }
+]

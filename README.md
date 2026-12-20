@@ -2,6 +2,10 @@
 
 [Quantum Passport](https://lattivane.com/authority/en/index.html) · [Паспорта сетей](https://lattivane.com/authority/ru/index.html) · [Trust Center](https://lattivane.com/authority/en/center.html#trust) · [Developer guide](AUTHORITY.md) · [Whitepaper 2.0](https://lattivane.com/authority/whitepaper.pdf)
 
+## Check one source
+
+[Try a guided review](https://lattivane.com/review-lab/index.html?network=TLOS) · [Разбор на русском](https://lattivane.com/review-lab/index.html?lang=ru&network=TLOS) · [First contribution and check schedule](review-lab/README.md)
+
 ### Quantum Intelligence Platform
 
 Independent research platform tracking post-quantum readiness across blockchain ecosystems.

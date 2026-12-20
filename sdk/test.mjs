@@ -45,3 +45,5 @@ const shared = directory({schema:1,records:[{slug:'btc',passport_id:'LV-BTC'},{s
 assert.equal(shared.byPassport(' lv-eip155-2741 ').slug,'eip155-2741');
 assert.deepEqual(shared.selection('BTC,eip155-2741'),['btc','eip155-2741']);
 for(const text of ['btc,BTC','btc,unknown','','btc,','<img>'])assert.equal(shared.selection(text),null);
+
+execFileSync(process.execPath,['--check',new URL('../review-lab/review.js',import.meta.url).pathname]);

@@ -82,9 +82,13 @@ def profile(out,r,lang,l):
     detail=h(r['chain'] or r['symbol'])
     terminal='ru' if lang=='ru' else 'en'
     compare='Сравнить в терминале' if lang=='ru' else 'Terminal Pro'
+    review=''
+    if not r['candidate']:
+        label='Проверить источник' if lang=='ru' else 'Review source'
+        review=f'<a href="/review-lab/index.html?lang={terminal}&amp;network={r["symbol"]}">{label} ↗</a>'
     body=f'''<header class="hero"><div><small>QUANTUM PASSPORT　 /　 {r['id']}</small><h1>{name}</h1>
 <p>{l[0]} · {detail}<br>{l[9]} · {r['date']}</p><h2>{state}</h2><p>{note}</p>
-<div class="line"><a class="cta" href="../files/{slug}.pdf" download>{l[10]} ↓</a><a href="../files/{slug}.json">JSON</a><a href="/plus/index.html?lang={terminal}&amp;compare={slug}#terminal">{compare} ↗</a></div></div>
+<div class="line"><a class="cta" href="../files/{slug}.pdf" download>{l[10]} ↓</a><a href="../files/{slug}.json">JSON</a><a href="/plus/index.html?lang={terminal}&amp;compare={slug}#terminal">{compare} ↗</a>{review}</div></div>
 <aside><a href="../files/{slug}.svg">{qr}</a><p>{l[21]}</p></aside></header>
 <p>{l[8]}</p><section><h2>{l[6]}</h2>{line or l[7]}</section><section><h2>{l[5]} · {len(r['sources'])}</h2>{refs}</section>
 <section><details><summary>{l[11]}</summary><textarea readonly id="code" aria-label="HTML">{h(iframe)}</textarea><button data-copy="code">{l[11]}</button> <a href="card-{slug}.html">Card ↗</a></details>
@@ -108,7 +112,7 @@ def hub(out,rows,lang,l):
     other='ru' if ru else 'en'
     body=f'''<header><small>GLOBAL AUTHORITY &amp; GROWTH　/　{REVIEW}</small><h1>Quantum Passport</h1>
 <p>{len(rows)} · {l[19]}　/　{len(ranked)} · {l[1]}　/　{sum(r['candidate'] for r in rows)} · {l[3]}</p>
-<div class="line"><a class="cta" href="btc.html">Bitcoin ↗</a><a href="../{other}/center.html#news">{t('News','Новости')}</a><a href="../{other}/center.html#trust">Trust Center</a><a href="../{other}/center.html#dev">Developer Hub</a><a href="../{other}/center.html#media">Media Kit</a><a href="../{other}/center.html#community">Community</a></div>
+<div class="line"><a class="cta" href="/review-lab/index.html?lang={other}">{t('Try a review','Проверить источник')} ↗</a><a href="btc.html">Bitcoin ↗</a><a href="../{other}/center.html#news">{t('News','Новости')}</a><a href="../{other}/center.html#trust">Trust Center</a><a href="../{other}/center.html#dev">Developer Hub</a><a href="../{other}/center.html#media">Media Kit</a><a href="../{other}/center.html#community">Community</a></div>
 <p>{l[8]} {t('Equal stages share a rank. The numbering only reflects documented deployment.','Одинаковый этап даёт одинаковое место. Порядок отражает только документированную стадию внедрения.') if lang in ('ru','en') else ''}</p></header>
 <div id="rank" class="line"><input id="query" type="search" aria-label="{labels[lang]}" placeholder="{labels[lang]} · BTC, ETH, LV-…"><select aria-label="{l[1]}" id="filter">{options}</select><output id="count">{len(rows)}</output></div><div class="grid" id="cards">{''.join(cards)}</div>'''
     write(out/lang/'index.html',shell(lang,'index','Quantum Passport · '+l[19],body))
@@ -125,7 +129,7 @@ def center(out,lang,rows):
 <div class="line"><a class="cta" href="index.html#rank">{t('Deployment ranking','Этапы внедрения')}</a><a href="#news">News</a><a href="#trust">Trust</a><a href="#dev">API</a><a href="#media">Media Kit</a><a href="#community">Community</a></div></header>
 <section id="news"><h2>{t('Research news','Новости исследований')}</h2><a id="channel" href="/{'ru-' if ru else ''}global.html">{t('Weekly review','Еженедельный обзор')} ↗</a><p id="summary"></p>
 <p>{t('Ethereum shows the update date. Other cards show when the sources were checked.','У Ethereum указана дата новости, у остальных карточек — дата проверки документа.')}</p><div class="grid">{news}</div></section>
-<section id="trust"><h2>Trust Center</h2><p>{t('Stage 4 is the documented default, 3 is an option, 2 is a test deployment, 1 is a proposal and 0 means no documented initiative. Same-stage records share rank. Unknowns and candidates have no rank.','Этап 4 означает применение по умолчанию, 3 — опцию, 2 — тестовое внедрение, 1 — план, 0 — отсутствие сведений об инициативе. При равном этапе места совпадают. Кандидаты и записи без оценки не ранжируются.')}</p>
+<section id="trust"><h2>Trust Center</h2><a href="/review-lab/index.html?lang={lang}#monitor">{t('Source log','Журнал источников')} ↗</a><p>{t('Stage 4 is the documented default, 3 is an option, 2 is a test deployment, 1 is a proposal and 0 means no documented initiative. Same-stage records share rank. Unknowns and candidates have no rank.','Этап 4 означает применение по умолчанию, 3 — опцию, 2 — тестовое внедрение, 1 — план, 0 — отсутствие сведений об инициативе. При равном этапе места совпадают. Кандидаты и записи без оценки не ранжируются.')}</p>
 <p>{t('The date on each passport identifies the underlying snapshot. The registry does not confirm current operation. No security score or external audit is implied.','Дата паспорта относится к срезу данных. Реестры не подтверждают текущую работу сети. Паспорта не содержат оценки безопасности и не означают внешний аудит.')}</p>
 <p>{t('Additional retrieval pass','Дополнительная проверка ссылок')} · {REVIEW} · {count}/{len(checks)} {t('excerpts retrieved for the original 47 open records and 50 candidates. A single sampled URL cannot establish adoption.','фрагментов получено для 47 открытых записей и первых 50 кандидатов. По одному фрагменту нельзя подтвердить внедрение.')}</p>
 <details><summary>{t('Retrieval unconfirmed','Загрузка не подтверждена')}</summary>{retry}</details>
@@ -161,6 +165,10 @@ def create(root,with_pdf=True):
             html=page.read_text(encoding="utf8")
             if dest not in html:
                 write(page,html.replace('</nav>',f'<a href="{dest}">Quantum Passport ↗</a></nav>',1))
+    from review_status import check, LAB
+    check()
+    for name in ['index.html','review.js','review.css','notes.json','status.json']:
+        write(root/'review-lab'/name,(LAB/name).read_text(encoding='utf8'))
     urls=[]
     if with_pdf:
         from passport_pdf import passport,publication
