@@ -1,5 +1,7 @@
 # LATTIVANE
 
+[Network atlas](https://lattivane.com/observatory/en.html) · [Атлас сетей](https://lattivane.com/observatory/ru.html) · [SDK, widgets and community review](observatory/README.md)
+
 [Quantum Passport](https://lattivane.com/authority/en/index.html) · [Паспорта сетей](https://lattivane.com/authority/ru/index.html) · [Trust Center](https://lattivane.com/authority/en/center.html#trust) · [Developer guide](AUTHORITY.md) · [Whitepaper 2.0](https://lattivane.com/authority/whitepaper.pdf)
 
 ## Check one source
