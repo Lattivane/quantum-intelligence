@@ -40,6 +40,14 @@ For a new review, preserve all previous files. Add a dated CSV using the same co
 
 ```sh
 python3 tools/catalog.py
+python3 tools/export.py
+node sdk/test.mjs
 python3 tools/index_check.py
 python3 -m unittest discover -s tools
 ```
+
+## Network records
+
+[networks.json](data/networks.json) contains schema 1, snapshot metadata and a networks array. Each record has ticker, network, integer stage or null, an array of source URLs called sources and a question string or null. Use the reviewed date to identify freshness. [SDK examples](sdk/README.md) show how to read the file.
+
+[sources.csv](data/sources.csv) indexes one row per distinct ticker and URL pair in the latest evidence table. A source may appear for several networks. Links include background reading and have not all been independently verified.

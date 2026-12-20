@@ -1,5 +1,9 @@
 # Research data releases
 
+## v0.2.0
+
+Research infrastructure adds a [whitepaper](WHITEPAPER.md), [offline SDKs](sdk/README.md), a JSON export and a source register. The December 18 snapshot is unchanged.
+
 ## v0.1.0
 
 First repository data package. Package versions are separate from website build numbers.

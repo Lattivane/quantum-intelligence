@@ -17,9 +17,10 @@ jobs:
           persist-credentials: false
       - run: python3 tools/index_check.py
       - run: python3 -m unittest discover -s tools
+      - run: node sdk/test.mjs
   release:
     needs: verify
-    if: github.repository == 'Lattivane/quantum-intelligence' && github.event_name == 'push' && contains(github.event.head_commit.message, '[release v0.1.0]')
+    if: github.repository == 'Lattivane/quantum-intelligence' && github.event_name == 'push' && contains(github.event.head_commit.message, '[release v0.2.0]')
     permissions:
       contents: write
     runs-on: ubuntu-latest
@@ -31,4 +32,4 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create v0.1.0 data/2026-12-18.csv data/history.csv data/catalog.json --target "$GITHUB_SHA" --title "LATTIVANE research data v0.1.0" --notes "11 historical builds and one dated evidence table. See API.md for field definitions and reproduction instructions."
+          gh release create v0.2.0 data/2026-12-18.csv data/history.csv data/catalog.json data/networks.json data/sources.csv WHITEPAPER.md --target "$GITHUB_SHA" --title "LATTIVANE research data v0.2.0" --notes "Research Infrastructure. Download the source archive for both offline SDKs. See WHITEPAPER.md for coverage and limitations."
