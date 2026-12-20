@@ -18,6 +18,14 @@ To help review an unclassified network, find its question in the CSV and [submit
 
 [Developer API](API.md) · [Historical versions](data/history.csv) · [Release notes](CHANGELOG.md)
 
+## Trace changes by network
+
+Run `python3 tools/history_diff.py` from the repository root for the latest comparison or add `--all` for every consecutive pair in [catalog order](data/catalog.json). The command checks the catalog against the source tables and prints JSON offline. Run `python3 -m unittest discover -s tools` to test it.
+
+The [comparison tool](tools/history_diff.py) separates entries added to or removed from coverage from classifications, reopened questions and revised stages. A JSON null means absent, an empty string means unclassified and "0" is a recorded stage. Identifiers are matched by ticker. Check renames manually.
+
+For example, from archive 2.2.0 to December 18, HASH (Provenance Blockchain) moved from unclassified to stage 1 (proposal or roadmap). The mainnet count stayed at six. Changes describe the records and do not establish deployment dates.
+
 ## Overview
 
 LATTIVANE provides research, analytics and interactive tools for understanding the transition toward post-quantum cryptography.
