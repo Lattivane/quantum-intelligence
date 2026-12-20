@@ -1,0 +1,7 @@
+[
+ ["2026-12-19","Ethereum","Research","Ethereum published research notes on Frames proposals. They do not establish mainnet support.","Ethereum опубликовал исследовательские заметки о предложениях Frames. Это не подтверждает внедрение в основной сети.","https://pq.ethereum.org/updates/"],
+ ["2026-12-21","Bitcoin · BIP 360","Draft","The P2MR specification remains a proposal at review.","На дату проверки P2MR остаётся предложением.","https://bips.dev/360/"],
+ ["2026-12-21","Bitcoin · BIP 361","Draft","The migration proposal remains a draft at review.","Предложение о переходе остаётся черновиком.","https://bips.dev/361/"],
+ ["2026-12-21","NIST","Standards","The project lists FIPS 203, 204 and 205. A standard alone says nothing about a particular chain's rollout.","В перечне NIST есть FIPS 203, 204 и 205. Публикация стандарта не подтверждает его применение в конкретной сети.","https://csrc.nist.gov/projects/post-quantum-cryptography"],
+ ["2026-12-21","Telos","Scope","The Zero test environment is separate. The Telos EVM account question remains open.","Zero работает отдельно. Вопрос о подписи транзакций Telos EVM остаётся открытым.","https://telos.net/posts/telos-zero-quantum-testnet"]
+]

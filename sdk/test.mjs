@@ -32,3 +32,11 @@ assert.throws(()=>demo.compare(['missing']));
 
 import {execFileSync} from 'node:child_process';
 execFileSync(process.execPath,['--input-type=module','--check'],{input:readFileSync(new URL('../plus/app.js',import.meta.url))});
+
+import {passports} from '../authority/sdk.mjs';
+const catalog = passports({schema:1,records:[{id:'LV-BTC',rank:4,name:'Bitcoin',symbol:'BTC'},{id:'LV-X',rank:null,name:'Example',symbol:'BTC'}]});
+assert.equal(catalog.get(' lv-btc ').name,'Bitcoin');
+assert.equal(catalog.find('BTC').length,2);
+assert.equal(catalog.ranked().length,1);
+assert.throws(()=>passports({schema:1,records:[{id:'LV-X'},{id:'LV-X'}]}));
+for(const file of ['ui.js','embed.js'])execFileSync(process.execPath,['--check',new URL('../authority/'+file,import.meta.url).pathname]);

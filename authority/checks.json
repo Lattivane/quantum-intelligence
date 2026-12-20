@@ -1,0 +1,584 @@
+[
+ {
+  "slug": "a",
+  "url": "https://docs.vaulta.com/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "aca",
+  "url": "https://developer.acala.network/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "alph",
+  "url": "https://docs.alephium.org/wallet/Basic%20functions/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "arb",
+  "url": "https://docs.arbitrum.io/chain-info",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "astr",
+  "url": "https://docs.astar.network/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "axl",
+  "url": "https://docs.axelar.dev/infrastructure",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "bera",
+  "url": "https://github.com/berachain/docs",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "blast",
+  "url": "https://github.com/blast-io/blast",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "bnc",
+  "url": "https://docs.bifrost.io/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "boba",
+  "url": "https://docs.boba.network/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "bttc",
+  "url": "https://doc.bt.io/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "chz",
+  "url": "https://docs.chiliz.com/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "core",
+  "url": "https://docs.coredao.org/docs/learn/core-concepts/overview",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "cro",
+  "url": "https://cronos.com/network/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "dcr",
+  "url": "https://docs.decred.org/glossary/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "dgb",
+  "url": "https://github.com/digibyte/digibyte",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "erg",
+  "url": "https://www.ergoblockchain.org/docs/introduction/faq",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "flow",
+  "url": "https://developers.flow.com/build/cadence/basics/transactions",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "fuel",
+  "url": "https://docs.fuel.network/docs/node-operator/fuel-ignition/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "glmr",
+  "url": "https://docs.moonbeam.network/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "gno",
+  "url": "https://docs.gnosis.io/about/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "inj",
+  "url": "https://docs.injective.network/developers-native/injective/exchange/04_state_transitions",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "kava",
+  "url": "https://docs.kava.io/docs/using-kava-endpoints/endpoints/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "ksm",
+  "url": "https://kusama.network/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "linea",
+  "url": "https://docs.linea.build/network",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "ltc",
+  "url": "https://github.com/tectonic-labs/quantum-tracker-data/blob/main/chains/l1/litecoin.md",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "metis",
+  "url": "https://docs.metis.io/andromeda",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "mnt",
+  "url": "https://github.com/mantlenetworkio/documents",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "mode",
+  "url": "https://docs.mode.network/user-guides/using-mode-mainnet",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "neo",
+  "url": "https://neo.org/dev",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "one",
+  "url": "https://docs.harmony.one/home/general/introduction/what-is-harmony",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "osmo",
+  "url": "https://docs.osmosis.zone/learn/get-started/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-archway",
+  "url": "https://archway.io/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-axone",
+  "url": "https://github.com/axone-protocol/axoned",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-bandchain",
+  "url": "https://bandprotocol.com/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-bitcanna",
+  "url": "https://www.bitcanna.network/",
+  "excerpt": false,
+  "flag": false
+ },
+ {
+  "slug": "registry-bitsong",
+  "url": "https://bitsong.io/",
+  "excerpt": false,
+  "flag": false
+ },
+ {
+  "slug": "registry-bluzelle",
+  "url": "https://bluzelle.com/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-canto",
+  "url": "https://canto.io/",
+  "excerpt": false,
+  "flag": false
+ },
+ {
+  "slug": "registry-carbon",
+  "url": "https://www.carbon.network/",
+  "excerpt": false,
+  "flag": false
+ },
+ {
+  "slug": "registry-cheqd",
+  "url": "https://www.cheqd.io/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-chihuahua",
+  "url": "https://chihuahua.wtf/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-coreum",
+  "url": "https://tx.org/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-crescent",
+  "url": "https://github.com/crescent-network/crescent",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-decentr",
+  "url": "https://github.com/Decentr-net/decentr",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-desmos",
+  "url": "https://desmos.network/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-dydx",
+  "url": "https://dydx.trade/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-dymension",
+  "url": "https://portal.dymension.xyz",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-fetchhub",
+  "url": "https://github.com/fetchai/fetchd",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-firmachain",
+  "url": "https://firmachain.org/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-gravitybridge",
+  "url": "https://www.gravitybridge.net/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-haqq",
+  "url": "https://haqq.network/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-humans",
+  "url": "https://humans.ai/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-impacthub",
+  "url": "https://www.ixo.world/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-irisnet",
+  "url": "https://github.com/irisnet/irishub",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-juno",
+  "url": "https://www.junonetwork.io/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-kujira",
+  "url": "https://kujira.app/",
+  "excerpt": false,
+  "flag": false
+ },
+ {
+  "slug": "registry-kyve",
+  "url": "https://www.kyve.network/",
+  "excerpt": false,
+  "flag": false
+ },
+ {
+  "slug": "registry-likecoin",
+  "url": "https://like.co/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-lumera",
+  "url": "https://lumera.protocol",
+  "excerpt": false,
+  "flag": false
+ },
+ {
+  "slug": "registry-migaloo",
+  "url": "https://www.whitewhale.money/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-neutron",
+  "url": "https://neutron.org/",
+  "excerpt": false,
+  "flag": false
+ },
+ {
+  "slug": "registry-noble",
+  "url": "https://nobleassets.xyz/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-nolus",
+  "url": "https://nolus.io/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-nyx",
+  "url": "https://nymtech.net/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-oraichain",
+  "url": "https://orai.io/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-passage",
+  "url": "https://passage3d.com/",
+  "excerpt": false,
+  "flag": false
+ },
+ {
+  "slug": "registry-persistence",
+  "url": "https://persistence.one/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-planq",
+  "url": "https://planq.network/",
+  "excerpt": false,
+  "flag": false
+ },
+ {
+  "slug": "registry-point",
+  "url": "https://github.com/pointnetwork/point-chain",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-quicksilver",
+  "url": "https://quicksilver.zone/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-regen",
+  "url": "https://www.regen.network/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-saga",
+  "url": "https://www.saga.xyz/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-sentinel",
+  "url": "https://sentinel.co",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-shentu",
+  "url": "https://www.shentu.org/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-sifchain",
+  "url": "https://sifchain.finance/",
+  "excerpt": false,
+  "flag": false
+ },
+ {
+  "slug": "registry-sommelier",
+  "url": "https://sommelier.finance/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-stride",
+  "url": "https://stride.zone/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-teritori",
+  "url": "https://teritori.com/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-terra",
+  "url": "https://www.terra-classic.io/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "registry-terra2",
+  "url": "https://www.phoenix.money/",
+  "excerpt": false,
+  "flag": false
+ },
+ {
+  "slug": "registry-thorchain",
+  "url": "https://thorchain.org/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "ron",
+  "url": "https://docs.roninchain.com/developers",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "rose",
+  "url": "https://docs.oasis.io/general/oasis-network/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "scr",
+  "url": "https://docs.scroll.io/en/technology/chain/rollup/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "scrt",
+  "url": "https://docs.scrt.network/operators/register/",
+  "excerpt": false,
+  "flag": false
+ },
+ {
+  "slug": "taiko",
+  "url": "https://github.com/taikoxyz",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "tlos",
+  "url": "https://docs.telos.net/overview/what-is-telos/evm/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "ton",
+  "url": "https://docs.ton.org/contracts/standard/wallets/mnemonics",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "vet",
+  "url": "https://docs.vechain.org/core-concepts/transactions/transaction-model",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "waves",
+  "url": "https://docs.waves.tech/en/blockchain/transaction/transaction-proof",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "waxp",
+  "url": "https://docs.wax.io/learn/about-wax/what-is-wax.html",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "world",
+  "url": "https://world.org/world-chain",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "xno",
+  "url": "https://docs.nano.org/protocol-design/blocks/",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "xym",
+  "url": "https://docs.symbol.dev/concepts/transfer-transaction.html",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "zk",
+  "url": "https://docs.zksync.io/zksync-network/zksync-era",
+  "excerpt": true,
+  "flag": false
+ },
+ {
+  "slug": "zora",
+  "url": "https://nft-docs.zora.co/zora-network/intro",
+  "excerpt": true,
+  "flag": false
+ }
+]

@@ -25,7 +25,7 @@ function widget(type,r){
  return feed.transitions.slice(-3).reverse().map(x=>'<h2>'+x.to+'</h2>'+x.changes.map(c=>esc(c.ticker)+' · '+esc(c.event)+' '+(c.before||'?')+' → '+(c.after||'?')).join('<br>')).join('');
 }
 function globe(){
- const c=$('sphere'),ctx=c.getContext('2d'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
+ const matchMediaSmall=matchMedia('(max-width: 700px)'),c=$('sphere'),ctx=c.getContext('2d'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
  const pts=rows.map((r,i)=>{const y=1-(2*i+1)/rows.length,l=Math.sqrt(1-y*y);return {r,y,x:l*Math.cos(2.4*i),z:l*Math.sin(2.4*i)}});
  let angle=0,frame=0,last=0,points=[],visible=true,paused=reduce.matches,start=null;
  function paint(){
@@ -37,7 +37,7 @@ function globe(){
   for(const p of points){ctx.globalAlpha=.6+p.z*.39;ctx.fillStyle=p.r.stage===null?'#98a9be':p.r.stage>=3?'#7cfacf':'#7db7ff';ctx.beginPath();ctx.arc(p.x,p.y,5+p.z*3,0,Math.PI*2);ctx.fill()}
   ctx.globalAlpha=1;
  }
- function tick(now){if(now-last>40){angle+=.008;paint();last=now}frame=requestAnimationFrame(tick)}
+ function tick(now){const dt=now-last;if(dt>=(matchMediaSmall.matches?49:32)){angle+=Math.min(65,dt)*.00019;paint();last=now}frame=requestAnimationFrame(tick)}
  function run(){cancelAnimationFrame(frame);paint();if(visible&&!paused&&!document.hidden)frame=requestAnimationFrame(tick);$('spin').textContent=paused?t('Rotate','Вращать'):t('Pause','Пауза')}
  $('spin').onclick=()=>{paused=!paused;run()};
  const io=new IntersectionObserver(([e])=>{visible=e.isIntersecting;run()});io.observe(c);
@@ -128,6 +128,7 @@ function render(){
  }
  const current=Object.hasOwn(tabs,location.hash.slice(1))?location.hash.slice(1):'terminal';
  $('nav').innerHTML=Object.entries(tabs).map(([id,name])=>'<a class="'+(id===current?'on':'')+'" href="#'+id+'">'+name+'</a>').join('');
+ $('nav').insertAdjacentHTML('beforeend','<a href="/authority/'+lang+'/index.html">Passport ↗</a>');
  $('language').textContent=ru?'EN':'RU';$('language').href='?lang='+(ru?'en':'ru')+'#'+current;
  ({terminal,watch,academy,enterprise,widgets,api})[current]();window.scrollTo(0,0);
 }

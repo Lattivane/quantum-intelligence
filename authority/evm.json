@@ -1,0 +1,1322 @@
+[
+ {
+  "id": 2741,
+  "name": "Abstract",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/abstract.ts",
+  "sha": "b16ee9e4042210c37fd9f0d5db95808211a7aeee",
+  "links": [
+   "https://abs.xyz",
+   "https://abscan.org",
+   "https://explorer.mainnet.abs.xyz",
+   "https://scan.codex.io/abs"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-2741.json",
+  "directoryName": "Abstract"
+ },
+ {
+  "id": 5165,
+  "name": "Bahamut",
+  "symbol": "FTN",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/bahamut.ts",
+  "sha": "157ff48ca5ed5752c41cb687ff2215c8230a47e8",
+  "links": [
+   "https://bahamut.io",
+   "https://www.ftnscan.com",
+   "https://ftnscan.com",
+   "https://ftnscan.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-5165.json",
+  "directoryName": "Bahamut"
+ },
+ {
+  "id": 747474,
+  "name": "Katana",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/katana.ts",
+  "sha": "d7f20ca30c46df4525c5fee98abfcdc867737704",
+  "links": [
+   "https://katana.network",
+   "https://katanascan.com",
+   "https://explorer.katanarpc.com",
+   "https://scan.codex.io/katana"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-747474.json",
+  "directoryName": "katana"
+ },
+ {
+  "id": 14,
+  "name": "Flare Mainnet",
+  "symbol": "FLR",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/flare.ts",
+  "sha": "16a2c3a260cf78f8ff834749c297dd2a665e1d3d",
+  "links": [
+   "https://flare.network",
+   "https://flare-explorer.flare.network",
+   "https://mainnet.flarescan.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-14.json",
+  "directoryName": "Flare Mainnet"
+ },
+ {
+  "id": 96,
+  "name": "KUB Mainnet",
+  "symbol": "KUB",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/bitkub.ts",
+  "sha": "c95bc33352b8c8400da3dfe4acf2eb85f57e63b7",
+  "links": [
+   "https://www.kubchain.com/",
+   "https://www.bkcscan.com",
+   "https://kubscan.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-96.json",
+  "directoryName": "KUB Mainnet"
+ },
+ {
+  "id": 321,
+  "name": "KCC Mainnet",
+  "symbol": "KCS",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/kcc.ts",
+  "sha": "7a8845c832ebe1d706c3fd04a668c039ebb01458",
+  "links": [
+   "https://kcc.io",
+   "https://explorer.kcc.io",
+   "https://scan.codex.io/kcs"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-321.json",
+  "directoryName": "KCC Mainnet"
+ },
+ {
+  "id": 995,
+  "name": "5ireChain",
+  "symbol": "5IRE",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/5ireChain.ts",
+  "sha": "b63a0cf5c454c30fcd9a62dd1cb95bd2831808ac",
+  "links": [
+   "https://5ire.org",
+   "https://5irescan.io/",
+   "https://5irescan.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-995.json",
+  "directoryName": "5ireChain Mainnet"
+ },
+ {
+  "id": 1030,
+  "name": "Conflux eSpace",
+  "symbol": "CFX",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/confluxESpace.ts",
+  "sha": "c629af87f609828a85c6434dee2617fee3952a19",
+  "links": [
+   "https://confluxnetwork.org",
+   "https://evm.confluxscan.org",
+   "https://evm.confluxscan.net"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-1030.json",
+  "directoryName": "Conflux eSpace"
+ },
+ {
+  "id": 2021,
+  "name": "Edgeware EdgeEVM Mainnet",
+  "symbol": "EDG",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/edgeware.ts",
+  "sha": "1f836137f71112de135edf678e563337fd2baeb0",
+  "links": [
+   "https://edgeware.io",
+   "https://edgscan.live",
+   "https://edgscan.ink"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-2021.json",
+  "directoryName": "Edgeware EdgeEVM Mainnet"
+ },
+ {
+  "id": 7171,
+  "name": "Bitrock Mainnet",
+  "symbol": "BROCK",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/bitrock.ts",
+  "sha": "bfae4ac9d333cae96a20aeaa44b1141c66b79020",
+  "links": [
+   "https://bit-rock.io",
+   "https://explorer.bit-rock.io",
+   "https://brockscan.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-7171.json",
+  "directoryName": "Bitrock Mainnet"
+ },
+ {
+  "id": 33979,
+  "name": "Funki",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/funkiMainnet.ts",
+  "sha": "f8e93c1407f60c0e3c770d9666096020cfccaea3",
+  "links": [
+   "https://funkichain.com",
+   "https://funkiscan.io",
+   "https://explorer.funkichain.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-33979.json",
+  "directoryName": "Funki"
+ },
+ {
+  "id": 41923,
+  "name": "EDU Chain",
+  "symbol": "EDU",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/eduChain.ts",
+  "sha": "408e35390453b908ff34e349e7cd424a4dc8a1c1",
+  "links": [
+   "https://raas.gelato.network/rollups/details/public/edu-chain",
+   "https://explorer.educhain.xyz/",
+   "https://educhain.blockscout.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-41923.json",
+  "directoryName": "EDU Chain"
+ },
+ {
+  "id": 42170,
+  "name": "Arbitrum Nova",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/arbitrumNova.ts",
+  "sha": "9df552ffed90f5e1ce2a40076e3e733230881fb6",
+  "links": [
+   "https://arbitrum.io",
+   "https://nova.arbiscan.io",
+   "https://nova-explorer.arbitrum.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-42170.json",
+  "directoryName": "Arbitrum Nova"
+ },
+ {
+  "id": 43419,
+  "name": "Gunz Mainnet",
+  "symbol": "GUN",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/gunz.ts",
+  "sha": "f307a06247e1ae0b405d194d425793bc570767a2",
+  "links": [
+   "https://gunbygunz.com",
+   "https://gunzscan.io/",
+   "https://gunzscan.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-43419.json",
+  "directoryName": "GUNZ"
+ },
+ {
+  "id": 53935,
+  "name": "DFK Chain",
+  "symbol": "JEWEL",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/dfk.ts",
+  "sha": "3b0faf2e60a182ffb81dc6dd53a7fb66289675a2",
+  "links": [
+   "https://defikingdoms.com",
+   "https://subnets.avax.network/defi-kingdoms",
+   "https://explorer.dfkchain.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-53935.json",
+  "directoryName": "DFK Chain"
+ },
+ {
+  "id": 21000000,
+  "name": "Corn",
+  "symbol": "BTCN",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/corn.ts",
+  "sha": "d4d3a491f05c5d920d3b69fa338578c0a87655e6",
+  "links": [
+   "https://usecorn.com",
+   "https://cornscan.io",
+   "https://maizenet-explorer.usecorn.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-21000000.json",
+  "directoryName": "Corn"
+ },
+ {
+  "id": 1313161554,
+  "name": "Aurora",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/aurora.ts",
+  "sha": "20dcb74ba17853fec8e56419d51e468b619af5cb",
+  "links": [
+   "https://aurora.dev",
+   "https://aurorascan.dev",
+   "https://explorer.aurora.dev"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-1313161554.json",
+  "directoryName": "Aurora Mainnet"
+ },
+ {
+  "id": 2,
+  "name": "Expanse Network",
+  "symbol": "EXP",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/expanse.ts",
+  "sha": "bfb833525ca2dd4f79360a9dc1ad8c70f03896d3",
+  "links": [
+   "https://expanse.tech",
+   "https://explorer.expanse.tech"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-2.json",
+  "directoryName": "Expanse Network"
+ },
+ {
+  "id": 20,
+  "name": "Elastos Smart Chain",
+  "symbol": "ELA",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/elastos.ts",
+  "sha": "aa490c86f8f2316c3604e8b5479cb6df7e1a40ae",
+  "links": [
+   "https://www.elastos.org/",
+   "https://esc.elastos.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-20.json",
+  "directoryName": "Elastos Smart Chain"
+ },
+ {
+  "id": 24,
+  "name": "KardiaChain Mainnet",
+  "symbol": "KAI",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/kardiaChain.ts",
+  "sha": "be1079f21be7b68e273ff2924ab378a77ffbde5f",
+  "links": [
+   "https://kardiachain.io",
+   "https://explorer.kardiachain.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-24.json",
+  "directoryName": "KardiaChain Mainnet"
+ },
+ {
+  "id": 44,
+  "name": "Crab Network",
+  "symbol": "CRAB",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/crab.ts",
+  "sha": "e3cfe19548ddd05c245af87ee20331376d7a3e32",
+  "links": [
+   "https://crab.network/",
+   "https://crab-scan.darwinia.network"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-44.json",
+  "directoryName": "Crab Network"
+ },
+ {
+  "id": 46,
+  "name": "Darwinia Network",
+  "symbol": "RING",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/darwinia.ts",
+  "sha": "58c75c1a1511b839ea0b87754c67c40489d3b846",
+  "links": [
+   "https://darwinia.network",
+   "https://explorer.darwinia.network"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-46.json",
+  "directoryName": "Darwinia Network"
+ },
+ {
+  "id": 47,
+  "name": "Acria IntelliChain",
+  "symbol": "ACRIA",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/acria.ts",
+  "sha": "62cd8fab6f9e9a5c72c4a62b28cd3d8dceccaccc",
+  "links": [
+   "https://acria.ai",
+   "https://explorer.acria.ai"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-47.json",
+  "directoryName": "Acria IntelliChain"
+ },
+ {
+  "id": 52,
+  "name": "CoinEx Mainnet",
+  "symbol": "cet",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/coinex.ts",
+  "sha": "09c1f33fddb6973be9dfc19ee044b26259494550",
+  "links": [
+   "https://www.coinex.org/",
+   "https://www.coinex.net"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-52.json",
+  "directoryName": "CoinEx Smart Chain Mainnet"
+ },
+ {
+  "id": 60,
+  "name": "GoChain",
+  "symbol": "GO",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/goChain.ts",
+  "sha": "cf1909a706656e2b62a95cf645798110ce554d9f",
+  "links": [
+   "https://gochain.io",
+   "https://explorer.gochain.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-60.json",
+  "directoryName": "GoChain"
+ },
+ {
+  "id": 74,
+  "name": "IDChain Mainnet",
+  "symbol": "EIDI",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/idchain.ts",
+  "sha": "6db91cd359954392dcaffca07f6ba1251cff2b99",
+  "links": [
+   "https://idchain.one/begin/",
+   "https://explorer.idchain.one"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-74.json",
+  "directoryName": "IDChain Mainnet"
+ },
+ {
+  "id": 81,
+  "name": "Japan Open Chain Mainnet",
+  "symbol": "JOC",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/jocMainnet.ts",
+  "sha": "e3783b1085165e282fd4954353762283d6b96cb6",
+  "links": [
+   "https://www.japanopenchain.org/",
+   "https://explorer.japanopenchain.org"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-81.json",
+  "directoryName": "Japan Open Chain Mainnet"
+ },
+ {
+  "id": 86,
+  "name": "GateChain Mainnet",
+  "symbol": "GT",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/gatechain.ts",
+  "sha": "1976b6d59673f7f6ef8c156e0377279407cb4e70",
+  "links": [
+   "https://www.gatechain.io",
+   "https://www.gatescan.org"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-86.json",
+  "directoryName": "GateChain Mainnet"
+ },
+ {
+  "id": 112,
+  "name": "Coinbit Mainnet",
+  "symbol": "GIDR",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/coinbit.ts",
+  "sha": "51e1594699f2cf50d8e91645431783d55c90ac74",
+  "links": [
+   "https://crypto.stockbit.com/",
+   "https://coinbit-explorer.chain.sbcrypto.app"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-112.json",
+  "directoryName": "Coinbit Mainnet"
+ },
+ {
+  "id": 119,
+  "name": "ENULS Mainnet",
+  "symbol": "NULS",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/enuls.ts",
+  "sha": "9645f437ed84da587c17e0a56d00a036c443e66b",
+  "links": [
+   "https://nuls.io",
+   "https://evmscan.nuls.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-119.json",
+  "directoryName": "ENULS Mainnet"
+ },
+ {
+  "id": 122,
+  "name": "Fuse",
+  "symbol": "FUSE",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/fuse.ts",
+  "sha": "93380ddb0b507de7f5d6824728cdf3ebd22ac4bb",
+  "links": [
+   "https://fuse.io/",
+   "https://explorer.fuse.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-122.json",
+  "directoryName": "Fuse Mainnet"
+ },
+ {
+  "id": 168,
+  "name": "AIOZ Network",
+  "symbol": "AIOZ",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/aioz.ts",
+  "sha": "31f6ba728609e90ea71dac8372e0a5c1ac7dea38",
+  "links": [
+   "https://aioz.network",
+   "https://explorer.aioz.network"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-168.json",
+  "directoryName": "AIOZ Network"
+ },
+ {
+  "id": 177,
+  "name": "HSKChain",
+  "symbol": "HSK",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/hashKeyChain.ts",
+  "sha": "39edf78d14f9d2569a43ffa3256ead47ef1e97f2",
+  "links": [
+   "https://hskchain.net",
+   "https://hsk.blockscout.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-177.json",
+  "directoryName": "HSKChain"
+ },
+ {
+  "id": 179,
+  "name": "ABEY Mainnet",
+  "symbol": "ABEY",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/abey.ts",
+  "sha": "e484d455354399e418fb7fe245af3ba731107829",
+  "links": [
+   "https://abey.com",
+   "https://abeyscan.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-179.json",
+  "directoryName": "Abey Mainnet"
+ },
+ {
+  "id": 183,
+  "name": "Ethernity",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/ethernity.ts",
+  "sha": "da948257659b4ded7775f3f3ad4217fd9bbf33ab",
+  "links": [
+   "https://www.ethernity.io",
+   "https://ernscan.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-183.json",
+  "directoryName": "Ethernity"
+ },
+ {
+  "id": 223,
+  "name": "B2",
+  "symbol": "BTC",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/bsquared.ts",
+  "sha": "f69eecc61a2208d67ef2eaa5ae4e3baa60237c7a",
+  "links": [
+   "https://www.bsquared.network",
+   "https://explorer.bsquared.network"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-223.json",
+  "directoryName": "B2 Mainnet"
+ },
+ {
+  "id": 246,
+  "name": "Energy Mainnet",
+  "symbol": "EWT",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/energy.ts",
+  "sha": "e0dc7765c5ab943d5d44a02e5e1bbfd626c99751",
+  "links": [
+   "https://energyweb.org",
+   "https://explorer.energyweb.org"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-246.json",
+  "directoryName": "Energy Web Chain"
+ },
+ {
+  "id": 252,
+  "name": "Fraxtal",
+  "symbol": "FRAX",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/fraxtal.ts",
+  "sha": "9c5246d049cee891267ec37196f278c01be8bc9a",
+  "links": [
+   "https://mainnet.frax.com",
+   "https://fraxscan.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-252.json",
+  "directoryName": "Fraxtal"
+ },
+ {
+  "id": 260,
+  "name": "Guru Network Mainnet",
+  "symbol": "GURU",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/guruNetwork.ts",
+  "sha": "5fe44849548ab1e8e173938d3cc9ea300a62ada2",
+  "links": [
+   "https://gurunetwork.ai",
+   "https://scan.gurunetwork.ai"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-260.json",
+  "directoryName": "Guru Network"
+ },
+ {
+  "id": 269,
+  "name": "High Performance Blockchain",
+  "symbol": "HPB",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/hpb.ts",
+  "sha": "552209616ac488e940ca05b091aafc34cb4da5f1",
+  "links": [
+   "https://hpb.io",
+   "https://hscan.org"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-269.json",
+  "directoryName": "High Performance Blockchain"
+ },
+ {
+  "id": 388,
+  "name": "Cronos zkEVM Mainnet",
+  "symbol": "zkCRO",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/cronoszkEVM.ts",
+  "sha": "49c4405b879eb30a98da24aaa28345efd0966aad",
+  "links": [
+   "https://cronos.org/zkevm",
+   "https://explorer.zkevm.cronos.org"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-388.json",
+  "directoryName": "Cronos zkEVM Mainnet"
+ },
+ {
+  "id": 478,
+  "name": "Form Network",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/form.ts",
+  "sha": "114b9b2f3de4b2d14c88868341e5fb7f2881a726",
+  "links": [
+   "https://info.form.network",
+   "https://explorer.form.network"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-478.json",
+  "directoryName": "Form Network"
+ },
+ {
+  "id": 680,
+  "name": "Jasmy Chain",
+  "symbol": "JASMY",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/jasmyChain.ts",
+  "sha": "0742733c94691ed4143fe1b633f803da15a1cd9e",
+  "links": [
+   "https://jasmy.global",
+   "https://explorer.jasmyscan.net"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-680.json",
+  "directoryName": "JasmyChain"
+ },
+ {
+  "id": 686,
+  "name": "Karura",
+  "symbol": "KAR",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/karura.ts",
+  "sha": "5bca54f31d3463626e4e1ee210c750379c8c68e2",
+  "links": [
+   "https://acala.network/karura",
+   "https://blockscout.karura.network"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-686.json",
+  "directoryName": "Karura Network"
+ },
+ {
+  "id": 824,
+  "name": "Daily Network Mainnet",
+  "symbol": "DLY",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/dailyNetwork.ts",
+  "sha": "dc46a6167cd8dcef3bd800968da88b6fcc351ae4",
+  "links": [
+   "https://dailycrypto.net",
+   "https://explorer.mainnet.dailycrypto.net"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-824.json",
+  "directoryName": "Daily Network Mainnet"
+ },
+ {
+  "id": 1039,
+  "name": "Bronos",
+  "symbol": "BRO",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/bronos.ts",
+  "sha": "dd09eee544447ada37d4de788d1815a3e326bf41",
+  "links": [
+   "https://bronos.org",
+   "https://broscan.bronos.org"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-1039.json",
+  "directoryName": "Bronos Mainnet"
+ },
+ {
+  "id": 1130,
+  "name": "DeFiChain EVM Mainnet",
+  "symbol": "DFI",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/defichainEvm.ts",
+  "sha": "fae937e093835fbe85da30b8b1b3b2cb1e05b872",
+  "links": [
+   "https://meta.defichain.com/",
+   "https://meta.defiscan.live"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-1130.json",
+  "directoryName": "DeFiChain EVM Network Mainnet"
+ },
+ {
+  "id": 1215,
+  "name": "ADF Chain",
+  "symbol": "ADF",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/adf.ts",
+  "sha": "ecd627269d11a9895e651b2836018a39536f72a3",
+  "links": [
+   "https://www.adfstarworld.com/",
+   "https://explorer.adftechnology.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-1215.json",
+  "directoryName": "ADF Chain"
+ },
+ {
+  "id": 2000,
+  "name": "Dogechain",
+  "symbol": "WDOGE",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/dogechain.ts",
+  "sha": "15c7a4673546623c48af70d04d431c29579798e7",
+  "links": [
+   "https://dogechain.dog",
+   "https://explorer.dogechain.dog"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-2000.json",
+  "directoryName": "Dogechain Mainnet"
+ },
+ {
+  "id": 2026,
+  "name": "Edgeless Network",
+  "symbol": "EwETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/edgeless.ts",
+  "sha": "a918015b547c240c37e9a0f31a56e61e4f5f95eb",
+  "links": [
+   "https://edgeless.network",
+   "https://explorer.edgeless.network"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-2026.json",
+  "directoryName": "Edgeless Network"
+ },
+ {
+  "id": 2345,
+  "name": "GOAT",
+  "symbol": "BTC",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/goat.ts",
+  "sha": "863c3be62c18f2310eb8f992c3ff16f46d484292",
+  "links": [
+   "https://www.goat.network",
+   "https://explorer.goat.network"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-2345.json",
+  "directoryName": "GOAT Network"
+ },
+ {
+  "id": 2828,
+  "name": "CandyChain",
+  "symbol": "CANDY",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/candyChain.ts",
+  "sha": "abfdcce12315f0162ec5d14bfef9983f9fd76c42",
+  "links": [
+   "https://candychain.io",
+   "https://streams.candychain.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-2828.json",
+  "directoryName": "CandyChain"
+ },
+ {
+  "id": 2911,
+  "name": "HYCHAIN",
+  "symbol": "TOPIA",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/hychain.ts",
+  "sha": "a58e9b0ca3928a93ab174e13fa12312ecc7461a3",
+  "links": [
+   "https://www.hychain.com",
+   "https://explorer.hychain.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-2911.json",
+  "directoryName": "HYCHAIN"
+ },
+ {
+  "id": 3637,
+  "name": "Botanix",
+  "symbol": "BTC",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/botanix.ts",
+  "sha": "652a440133d8e6a9bff9973889ebdc7f3f13063b",
+  "links": [
+   "https://botanixlabs.com",
+   "https://botanixscan.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-3637.json",
+  "directoryName": "Botanix Mainnet"
+ },
+ {
+  "id": 3737,
+  "name": "Crossbell",
+  "symbol": "CSB",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/crossbell.ts",
+  "sha": "4ecfb9ed825b6f186547be5e0dce201920c083c6",
+  "links": [
+   "https://crossbell.io",
+   "https://scan.crossbell.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-3737.json",
+  "directoryName": "Crossbell"
+ },
+ {
+  "id": 4114,
+  "name": "Citrea Mainnet",
+  "symbol": "cBTC",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/citrea.ts",
+  "sha": "f1bc0b521413a6458a23e63765d615c57bd6915d",
+  "links": [
+   "https://citrea.xyz",
+   "https://explorer.mainnet.citrea.xyz"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-4114.json",
+  "directoryName": "Citrea Mainnet"
+ },
+ {
+  "id": 4158,
+  "name": "CrossFi Mainnet",
+  "symbol": "XFI",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/crossfi.ts",
+  "sha": "4b364bed89f5a2b7b93d6813b23a8adf38c1fbf3",
+  "links": [
+   "https://crossfi.org",
+   "https://xfiscan.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-4158.json",
+  "directoryName": "CrossFi Mainnet"
+ },
+ {
+  "id": 4337,
+  "name": "Beam",
+  "symbol": "BEAM",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/beam.ts",
+  "sha": "96039fd8775789fc78b9773e166fd99b1d272dd6",
+  "links": [
+   "https://www.onbeam.com",
+   "https://subnets.avax.network/beam"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-4337.json",
+  "directoryName": "Beam"
+ },
+ {
+  "id": 5112,
+  "name": "Ham",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/ham.ts",
+  "sha": "f868d612938a614f01598227ef97d3b290ddb1d1",
+  "links": [
+   "https://ham.fun",
+   "https://explorer.ham.fun"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-5112.json",
+  "directoryName": "Ham"
+ },
+ {
+  "id": 5234,
+  "name": "Humanode",
+  "symbol": "HMND",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/humanode.ts",
+  "sha": "41ace8e6c661000ac5b92c1a22a126c1ee9a48e9",
+  "links": [
+   "https://humanode.io",
+   "https://humanode.subscan.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-5234.json",
+  "directoryName": "Humanode Mainnet"
+ },
+ {
+  "id": 5424,
+  "name": "edeXa",
+  "symbol": "EDX",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/edexa.ts",
+  "sha": "bac296c603d8002211cf5da0ace4d987fac0bb04",
+  "links": [
+   "https://edexa.network/",
+   "https://explorer.edexa.network"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-5424.json",
+  "directoryName": "edeXa Mainnet"
+ },
+ {
+  "id": 6001,
+  "name": "BounceBit Mainnet",
+  "symbol": "BB",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/bounceBit.ts",
+  "sha": "0d5ce7054badff53c68675a69bfe65629e187b3a",
+  "links": [
+   "https://bouncebit.io",
+   "https://bbscan.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-6001.json",
+  "directoryName": "BounceBit Mainnet"
+ },
+ {
+  "id": 7200,
+  "name": "exSat Network",
+  "symbol": "BTC",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/exSat.ts",
+  "sha": "89fda4915333e3fba85c64028fa7289c43fbfee8",
+  "links": [
+   "https://exsat.network/",
+   "https://scan.exsat.network"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-7200.json",
+  "directoryName": "exSat Mainnet"
+ },
+ {
+  "id": 7560,
+  "name": "Cyber",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/cyber.ts",
+  "sha": "96b374ce95b4d9e504d63261c42dcdc0c8bd24f6",
+  "links": [
+   "https://cyber.co/",
+   "https://cyberscan.co"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-7560.json",
+  "directoryName": "Cyber Mainnet"
+ },
+ {
+  "id": 7979,
+  "name": "DOS Chain",
+  "symbol": "DOS",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/dosChain.ts",
+  "sha": "8d14044325c16ec8f69b807d1ab97c0ff6355b30",
+  "links": [
+   "https://doschain.com",
+   "https://doscan.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-7979.json",
+  "directoryName": "DOS Chain"
+ },
+ {
+  "id": 8333,
+  "name": "B3",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/b3.ts",
+  "sha": "9df9dff0c569c73822ff3f6817216978e182195f",
+  "links": [
+   "https://b3.fun",
+   "https://explorer.b3.fun"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-8333.json",
+  "directoryName": "B3"
+ },
+ {
+  "id": 8668,
+  "name": "Hela Mainnet",
+  "symbol": "HLUSD",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/hela.ts",
+  "sha": "dced4ac8b1469e615ec7f7928968eb01d5d41271",
+  "links": [
+   "https://helalabs.com",
+   "https://mainnet-blockexplorer.helachain.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-8668.json",
+  "directoryName": "Hela Official Runtime Mainnet"
+ },
+ {
+  "id": 8899,
+  "name": "JB Chain",
+  "symbol": "JBC",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/jbc.ts",
+  "sha": "5e57e0aa77fec825d2faf9e3806389ad1d1c607b",
+  "links": [
+   "https://jibchain.net",
+   "https://exp-l1.jibchain.net"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-8899.json",
+  "directoryName": "JIBCHAIN L1"
+ },
+ {
+  "id": 10242,
+  "name": "Arthera",
+  "symbol": "AA",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/arthera.ts",
+  "sha": "6194029cdeccbb7280e64710c40362f88a573690",
+  "links": [
+   "https://docs.arthera.net/build/developing-sc/using-hardhat",
+   "https://explorer.arthera.net"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-10242.json",
+  "directoryName": "Arthera Mainnet"
+ },
+ {
+  "id": 12323,
+  "name": "Huddle01 dRTC Chain",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/huddle01Mainnet.ts",
+  "sha": "c6578718f6f7ea3a84a07913747d8701b8241a4a",
+  "links": [
+   "https://huddle01.com/",
+   "https://huddle01.calderaexplorer.xyz"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-12323.json",
+  "directoryName": "Huddle01 dRTC Chain"
+ },
+ {
+  "id": 12324,
+  "name": "L3X Protocol",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/l3x.ts",
+  "sha": "02b3a219c6be77c508dbc2e3ab349c96d42fbac9",
+  "links": [
+   "https://l3x.com",
+   "https://explorer.l3x.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-12324.json",
+  "directoryName": "L3X Protocol"
+ },
+ {
+  "id": 13371,
+  "name": "Immutable zkEVM",
+  "symbol": "IMX",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/immutableZkEvm.ts",
+  "sha": "634a7de583ead36209d86becfec1b1cff79a711f",
+  "links": [
+   "https://www.immutable.com",
+   "https://explorer.immutable.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-13371.json",
+  "directoryName": "Immutable zkEVM"
+ },
+ {
+  "id": 16507,
+  "name": "Genesys Mainnet",
+  "symbol": "GSYS",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/genesys.ts",
+  "sha": "3250d801a75f431f9c6597b451598bb1deae8a49",
+  "links": [
+   "https://www.genesys.network/",
+   "https://gchainexplorer.genesys.network"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-16507.json",
+  "directoryName": "Genesys Mainnet"
+ },
+ {
+  "id": 16661,
+  "name": "0G Mainnet",
+  "symbol": "0G",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/0gMainnet.ts",
+  "sha": "8a8551537ad61e5d13f4cda1bf8c8d1872f61068",
+  "links": [
+   "https://0g.ai",
+   "https://chainscan.0g.ai"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-16661.json",
+  "directoryName": "0G Mainnet"
+ },
+ {
+  "id": 23451,
+  "name": "DreyerX Mainnet",
+  "symbol": "DRX",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/dreyerxMainnet.ts",
+  "sha": "19c64b3e7d0dd5b2b3cc1d8979c555a88f0b8b31",
+  "links": [
+   "https://dreyerx.com",
+   "https://scan.dreyerx.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-23451.json",
+  "directoryName": "DreyerX Mainnet"
+ },
+ {
+  "id": 25363,
+  "name": "Fluent",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/fluent.ts",
+  "sha": "035f68c82776e941b19719e0d3dc0b7f8ded7467",
+  "links": [
+   "https://www.fluent.xyz/",
+   "https://fluentscan.xyz"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-25363.json",
+  "directoryName": "Fluent"
+ },
+ {
+  "id": 32520,
+  "name": "Bitgert Mainnet",
+  "symbol": "Brise",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/bitgert.ts",
+  "sha": "1c452aa609a34a4a60c86738f553c148335a6e26",
+  "links": [
+   "https://bitgert.com/",
+   "https://brisescan.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-32520.json",
+  "directoryName": "Bitgert Mainnet"
+ },
+ {
+  "id": 32659,
+  "name": "Fusion Mainnet",
+  "symbol": "FSN",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/fusion.ts",
+  "sha": "36c61ca0ccb0a4cc7cab554fb6793e683a932896",
+  "links": [
+   "https://fusion.org",
+   "https://fsnscan.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-32659.json",
+  "directoryName": "Fusion Mainnet"
+ },
+ {
+  "id": 33139,
+  "name": "ApeChain",
+  "symbol": "APE",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/apeChain.ts",
+  "sha": "b695ebd19ec7453307a1e897cf220399f55c9bf6",
+  "links": [
+   "https://apechain.com",
+   "https://apescan.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-33139.json",
+  "directoryName": "ApeChain"
+ },
+ {
+  "id": 36900,
+  "name": "ADI_Chain",
+  "symbol": "ADI",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/adi.ts",
+  "sha": "442a0282ff57ba54d44db8e18e2414c4d36ad75f",
+  "links": [
+   "https://adifoundation.ai",
+   "https://explorer.adifoundation.ai"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-36900.json",
+  "directoryName": "ADI Chain"
+ },
+ {
+  "id": 38833,
+  "name": "Igra Network",
+  "symbol": "iKAS",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/igra.ts",
+  "sha": "87fa029d265b0c377593fcd18221f8b603c434aa",
+  "links": [
+   "https://igralabs.com",
+   "https://explorer.igralabs.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-38833.json",
+  "directoryName": "Igra Network"
+ },
+ {
+  "id": 41455,
+  "name": "Aleph Zero",
+  "symbol": "AZERO",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/alephZero.ts",
+  "sha": "52ce4135a2906407cef1848cad06d83464e79a11",
+  "links": [
+   "https://alephzero.org/",
+   "https://evm-explorer.alephzero.org"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-41455.json",
+  "directoryName": "Aleph Zero EVM"
+ },
+ {
+  "id": 42420,
+  "name": "AssetChain Mainnet",
+  "symbol": "RWA",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/assetChain.ts",
+  "sha": "8f74d23111c8709a48aacedc6dd8da500d65dc5a",
+  "links": [
+   "https://docs.assetchain.org",
+   "https://scan.assetchain.org"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-42420.json",
+  "directoryName": "Asset Chain Mainnet"
+ },
+ {
+  "id": 42793,
+  "name": "Etherlink",
+  "symbol": "XTZ",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/etherlink.ts",
+  "sha": "73915cb814da8c314f23b87cff7294bfc6e5319f",
+  "links": [
+   "https://etherlink.com",
+   "https://explorer.etherlink.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-42793.json",
+  "directoryName": "Etherlink Mainnet"
+ },
+ {
+  "id": 43111,
+  "name": "Hemi",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/hemi.ts",
+  "sha": "8cd6673a171c6d39acee256416dba1dc88224ab2",
+  "links": [
+   "https://hemi.xyz",
+   "https://explorer.hemi.xyz"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-43111.json",
+  "directoryName": "Hemi"
+ },
+ {
+  "id": 45003,
+  "name": "Juneo JUNE-Chain",
+  "symbol": "JUNE",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/juneo.ts",
+  "sha": "f2d1e73ec5ddad4c6011aee835fad6960ec2b5ff",
+  "links": [
+   "https://juneo.com/",
+   "https://juneoscan.io/chain/2"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-45003.json",
+  "directoryName": "Juneo JUNE-Chain"
+ },
+ {
+  "id": 52014,
+  "name": "Electroneum Mainnet",
+  "symbol": "ETN",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/electroneum.ts",
+  "sha": "7965f158d0868da11b7213e56834f0bf6cc968cf",
+  "links": [
+   "https://electroneum.com",
+   "https://blockexplorer.electroneum.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-52014.json",
+  "directoryName": "Electroneum Mainnet"
+ },
+ {
+  "id": 60808,
+  "name": "BOB",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/bob.ts",
+  "sha": "378ef6e19360a41522af1d4f34fb519dca50ec46",
+  "links": [
+   "https://gobob.xyz",
+   "https://explorer.gobob.xyz"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-60808.json",
+  "directoryName": "BOB"
+ },
+ {
+  "id": 63157,
+  "name": "Geist Mainnet",
+  "symbol": "GHST",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/geist.ts",
+  "sha": "346e883c52f4da5784dbd5dd3150e6958a8a2941",
+  "links": [
+   "https://playongeist.com",
+   "https://geist-mainnet.explorer.alchemy.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-63157.json",
+  "directoryName": "Geist Mainnet"
+ },
+ {
+  "id": 71402,
+  "name": "Godwoken Mainnet",
+  "symbol": "pCKB",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/godwoken.ts",
+  "sha": "f6b07335bdfece89c51790b6129fbf35933c1c15",
+  "links": [
+   "https://www.nervos.org",
+   "https://v1.gwscan.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-71402.json",
+  "directoryName": "Godwoken Mainnet"
+ },
+ {
+  "id": 73115,
+  "name": "ICB Network",
+  "symbol": "ICBX",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/icbNetwork.ts",
+  "sha": "3b6d039fa55ef60f1db514cff1d1196aa91135fc",
+  "links": [
+   "https://icb.network",
+   "https://icbscan.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-73115.json",
+  "directoryName": "ICB Network"
+ },
+ {
+  "id": 80931,
+  "name": "Forta Chain",
+  "symbol": "FORT",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/forta.ts",
+  "sha": "af2658c143673e7a940f111726da591083276d56",
+  "links": [
+   "https://www.forta.org/",
+   "https://explorer.forta.org"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-80931.json",
+  "directoryName": "Forta Chain"
+ },
+ {
+  "id": 81224,
+  "name": "Codex",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/codex.ts",
+  "sha": "b60cf6e7c73c98419ecb5f52e8012ec5639bf935",
+  "links": [
+   "https://www.codex.xyz/",
+   "https://explorer.codex.xyz"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-81224.json",
+  "directoryName": "Codex"
+ },
+ {
+  "id": 86608,
+  "name": "CpChain",
+  "symbol": "CP",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/cpchain.ts",
+  "sha": "f5e49dad04ceaa4cb3a690614039e9dda880a499",
+  "links": [
+   "https://cpchain.com",
+   "https://explorer.cpchain.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-86608.json",
+  "directoryName": "CpChain Mainnet"
+ },
+ {
+  "id": 102030,
+  "name": "Creditcoin",
+  "symbol": "CTC",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/creditCoin3Mainnet.ts",
+  "sha": "4ad773004d2f2a66af05d39e2542c1aab2fc7dde",
+  "links": [
+   "https://ctcchain.org",
+   "https://creditcoin.blockscout.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-102030.json",
+  "directoryName": "CTC Chain"
+ },
+ {
+  "id": 190415,
+  "name": "HPP Mainnet",
+  "symbol": "ETH",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/hpp.ts",
+  "sha": "e1b41b1c6f4d0699c94a5dd33b91b77296a30603",
+  "links": [
+   "https://www.hpp.io",
+   "https://explorer.hpp.io"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-190415.json",
+  "directoryName": "HPP Mainnet"
+ },
+ {
+  "id": 200901,
+  "name": "Bitlayer Mainnet",
+  "symbol": "BTC",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/bitlayer.ts",
+  "sha": "727fd6531f0f62bd19e7b3161233e936caaf2446",
+  "links": [
+   "https://docs.bitlayer.org/",
+   "https://www.btrscan.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-200901.json",
+  "directoryName": "Bitlayer Mainnet"
+ },
+ {
+  "id": 440017,
+  "name": "Graphite Network",
+  "symbol": "@G",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/graphite.ts",
+  "sha": "c9e5ccbade8de859f8682c23945685ab2f5ee01d",
+  "links": [
+   "https://atgraphite.com/",
+   "https://main.atgraphite.com"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-440017.json",
+  "directoryName": "Graphite Mainnet"
+ },
+ {
+  "id": 641230,
+  "name": "Bear Network Chain Mainnet",
+  "symbol": "BRNKC",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/bearNetworkChainMainnet.ts",
+  "sha": "0996564b87f0cbb94b6fb17358145d078bc5b24d",
+  "links": [
+   "https://bearnetwork.net",
+   "https://brnkscan.bearnetwork.net"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-641230.json",
+  "directoryName": "Bear Network Chain Mainnet"
+ },
+ {
+  "id": 984122,
+  "name": "Forma",
+  "symbol": "TIA",
+  "ref": "https://github.com/wevm/viem/blob/main/src/chains/definitions/forma.ts",
+  "sha": "61202b95d9ca1fec95569e9bfbeb94fe52d0e402",
+  "links": [
+   "https://forma.art",
+   "https://explorer.forma.art"
+  ],
+  "directory": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-984122.json",
+  "directoryName": "Forma"
+ }
+]
