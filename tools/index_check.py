@@ -65,8 +65,8 @@ def calculate(rows):
     return len(seen), known, live, round(100 * live / known, 1)
 
 
-def read_table():
-    with TABLE.open(encoding='utf-8', newline='') as f:
+def read_table(path=TABLE):
+    with path.open(encoding='utf-8', newline='') as f:
         reader = csv.DictReader(f, strict=True)
         if reader.fieldnames != FIELDS:
             raise ValueError('Unexpected columns')

@@ -14,6 +14,8 @@ On December 18, 2026, **6 of 53 classified networks (11.3%)** had a documented m
 
 To help review an unclassified network, find its question in the CSV and [submit public evidence](https://github.com/Lattivane/quantum-intelligence/issues/new?template=evidence.md).
 
+[Developer API](API.md) · [Historical versions](data/history.csv) · [Release notes](CHANGELOG.md)
+
 ## Overview
 
 LATTIVANE provides research, analytics and interactive tools for understanding the transition toward post-quantum cryptography.
