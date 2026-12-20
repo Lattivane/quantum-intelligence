@@ -40,7 +40,7 @@ async function init(){
  <small class="eyebrow">${t('RESEARCH SNAPSHOT','ДАТА ОБЗОРА')}　/　${m.reviewed}</small>
  <h1>${t('Research dashboard','Панель исследований')}</h1>
  <p>${t('Track documented changes in transaction authorization. Each release reflects the evidence available at review.','Здесь показано, как менялись сведения о подписи транзакций. Каждый выпуск отражает данные на дату проверки.')}</p>
- <nav>${['history','evidence','quality','api','open'].map((k,i)=>`<a href="#${k}">${names[i]} ↓</a>`).join('')}</nav>
+ <nav><a href="https://lattivane.com/gri/${t('en','ru')}/index.html">${t('Network directory','Каталог сетей')} ↗</a>${['history','evidence','quality','api','open'].map((k,i)=>`<a href="#${k}">${names[i]} ↓</a>`).join('')}</nav>
  ${cards([[t('Tracked','Всего сетей'),m.total],[t('Classified','Изучено'),m.classified],[t('Open questions','Открытых вопросов'),q.questions],[t('Mainnet','Основная сеть'),m.mainnet+' / '+m.classified]])}
  <section id="history"><h2>${t('Classified networks by release','Число изученных сетей по версиям')}</h2>
  <p>${t('Select a bar to see changes since the previous release. The horizontal axis follows publication order.','Выберите столбец для сравнения с предыдущей версией. Выпуски расположены в порядке публикации.')}</p>
@@ -108,7 +108,7 @@ ${r.question||''}
 
 Public issue. Do not include private information. Use SECURITY.md for security reports.`)
    return `<details><summary><b>${esc(r.ticker)} · ${esc(r.network)}</b>　${stage(r.stage)} · ${r.sources.length} ↗</summary>
-   <p>${esc(questions[r.ticker]||r.question||'')}</p>
+   <a href="https://lattivane.com/gri/${t('en','ru')}/${r.ticker.toLowerCase()}.html">${t('Timeline and report','История и отчёт')} ↗</a><p>${esc(questions[r.ticker]||r.question||'')}</p>
    ${r.sources.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u)} ↗</a>`).join('')}
    <a class="action" href="${esc(issue.href)}" target="_blank" rel="noopener">${t('Draft a public GitHub issue','Создать публичный черновик на GitHub')} ↗</a></details>`
   }).join('')||t('No matches. Try another ticker or stage.','Совпадений нет. Измените запрос или этап.')

@@ -10,6 +10,10 @@ Independent research platform tracking post-quantum readiness across blockchain 
 
 [Research dashboard](https://lattivane.com/research-desk.html) · [Панель исследований](https://lattivane.com/research-desk.html?lang=ru) · [Research API and contribution guide](RESEARCH.md) · [Dashboard source](research/index.html)
 
+## Global Research Intelligence
+
+[Network directory](https://lattivane.com/gri/en/index.html) · [Каталог сетей](https://lattivane.com/gri/ru/index.html) · [Reports, API and SDK](GLOBAL.md) · [Rebuild the site data](tools/global_build.py)
+
 ## Reproduce the Quantum Market Index
 
 On December 18, 2026, **6 of 53 classified networks (11.3%)** had a documented mainnet option or default for transaction authorization. Another 47 of the 100 tracked networks remained unclassified.

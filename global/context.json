@@ -1,0 +1,6 @@
+{
+ "checked":"2026-12-21",
+ "BTC":[["Bitcoin BIPs","https://github.com/bitcoin/bips"],["BIP 360 · P2MR","https://bips.dev/360/"],["BIP 361","https://bips.dev/361/"]],
+ "ETH":[["Ethereum · FAQ","https://pq.ethereum.org/faq/"],["Ethereum · Updates","https://pq.ethereum.org/updates/"],["Ethereum · PQ","https://pq.ethereum.org/"]],
+ "standards":[["NIST FIPS 203 · ML-KEM","https://csrc.nist.gov/pubs/fips/203/final"],["NIST FIPS 205 · SLH-DSA","https://csrc.nist.gov/pubs/fips/205/final"]]
+}

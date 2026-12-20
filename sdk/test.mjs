@@ -13,3 +13,10 @@ doc.networks[0].stage = 5;
 assert.throws(() => createIndex(doc), /stage/);
 doc.networks.push(doc.networks[0]);
 assert.throws(() => createIndex(doc), /duplicate/);
+
+import {profile, changes} from './global.mjs';
+const record = profile({ticker:'TEST',schema:1,timeline:[
+  {tracked:false,stage:null},{tracked:true,stage:null},{tracked:true,stage:0},{tracked:true,stage:0}
+]},' test ');
+assert.equal(changes(record).length,2);
+assert.throws(()=>profile(record,'../TEST'));

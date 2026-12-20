@@ -1,0 +1,47 @@
+A|Which algorithms can authorize a multisig action?|Какие алгоритмы разрешены для подписей в мультиподписной операции?
+ACA|Compare EVM+ and native extrinsics.|Сопоставить подписи EVM+ и собственных транзакций Substrate.
+ALPH|Separate address generation from spend verification.|Отделить создание адреса от проверки расходования.
+ARB|Distinguish council keys from user accounts.|Отделить ключи совета от аккаунтов пользователей.
+ASTR|Find current EVM and WASM verification rules.|Найти действующие правила EVM и WASM.
+AXL|Identify an adopted ARC covering user signatures.|Найти принятое предложение ARC о подписях пользователей.
+BERA|Check native verification independently of Solidity tooling.|Проверить нативные подписи отдельно от инструментов Solidity.
+BLAST|Compare deployed client rules with upstream OP Stack.|Сравнить активный клиент с исходным OP Stack.
+BNC|Identify the signature type for the mint extrinsic.|Определить тип подписи операции выпуска.
+BOBA|Check which transaction types the migrated client accepts.|Проверить типы транзакций после миграции клиента.
+BTTC|Locate active sender recovery code.|Найти активный код восстановления отправителя.
+CHZ|Compare signature validation with the BSC base version.|Сравнить проверку подписей с базовой версией BSC.
+CORE|Find an active client release and signed transaction format.|Найти релиз клиента и формат подписанной транзакции.
+CRO|Separate Cosmos account keys from EVM authorization.|Отделить ключи Cosmos от авторизации EVM.
+DCR|Check which alternative signature IDs are active.|Проверить активные идентификаторы альтернативных подписей.
+DGB|Trace current script checks in the maintained repository.|Проверить правила скриптов в актуальном репозитории.
+ERG|Verify mainnet script costs and wallet support.|Проверить стоимость скрипта в основной сети и поддержку кошельков.
+FLOW|List enabled algorithms separately from key rotation.|Отделить доступные алгоритмы от ротации ключей.
+FUEL|Distinguish predicates from default signed inputs.|Разделить предикаты и стандартные подписанные входы.
+GLMR|Compare native and Ethereum transaction paths.|Сравнить собственные транзакции и формат Ethereum.
+GNO|Check Safe owner migration independently of EOA changes.|Проверить миграцию владельцев Safe отдельно от EOA.
+INJ|Check enabled key types of the custom account.|Проверить разрешённые типы ключей специального аккаунта.
+KAVA|Separate Cosmos SDK and EVM signing modes.|Различить режимы подписи Cosmos SDK и EVM.
+KSM|Distinguish consensus key trials from extrinsic signing.|Отделить испытания консенсуса от подписи транзакций.
+LINEA|Distinguish proof verification from sender authorization.|Отделить проверку доказательства от авторизации отправителя.
+LTC|Check upstream inclusion and public activation flags.|Проверить принятие патча и параметры публичной активации.
+METIS|Verify the user signing path outside the sequencer.|Проверить подпись пользователя отдельно от секвенсора.
+MNT|Separate threshold operator keys from account validation.|Отделить пороговые ключи операторов от проверки аккаунта.
+MODE|Check chain-specific activation of OP Stack changes.|Проверить активацию изменений OP Stack именно в Mode.
+NEO|Inspect enabled verification contracts beyond curve support.|Найти действующие контракты проверки помимо поддержки кривой.
+ONE|Separate staking signatures and user transactions.|Разделить подписи стейкинга и транзакций пользователей.
+OSMO|Inspect account key registration in the Osmosis SDK fork.|Проверить регистрацию ключей в форке SDK Osmosis.
+RON|Compare legacy Ronin and rollup account rules.|Сравнить правила аккаунтов Ronin до и после перехода на роллап.
+ROSE|Separate consensus accounts and EVM ParaTimes.|Разделить аккаунты консенсуса и EVM ParaTimes.
+SCR|Identify wallet verification outside the zk proof.|Проверить подписи кошелька отдельно от zk-доказательства.
+SCRT|Compare public and Secret Money signing paths.|Сопоставить публичные подписи и Secret Money.
+TAIKO|Check which L2 transaction envelopes are active.|Проверить активные форматы транзакций L2.
+TLOS|Find direct Telos EVM evidence beyond Zero testnet.|Найти данные о Telos EVM за пределами тестовой Zero.
+TON|Compare standard and highload wallet contract versions.|Сравнить версии стандартных и высоконагруженных кошельков.
+VET|Check signature rules for delegated fee transactions.|Проверить подписи при делегированной оплате комиссии.
+WAVES|Distinguish scripted and ordinary accounts.|Разделить скриптовые и обычные аккаунты.
+WAXP|Identify accepted key prefixes in the deployed client.|Определить допустимые префиксы ключей активного клиента.
+WORLD|Check wallet-specific deployment beyond OP Stack plans.|Проверить внедрение в кошельке отдельно от планов OP Stack.
+XNO|Confirm the verifier used for signed state blocks.|Подтвердить механизм проверки подписанных блоков состояния.
+XYM|Check active transaction versions and signing rules.|Проверить действующие версии транзакций и правила подписи.
+ZK|Compare custom validation with default EraVM accounts.|Сравнить пользовательскую проверку с обычными аккаунтами EraVM.
+ZORA|Find a Zora release enabling specific account changes.|Найти релиз Zora с активацией изменений аккаунтов.
