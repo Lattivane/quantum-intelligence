@@ -1,5 +1,7 @@
 # LATTIVANE
 
+[Free sample report](https://lattivane.com/brief/en) · [Partner guide](pilot/README.md) · [Pricing survey](https://github.com/Lattivane/quantum-intelligence/issues/13)
+
 [Try the watchlist](https://lattivane.com/adoption/en.html#list=BTC,ETH,SOL) · [Reproduce the 100-network study](visibility/README.md) · [First contribution](https://github.com/Lattivane/quantum-intelligence/issues/8)
 
 [International pilot](https://lattivane.com/international/en.html) · [Пилотный отчёт](https://lattivane.com/international/ru.html) · [SDK downloads and research methods](international/README.md) · [Join the pilot](https://github.com/Lattivane/quantum-intelligence/issues/6)
