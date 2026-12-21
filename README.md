@@ -1,5 +1,8 @@
 # LATTIVANE
 
+[Global Trust Center](https://lattivane.com/outreach/en.html) · [Проверить данные](https://lattivane.com/outreach/ru.html) · [Offline starter kit](https://lattivane.com/outreach/starter.zip) · [Registry checks](outreach/README.md)
+
+
 [Watchlist & Terminal](https://lattivane.com/ecosystem/en.html) · [Мой список](https://lattivane.com/ecosystem/ru.html) · [API Playground](https://lattivane.com/ecosystem/en.html#play) · [Roadmap and integrations](ecosystem/README.md)
 
 [Try the API](https://lattivane.com/growth/en.html) · [Python & JavaScript](growth/README.md) · [Good first issues](https://github.com/Lattivane/quantum-intelligence/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [Research briefs](https://lattivane.com/growth/feed.xml)

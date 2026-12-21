@@ -69,20 +69,44 @@ async function start(){
   download('csv',LV.csv(list),'text/csv;charset=utf-8')
   download('json',JSON.stringify({schema:1,snapshot:data.snapshot,records:list},null,2),'application/json')
  }
+ let registry=new Map()
+ fetch('/outreach/checks.json').then(res=>res.json()).then(list=>{
+  registry=new Map(list.map(row=>[row[0],row]))
+  if(active.candidate)render()
+ }).catch(()=>{})
+ function evidence(r){
+  const check=registry.get(r.chain)
+  const stageDates=r.history.filter(x=>x.tracked&&x.stage===r.stage)
+  const detail=r.candidate?(check?esc(check[2])+' · '+esc(check[3])+' · '+esc((check[1]||'').slice(0,10)):'—'):
+    t('First appearance of this stage in the archive','Первое появление этапа в архиве')+' · '+esc(stageDates[0]?.release||'—')
+  return '<p>'+detail+'</p>'+link('/outreach/'+lang+'.html?chain='+encodeURIComponent(r.chain||'')+(r.candidate?'#registry':''),r.candidate?t('Latest registry check','Последняя сверка реестра'):t('How to read this record','Как читать данные'))
+ }
  function profile(){
   const r=active,n=r.editorial,c=r.check
   const kind={direct:t('Explicit mainnet statement','Прямое упоминание основной сети'),partial:t('Additional source needed','Нужен второй источник'),scope:t('Different scope','Другая область применения'),test:t('Test environment','Тестовая среда'),proposal:t('Proposal','Предложение')}
-  $('passport').innerHTML='<small>QUANTUM PASSPORT 4.0　/　'+r.id+'</small><h2>'+esc(r.name)+'</h2>'+star(r)+'　'+label(r)+' · '+r.date+
+  $('passport').innerHTML='<small>QUANTUM PASSPORT 5.0　/　'+r.id+'</small><h2>'+esc(r.name)+'</h2>'+star(r)+'　'+label(r)+' · '+r.date+
    (r.candidate?'<p>'+esc(r.chain)+' · '+t('Registry identity only. No adoption assessment or rank.','Подтверждена только запись реестра. Нет оценки внедрения и места в рейтинге.')+'</p>':
    '<p>'+t('Selected reference','Выбранный источник')+' · '+link(c.url,c.checked+' ↗')+' · '+(c.status==='excerpt'?t('Excerpt retrieved','Получен фрагмент'):t('Retrieval unconfirmed','Загрузка не подтверждена'))+'</p>'+
    (n?'<strong>'+esc(kind[n.kind]||n.kind)+'</strong><p>'+esc(n[lang])+' '+link(n.url,n.reviewed+' ↗')+'</p>':'<p>'+t('Source retrieval does not validate the stage.','Загрузка документа не подтверждает этап внедрения.')+'</p>')+
    (r.scope?'<p lang="en">'+esc(r.scope)+'</p>':'')+
    '<details><summary>'+t('Stage history','История оценок')+'</summary>'+r.history.filter(x=>x.tracked).map(x=>esc(x.release)+' · '+label(x)).join('<br>')+'</details>'+
    link('/review-lab/index.html?lang='+lang+'&network='+r.symbol,t('Review source','Проверить источник')))+
-   '<details><summary>'+t('References','Ссылки')+' · '+r.sources.length+'</summary>'+r.sources.map(u=>link(u,u)).join('<br>')+'</details>'+
+   evidence(r)+'<details><summary>'+t('References','Ссылки')+' · '+r.sources.length+'</summary>'+r.sources.map(u=>link(u,u)).join('<br>')+'</details>'+
    link('/authority/'+lang+'/'+r.slug+'.html','PDF / JSON ↗')+link('?id='+r.slug+'#terminal',t('Permalink','Ссылка'))+link('#play','API ↓')
  }
- function render(){stars();table();profile()}
+ function render(){
+  const target=document.activeElement
+  const area=target?.closest('#list,#passport,#stars,#chart')
+  const prop=['star','pick','group'].find(k=>target?.dataset?.[k])
+  const value=prop&&target.dataset[prop]
+  const expanded=[...$('passport').querySelectorAll('details')].map(x=>x.open)
+  stars();table();profile()
+  $('passport').querySelectorAll('details').forEach((x,i)=>x.open=!!expanded[i])
+  if(area&&value){
+   const next=[...area.querySelectorAll('button')].find(x=>x.dataset[prop]===value)
+   ;(next||group).focus({preventScroll:true})
+  }
+ }
  function endpoint(){
   token++
   const r=db.get($('key').value)
@@ -121,6 +145,7 @@ async function start(){
   }
   if(pick){
    select(db.get(pick))
+   $('passport').querySelector('button').focus({preventScroll:true})
    history.replaceState(null,'','?id='+pick+'#terminal')
    $('passport').scrollIntoView({block:'nearest'})
   }

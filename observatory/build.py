@@ -56,7 +56,7 @@ console.table(compare(data, ['BTC','ETH']))</pre></section>
         c=r['check']
         link='https://lattivane.com/authority/'+lang+'/'+k.lower()+'.html'
         widget=f'''<aside lang="{lang}" style="display:block;max-width:380px;padding:20px;background:#081525;color:#e8f4ff;border:1px solid #335575;border-radius:16px;font:15px/1.6 system-ui"><strong>{e(r['network'])} · {k}</strong><br>{e(stage)} · {day}<br><a style="color:#76eada" href="{e(c['url'])}">{labels[5]} ↗</a> · {c['checked']} ({t('excerpt','фрагмент') if c['status']=='excerpt' else t('unconfirmed','нет подтверждения')})<br><a style="color:#76eada" href="{link}">Quantum Passport ↗</a><br><small>Powered by LATTIVANE</small></aside>'''
-        (out/f'{lang}-{k}.html').write_text('<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>'+k+' · LATTIVANE</title>'+widget)
+        (out/f'{lang}-{k}.html').write_text('<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>'+k+' · LATTIVANE</title>'+widget)
 # Integrate with an existing site export without rewriting legacy pages.
 site=out.parent
 for lang in ['en','ru','de','tr','es']:
