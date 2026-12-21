@@ -1,5 +1,7 @@
 # LATTIVANE
 
+[Try the watchlist](https://lattivane.com/adoption/en.html#list=BTC,ETH,SOL) · [Reproduce the 100-network study](visibility/README.md) · [First contribution](https://github.com/Lattivane/quantum-intelligence/issues/8)
+
 [International pilot](https://lattivane.com/international/en.html) · [Пилотный отчёт](https://lattivane.com/international/ru.html) · [SDK downloads and research methods](international/README.md) · [Join the pilot](https://github.com/Lattivane/quantum-intelligence/issues/6)
 
 [Global Trust Center](https://lattivane.com/outreach/en.html) · [Проверить данные](https://lattivane.com/outreach/ru.html) · [Offline starter kit](https://lattivane.com/outreach/starter.zip) · [Registry checks](outreach/README.md)
