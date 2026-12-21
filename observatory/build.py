@@ -19,7 +19,7 @@ for r in rows:
     assert all(u.startswith('https://') for u in r['sources'])
 for n in read('review-lab/notes.json'):by[n['ticker']]['review']=n
 for s in read('review-lab/status.json')['records']:by[s['ticker']]['check']=s
-for f in ['app.js','style.css','sdk.mjs','changes.json']:
+for f in ['card.html','card.js','sync.js','app.js','style.css','sdk.mjs','changes.json']:
     shutil.copy(root/'observatory'/f,out/f)
 data['news']=read('authority/news.json')
 data['labels']=read('authority/copy.json')
@@ -38,7 +38,7 @@ for lang in ['en','ru']:
 <header><a href="/{t('index','ru')}.html">◈　L A T T I V A N E</a><a id="language" href="{t('ru','en')}.html">{t('RU','EN')} ↗</a></header>
 <main><small>GLOBAL RESEARCH AUTHORITY　 /　 {day}</small><h1>{title}</h1><p>{desc}</p>
 <nav><a href="#compare">{t('Compare','Сравнить')}</a><a href="#library">{t('Library','Библиотека')}</a><a href="#time">{t('Timeline','Хронология')}</a><a href="#developers">SDK</a><a href="#community">{t('Contribute','Участвовать')}</a></nav>
-<section id="compare"><div class="grid"><div><canvas width="800" height="800" aria-label="{title}"></canvas><div id="legend"></div></div><article id="focus"></article></div>
+<section id="compare"><p id="sync" role="status">{t('Checking source dates against GitHub…','Сверяем даты проверки источников с GitHub…')}</p><div class="grid"><div><canvas width="800" height="800" aria-label="{title}"></canvas><div id="legend"></div></div><article id="focus"></article></div>
 <div id="controls"></div><div id="table"></div></section>
 <section id="library"><h2>{t('Source library','Библиотека источников')}</h2><input type="search" id="query" aria-label="{t('Search','Поиск')}" placeholder="{t('Name, symbol, domain or URL','Название, тикер, домен или URL')}"><p id="count" role="status"></p><div id="results"></div></section>
 <section id="time"><h2>{t('Standards and project notes','Стандарты и заметки проекта')}</h2><div id="events"></div></section>
@@ -48,7 +48,7 @@ const data = await fetch(new URL('./v1.json', import.meta.url)).then(r => r.json
 console.table(compare(data, ['BTC','ETH']))</pre></section>
 <section id="community"><h2>{t('Open review','Открытая проверка')}</h2><div id="log"></div>
 <a href="/authority/{lang}/center.html#trust">{t('Method','Методика')}</a>　<a href="https://github.com/Lattivane/quantum-intelligence/commits/main/">{t('Change history','История изменений')}</a>　<a href="changes.json">JSON</a>
-<p>{t('Pick an open question. Cite a dated public document and the relevant section. A maintainer checks scope before any stage changes.','Выберите открытый вопрос. Укажите дату, ссылку и раздел публичного документа. Перед изменением оценки редактор проверит, к какой сети и функции относится источник.')}</p><div id="open"></div></section></main><script src="app.js"></script></html>''')
+<p>{t('Pick an open question. Cite a dated public document and the relevant section. A maintainer checks scope before any stage changes.','Выберите открытый вопрос. Укажите дату, ссылку и раздел публичного документа. Перед изменением оценки редактор проверит, к какой сети и функции относится источник.')}</p><div id="open"></div></section></main><script src="sync.js"></script><script src="app.js"></script></html>''')
     for r in rows:
         k=r['ticker']
         labels=data['labels'][lang]

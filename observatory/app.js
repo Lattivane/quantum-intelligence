@@ -15,6 +15,12 @@ Promise.all([get('v1.json'),get('changes.json')]).then(([d,log])=>{
  const color=r=>colors[r.stage==null?0:r.stage+1]
  const options=rs=>rs.map(r=>'<option value="'+r.ticker+'">'+esc(r.network)+' · '+r.ticker+'</option>').join('')
  const choose=k=>{selected=[k,...selected.filter(x=>x!==k)].slice(0,5);render()}
+ function checkMarkup(r){
+  return link(r.check.url,status(r)+' ↗')+' · '+r.check.checked
+ }
+ function stamp(r){
+  return '<span data-check="'+r.ticker+'">'+checkMarkup(r)+'</span>'
+ }
  function render(){
   const url='?net='+selected.join(',')
   history.replaceState(null,'',url+location.hash)
@@ -22,12 +28,17 @@ Promise.all([get('v1.json'),get('changes.json')]).then(([d,log])=>{
   const k=selected[0],r=ids.get(k),n=r.review
   $('focus').innerHTML='<small>QUANTUM PASSPORT 2.0</small><h2>'+esc(r.network)+'</h2><select aria-label="'+labels[0]+'" id="pick">'+options(rows)+'</select><p style="color:'+color(r)+'">'+stage(r.stage)+' · '+date+'</p>'+
    (n?'<p>'+esc(n[lang])+'</p>'+link(n.url,n.section+' ↗'):'')+
-   '<p>'+link(r.check.url,status(r)+' ↗')+' · '+r.check.checked+'</p><details><summary>'+labels[6]+'</summary>'+r.history.map(([v,s])=>esc(v)+' — '+stage(s)).join('<br>')+'</details>'+
+   '<p>'+stamp(r)+'</p><details><summary>'+labels[6]+'</summary>'+r.history.map(([v,s])=>esc(v)+' — '+stage(s)).join('<br>')+'</details>'+
    link(passport(k),'Quantum Passport ↗')+link(review(k),t('Review source','Проверить источник'))+
-   '<details id="widget"><summary>'+labels[11]+' · HTML</summary><p>'+t('Static copy. Refresh the code after updates.','Статическая копия. После обновления скопируйте код заново.')+'</p><textarea readonly aria-label="HTML" rows="5"></textarea><button>'+t('Copy','Копировать')+'</button></details><small>'+labels[8]+'</small>'
+   '<details id="live"><summary>'+t('Updating card · iframe','Обновляемая карточка · iframe')+'</summary><p>'+t('Checks source dates on each load. The assessment stays dated. If frames are blocked, use the static HTML below.','При открытии сверяет даты проверки источников. Оценка остаётся привязана к дате среза. Если сайт блокирует iframe, используйте статический HTML ниже.')+'</p><textarea readonly aria-label="iframe" rows="4"></textarea><button>'+t('Copy','Копировать')+'</button>　'+link('card.html?lang='+lang+'&net='+k,t('Preview ↗','Предпросмотр ↗'))+'</details>'+
+   '<details id="widget" ><summary>'+labels[11]+' · HTML</summary><p>'+t('Static copy. Refresh the code after updates.','Статическая копия. После обновления скопируйте код заново.')+'</p><textarea readonly aria-label="HTML" rows="5"></textarea><button>'+t('Copy','Копировать')+'</button></details><small>'+labels[8]+'</small>'
   $('pick').value=k
   $('pick').onchange=e=>choose(e.target.value)
   const w=$('widget'),box=w.querySelector('textarea'),btn=w.querySelector('button')
+  const live=$('live'),snippet=live.querySelector('textarea'),copy=live.querySelector('button')
+  const base='https://lattivane.com/observatory/'
+  snippet.value='<iframe title="LATTIVANE · '+k+'" src="'+base+'card.html?lang='+lang+'&amp;net='+k+'" width="100%" height="350" loading="lazy" referrerpolicy="no-referrer" style="border:0;max-width:400px"></iframe>\n<a href="'+base+lang+'.html?net='+k+'">LATTIVANE · '+k+' ↗</a>'
+  copy.onclick=async()=>{snippet.select();try{await navigator.clipboard.writeText(snippet.value);copy.textContent=t('Copied','Скопировано')}catch{copy.textContent=t('Copy selection manually','Скопируйте выделенный код')}}
   btn.disabled=true
   w.ontoggle=async()=>{if(!w.open||box.value)return
    try{const res=await fetch(lang+'-'+k+'.html'),html=await res.text()
@@ -39,7 +50,7 @@ Promise.all([get('v1.json'),get('changes.json')]).then(([d,log])=>{
   $('add').onchange=e=>{if(e.target.value){selected.push(e.target.value);render()}}
   $('table').innerHTML='<table><thead><tr>'+[labels[0],labels[1]+' · '+date,labels[5],t('Link check','Проверка ссылки'),''].map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+selected.map(i=>{
    const a=ids.get(i)
-   return '<tr><td><button data-show="'+i+'">'+i+'</button></td><td>'+stage(a.stage)+'</td><td>'+link(passport(i),a.sources.length+' ↗')+'</td><td>'+link(a.check.url,status(a))+' · '+a.check.checked+'</td><td>'+(selected.length>1?'<button data-drop="'+i+'" aria-label="'+t('Remove ','Убрать ')+i+'">×</button>':'')+'</td></tr>'
+   return '<tr><td><button data-show="'+i+'">'+i+'</button></td><td>'+stage(a.stage)+'</td><td>'+link(passport(i),a.sources.length+' ↗')+'</td><td>'+stamp(a)+'</td><td>'+(selected.length>1?'<button data-drop="'+i+'" aria-label="'+t('Remove ','Убрать ')+i+'">×</button>':'')+'</td></tr>'
   }).join('')+'</tbody></table>'
   draw()
  }
@@ -93,5 +104,9 @@ Promise.all([get('v1.json'),get('changes.json')]).then(([d,log])=>{
  $('log').innerHTML=log.map(a=>'<div>'+a.date+'　'+esc(a[lang])+'</div>').join('')
  $('open').innerHTML=rows.filter(r=>r.stage==null).map(r=>link(review(r.ticker),r.ticker+' ↗')).join('')
  render()
+ sourceLog.refresh(d).then(ok=>{
+  document.querySelectorAll('[data-check]').forEach(node=>{node.innerHTML=checkMarkup(ids.get(node.dataset.check))})
+  $('sync').textContent=ok?t('Source checks synced with GitHub. Stages reflect the dated snapshot.','Проверки источников сверены с GitHub. Оценки приведены на дату среза.'):t('Site snapshot. GitHub refresh unavailable.','Показан срез сайта. Обновление из GitHub недоступно.')
+ })
  if(location.hash)$(location.hash.slice(1))?.scrollIntoView()
 }).catch(err=>{$('focus').textContent=t('Reload to retry','Перезагрузите страницу');console.error(err)})

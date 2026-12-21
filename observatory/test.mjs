@@ -17,3 +17,31 @@ for(const row of d.networks){
   }
 }
 console.log('100 passports, 200 widget variants, SDK OK')
+import sync from './sync.js'
+const journal={schema:1,snapshot:d.snapshot.reviewed,records:d.networks.map(r=>({...r.check}))}
+const copy=structuredClone(d)
+const now=Date.parse('2027-01-03T00:00:00Z')
+journal.records[0].checked='2027-01-02'
+journal.records[0].stage=4
+for(const patch of [{ticker:'unknown'},{url:'https://example.org/'},{checked:'2027-02-31'},{checked:'2031-02-01'},{status:'verified'},journal.records[0]]){
+  const bad=structuredClone(journal)
+  Object.assign(bad.records.at(-1),patch)
+  assert.throws(()=>sync.merge(copy,bad,now))
+  assert.deepEqual(copy,d)
+}
+sync.merge(copy,journal,now)
+assert.equal(copy.networks[0].check.checked,'2027-01-02')
+assert.equal(copy.networks[0].stage,d.networks[0].stage)
+journal.records[0].checked='2027-01-01'
+sync.merge(copy,journal,now)
+assert.equal(copy.networks[0].check.checked,'2027-01-02')
+const saved=global.fetch
+const clock=Date.now
+Date.now=()=>now
+global.fetch=async()=>{throw Error('offline')}
+assert.equal(await sync.refresh(copy),false)
+global.fetch=async()=>({ok:true,json:async()=>journal})
+assert.equal(await sync.refresh(copy),true)
+global.fetch=saved
+Date.now=clock
+console.log('Atomic refresh, validation, rollback protection and offline fallback OK')
