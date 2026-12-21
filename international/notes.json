@@ -1,0 +1,58 @@
+[
+ [
+  "registry-archway",
+  "Archway",
+  "https://docs.archway.io/community/managing-tokens/send-tokens",
+  "The wallet guide describes a transfer flow. Which production release documents the available account signatures?",
+  "Руководство кошелька описывает перевод. Какой выпуск основной сети документирует доступные способы подписи?"
+ ],
+ [
+  "eip155-14",
+  "Flare",
+  "https://dev.flare.network/network/overview",
+  "Flare describes Ethereum-compatible transaction formats. Which account types are active on Flare itself?",
+  "Формат транзакций совместим с Ethereum. Какие типы аккаунтов активны в самой сети Flare?"
+ ],
+ [
+  "eip155-1030",
+  "Conflux eSpace",
+  "https://doc.confluxnetwork.org/docs/espace/build/accounts/",
+  "eSpace uses Ethereum-style addresses. Confirm account authorization separately from Core Space.",
+  "В eSpace используются адреса формата Ethereum. Нужно отдельно проверить авторизацию в eSpace и Core Space."
+ ],
+ [
+  "eip155-1313161554",
+  "Aurora",
+  "https://doc.aurora.dev/getting-started/what-is-aurora/",
+  "Aurora runs on NEAR. A NEAR account feature needs a separate Aurora deployment reference.",
+  "Aurora работает на NEAR. Для переноса выводов о поддержке аккаунтов нужен отдельный документ Aurora."
+ ],
+ [
+  "registry-juno",
+  "Juno",
+  "https://docs.junonetwork.io/developer-guides/miscellaneous/get-account-transactions",
+  "The guide covers transaction history. Which account rules applied when each transaction was signed?",
+  "Руководство описывает историю транзакций. Какие правила действовали в момент подписания каждой из них?"
+ ],
+ [
+  "registry-canto",
+  "Canto",
+  "https://docs.canto.io/user-guides/connecting-to-canto",
+  "The guide distinguishes network compatibility and supported app wallets. Confirm support separately for each.",
+  "Документация различает совместимость сети и поддержку кошельков приложением. Нужна отдельная проверка каждого уровня."
+ ],
+ [
+  "registry-bandchain",
+  "Band Protocol",
+  "https://docs.bandchain.org/introduction/overview",
+  "The overview covers data delivery across networks. Look for an independent record covering user transactions.",
+  "Обзор посвящён передаче данных между сетями. Нужен отдельный документ об обычных транзакциях пользователей."
+ ],
+ [
+  "registry-neutron",
+  "Neutron",
+  "https://docs.neutron.org/developers/tutorials/onboarding/part-1-minimal-application",
+  "A CosmWasm tutorial documents an application flow. Which production release describes user account support?",
+  "Пример CosmWasm описывает поведение приложения. Какой выпуск основной сети описывает поддержку аккаунтов пользователей?"
+ ]
+]

@@ -1,0 +1,11 @@
+#pilot{white-space:pre-wrap;overflow-wrap:anywhere;max-height:430px}
+nav a,button,select{min-height:44px}
+nav a{display:flex;align-items:center}
+select,input,button{min-width:0;font-size:16px;margin:5px 0}
+a,article,li,code{overflow-wrap:anywhere}
+article{margin:18px 0}
+section{margin:24px 0;padding:24px 0}
+h1{max-width:22ch}
+header{padding-bottom:30px}
+#evidence article{content-visibility:auto;contain-intrinsic-size:auto 230px}
+@media(max-width:600px){header{padding-bottom:12px}nav a{font-size:15px}h1{font-size:34px}select{width:100%}input{max-width:100%}}
