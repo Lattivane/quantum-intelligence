@@ -1,0 +1,12 @@
+{
+  "ALPH": "https://docs.alephium.org/fr/sdk/signer-provider/",
+  "ASTR": "https://docs.astar.network/docs/learn/accounts/",
+  "CORE": "https://docs.coredao.org/docs/Dev-Guide/core-explorer",
+  "DCR": "https://docs.decred.org/wallets/decrediton/using-decrediton/",
+  "FLOW": "https://developers.flow.com/build/cadence/basics/transactions",
+  "GLMR": "https://docs.moonbeam.network/learn/core-concepts/balances/",
+  "SCRT": "https://docs.scrt.network/secret-zone/user-journey/",
+  "TON": "https://docs.ton.org/applications/ton-connect/overview",
+  "WAVES": "https://docs.waves.tech/en/building-apps/how-to/basic/transaction",
+  "XNO": "https://docs.nano.org/protocol-design/blocks/"
+}

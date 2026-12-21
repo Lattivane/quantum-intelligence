@@ -1,0 +1,47 @@
+A|Flexible permissions alone do not identify a deployed multisig account type.
+ACA|A shared wiki covers multiple chains. Each Acala account path needs its own release reference.
+ALPH|SignerProvider describes an SDK abstraction. A wallet interface alone cannot establish network activation.
+ARB|The draft concerns council accounts. Ordinary users have a different scope.
+ASTR|The account overview gives background. EVM and WASM availability require separate dated evidence.
+AXL|The ARC repository is a proposal index. Cite an accepted item and its activation record.
+BERA|A token bridge tutorial describes application integration rather than native account support.
+BLAST|The repository landing page does not identify a deployed version of the account rules.
+BNC|The mint guide describes a workflow. It does not settle the account types available for that operation.
+BOBA|The upgrade notice concerns client configuration. A dated list of supported user transactions is still needed.
+BTTC|Bridge setup and transaction authorization are separate documentation topics.
+CHZ|Compatibility and gas settings do not document a change to user signatures.
+CORE|The explorer shows network activity. A release specification must establish supported transaction types.
+CRO|The upgrade preview needs a follow-up deployment record for each account environment.
+DCR|Wallet message signing does not document the full set of transaction types available to spend funds.
+DGB|A project repository without a release reference cannot establish activation on the public network.
+ERG|A community experiment needs independent evidence of availability in supported wallets.
+FLOW|Weighted keys and separate signing roles concern permissions. Check the current list of supported account algorithms.
+FUEL|The protocol reference needs separate evidence for default inputs and programmable conditions.
+GLMR|Unified account balances do not prove that both transaction paths offer identical signing choices.
+GNO|A governance discussion about Safe owners leaves ordinary account support unresolved.
+INJ|The referenced account description is hosted under devnet. Confirm its scope against a production release.
+KAVA|An EVM overview alone cannot establish which account options apply across both environments.
+KSM|A Polkadot ecosystem discussion needs a Kusama-specific account rollout reference.
+LINEA|A general security overview does not resolve the distinction between proof systems and user authorization.
+LTC|A repository issue needs an accepted release and an activation notice.
+METIS|The announcement identifies a rollup devnet. Its scope does not demonstrate mainnet user account support.
+MNT|Separate infrastructure documentation from user account changes and cite a dated release.
+MODE|An OP Stack target does not establish a Mode activation date.
+NEO|The cryptography overview needs a deployment reference for supported verification contracts.
+ONE|Wallet onboarding does not distinguish staking from ordinary transfer rules.
+OSMO|Chain registry metadata is insufficient to identify enabled account types in the deployed client.
+RON|The blog index needs a dated migration document comparing account behavior across versions.
+ROSE|The token transfer guide spans multiple environments. Evidence must specify the relevant account layer.
+SCR|The developer portal covers several layers. A wallet-specific production reference remains necessary.
+SCRT|The user journey covers a product flow. Confirm public and private account support independently.
+TAIKO|The organization directory does not identify accepted transaction types in a production release.
+TLOS|The announcement concerns the Zero test environment. Telos EVM needs its own deployment record.
+TON|Wallet connection documentation does not resolve differences between contract versions.
+VET|The SDK transaction guide needs a production reference covering delegated fees and both roles.
+WAVES|A transaction tutorial needs a distinct reference for scripted accounts.
+WAXP|The Anchor wallet guide covers several networks. A WAX-specific list of supported account types is needed.
+WORLD|An ecosystem roadmap does not document the deployed World wallet configuration.
+XNO|Block structure explains the unit of a transaction. A dated rollout record is needed for additional signing options.
+XYM|The cryptography overview needs a versioned account and transaction compatibility table.
+ZK|Custom account validation and the default account path require separate rollout evidence.
+ZORA|A shared protocol target requires confirmation in a Zora release.
