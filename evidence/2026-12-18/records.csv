@@ -1,0 +1,101 @@
+ticker,network,stage,sources
+A,Vaulta,unknown,https://docs.vaulta.com/docs/latest/advanced-topics/ https://docs.vaulta.com/
+ACA,Acala,unknown,https://wiki.acala.network/ https://developer.acala.network/
+ADA,Cardano,proposal,https://cardano.org/roadmap/ https://docs.cardano.org/about-cardano/evolution/upgrades/valentine
+AKT,Akash,proposal,https://akash.network/roadmap/aep-97/ https://akash.network/docs/developers/akt/queries-and-transactions/ https://akash.network/docs/
+ALGO,Algorand,optional,https://algorand.co/blog/algorand-post-quantum-cryptography-roadmap https://algorand.co/blog/pq-matters-december-2026 https://specs.algorand.co/crypto/crypto-falcon
+ALPH,Alephium,unknown,https://docs.alephium.org/frequently-asked-questions/ https://docs.alephium.org/wallet/Basic%20functions/
+APT,Aptos,testing,https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-137-post-quantum-aptos-accounts-via-slh-dsa-sha2-128s.md https://aptos.dev/network/blockchain/accounts https://balance0014.github.io/post-quantum-blockchains/changes/2026-12-16/
+ARB,Arbitrum One,unknown,https://forum.arbitrum.foundation/t/security-council-key-exposure-across-three-chains-draft-for-review/31491 https://docs.arbitrum.io/stylus/gentle-introduction https://docs.arbitrum.io/chain-info
+ASTR,Astar,unknown,https://docs.astar.network/docs/build/wasm/chainide-for-astar-wasm/setup/ https://docs.astar.network/
+ATOM,Cosmos Hub,proposal,https://forum.cosmos.network/t/the-cosmos-hub-and-post-quantum-readiness/17721 https://github.com/cosmos/gaia/releases https://github.com/cosmos/cosmos-sdk/blob/main/proto/cosmos/crypto/secp256k1/keys.proto
+AVAX,Avalanche,proposal,https://www.avalanche.com/about/blog/avalanche-publishes-working-proof-of-concept-post-quantum-signature-verification https://academy.avax.network/docs/rpcs/p-chain/txn-format https://docs.avax.network/docs/rpcs/c-chain/txn-format
+AXL,Axelar,unknown,https://github.com/axelarnetwork/arcs https://github.com/axelarnetwork/audits https://docs.axelar.dev/infrastructure
+BASE,Base,proposal,https://www.base.org/blog/post-quantum-roadmap https://docs.base.org/base-chain/api-reference/ethereum-json-rpc-api/eth_getTransactionCount https://docs.base.org/base-chain/api-reference/ethereum-json-rpc-api/eth_chainId
+BCH,Bitcoin Cash,proposal,https://bitcoincashresearch.org/t/chip-2026-06-post-quantum-and-hybrid-signatures/1864 https://documentation.cash/protocol/blockchain/cryptography/signatures https://reference.cash/protocol/blockchain/transaction/transaction-signing
+BERA,Berachain,unknown,https://docs.berachain.com/build/guides/community/layerzero-oft https://github.com/berachain/docs
+BLAST,Blast,unknown,https://github.com/blast-io/blast
+BNB,BNB Smart Chain,proposal,https://www.bnbchain.org/en/blog/bnb-chains-next-steps-in-post-quantum-security https://docs.bnbchain.org/bnb-smart-chain/developers/quick-guide/
+BNC,Bifrost (Polkadot ecosystem),unknown,https://docs.bifrost.io/faq/what-are-vtokens/mint-redeem-vtoken-without-dapp https://docs.bifrost.io/
+BOBA,Boba Network,unknown,https://docs.boba.network/notices/isthmus-jovian-breaking-changes https://docs.boba.network/
+BTC,Bitcoin,proposal,https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki
+BTTC,BitTorrent Chain,unknown,https://doc.bt.io/docs/quickstart https://doc.bt.io/
+CELL,Cellframe,optional,https://cellframe.net/blog/new-feature-in-cellframe-wallet/ https://github.com/demlabs-cellframe/cellframe-sdk https://quantumalliance.foundation/registry/blockchains/cellframe/
+CELO,Celo,proposal,https://forum.celo.org/t/quantum-safe-accounts-on-celo-ml-dsa-65-precompile-and-launch-partnership/14432 https://github.com/celo-org/charts/blob/main/charts/op-node/README.md https://github.com/celo-org/docs
+CHZ,Chiliz Chain,unknown,https://docs.chiliz.com/develop/developers-faq https://docs.chiliz.com/
+CKB,Nervos CKB,optional,https://docs.nervos.org/docs/ckb-features/native-quantum-resistance https://docs.nervos.org/docs/getting-started/ckb-networks
+CORE,Core,unknown,https://docs.coredao.org/ https://docs.coredao.org/docs/learn/core-concepts/overview
+CRO,Cronos EVM,unknown,https://blog.cronos.com/p/whats-coming-on-cronos-network-v19 https://github.com/crypto-org-chain/cronos/pull/2263 https://cronos.com/?r=zUSwx https://cronos.com/network/
+DASH,Dash,proposal,https://www.dash.org/blog/dash-post-quantum-cryptography/ https://docs.dash.org/en/stable/docs/core/dips/dip-0006/bls_signature_scheme.html https://docs.dash.org/en/stable/docs/core/guide/transactions.html
+DCR,Decred,unknown,https://docs.decred.org/research/elliptic-curve-signature-algorithms/ https://docs.decred.org/glossary/
+DGB,DigiByte,unknown,https://github.com/digibyte/digibyte
+DOGE,Dogecoin,proposal,https://github.com/dogecoinfoundation/libdogecoin/blob/0.1.5-dev/doc/spec/bip-post-quantum-signature-commitments.mediawiki https://github.com/dogecoin/dogecoin/blob/master/src/pubkey.h https://github.com/dogecoin/dogecoin/blob/master/src/secp256k1/README.md
+DOT,Polkadot,proposal,https://forum.polkadot.network/t/our-post-quantum-and-ai-resilience-transition-after-the-advances-in-nov-2026/19829 https://developers.polkadot.com/chain-interactions/accounts/create-account/ https://docs.polkadot.com/develop/toolkit/api-libraries/polkadart/
+EGLD,MultiversX,proposal,https://multiversx.com/quantum-proof https://docs.multiversx.com/developers/signing-transactions/
+ERG,Ergo,unknown,https://ergoforum.org/t/post-quantum-readiness-on-ergo-measured-exposure-a-no-fork-hash-based-spend-and-what-it-costs/5369 https://docs.ergoplatform.com/fud-faq/ https://docs.ergoplatform.com/crypto/ https://www.ergoblockchain.org/docs/introduction/faq
+ETC,Ethereum Classic,proposal,https://github.com/ethereumclassic/ECIPs/pull/592 https://github.com/ethereumclassic/ECIPs/pull/557 https://docs.ethereumclassic.org/docs/doc1 https://www.ethereumclassic.org/faqs/researchers/
+ETH,Ethereum,testing,https://ethereum.org/roadmap/security/quantum-resistance/ https://pq.ethereum.org/plan/ https://pq.ethereum.org/transition/
+FIL,Filecoin,proposal,https://filecoin.io/blog/filecoins-plan-for-quantum-safety https://docs.filecoin.io/reference/exchanges/exchange-integration
+FLOW,Flow,unknown,https://www.flow.com/post/what-makes-flow-different-a-safe-resource-oriented-approach-to-digital-assets https://developers.flow.com/build/tools/clients/flow-go-sdk https://developers.flow.com/build/cadence/basics/transactions
+FUEL,Fuel Ignition,unknown,https://docs.fuel.network/docs/specs/protocol/tx-validity/ https://docs.fuel.network/docs/specs/fuel-vm/ https://docs.fuel.network/docs/sway/blockchain-development/hashing_and_cryptography/ https://docs.fuel.network/docs/node-operator/fuel-ignition/
+GLMR,Moonbeam,unknown,https://docs.moonbeam.network/learn/features/eth-compatibility/ https://docs.moonbeam.network/
+GNO,Gnosis Chain,unknown,https://forum.gnosis.io/t/should-gnosisdao-prepare-its-safes-and-infrastructure-for-post-quantum-keys-before-hegota/12894 https://www.gnosis.io/blog/building-one-ethereum-at-gnosis-chain https://docs.gnosis.io/developers https://docs.gnosis.io/about/
+HASH,Provenance Blockchain,proposal,https://investors.figure.com/node/8441/pdf#page=1 https://docs.provenance.io/22c23393565480149684e834217e6bf5 https://developer.provenance.io/docs/
+HBAR,Hedera,proposal,https://hedera.com/blog/roadmap-to-post-quantum-cryptography-on-hedera/ https://hashgraph.github.io/hedera-protobufs/
+ICP,Internet Computer,proposal,https://github.com/dfinity/ic/pull/12460 https://github.com/dfinity/ic/actions/workflows/ci-kickoff.yml https://docs.internetcomputer.org/references/ic-interface-spec/https-interface/ https://legacy.internetcomputer.org/docs/references/ic-interface-spec
+INJ,Injective,unknown,https://devnet.docs.injective.dev/learn/basic-concepts/accounts/ https://docs.injective.network/developers/modules/injective/evm/08_params https://docs.injective.network/developers-native/injective/exchange/04_state_transitions
+INK,Ink,proposal,https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml https://docs.inkonchain.com/faq https://docs.inkonchain.com/general/about
+IOTA,IOTA,proposal,https://blog.iota.org/iota-looking-ahead-2027/ https://docs.iota.org/developer/iota-sdk/references/wasm/types/SignatureScheme https://docs.iota.org/developer/iota-sdk/references/python/classes/TRANSACTIONS_SIGNATURES
+IOTX,IoTeX,proposal,https://docs.iotex.io/
+KAIA,Kaia,proposal,https://blog.kaia.io/how-kaia-becomes-post-quantum-ready-by-q1-2027/ https://docs.kaia.io/references/json-rpc/kaia/sign-transaction/ https://docs.kaia.io/build/get-started/foundation-setup/
+KAS,Kaspa,proposal,https://github.com/kaspanet/kips/pull/37 https://github.com/kaspanet/kips/pull/48 https://kaspanet.github.io/kaspa-python-sdk/2.0.2.rc2/learn/transactions/signing/ https://github.com/kaspanet/go-secp256k1
+KAVA,Kava,unknown,https://docs.kava.io/docs/ethereum/overview/ https://docs.kava.io/docs/using-kava-endpoints/endpoints/
+KSM,Kusama,unknown,https://forum.polkadot.network/t/our-post-quantum-and-ai-resilience-transition-after-the-advances-in-nov-2026/19829 https://forum.polkadot.network/t/a-proposal-for-a-kusama-future-on-jam-prime/18683 https://forum.polkadot.network/t/post-quantum-cryptography-roadmap-for-polkadot-and-jam/13232 https://kusama.network/smart-contracts https://kusama.network/
+LINEA,Linea,unknown,https://linea.build/security https://docs.linea.build/network
+LTC,Litecoin,unknown,https://github.com/litecoin-project/litecoin/issues/1104 https://github.com/AMA-CSharp-Code/blazecoin-pq-toolkit/tree/v1.1/litecoin https://github.com/litecoin-project/litecoin/blob/master/doc/README.md https://github.com/tectonic-labs/quantum-tracker-data/blob/main/chains/l1/litecoin.md
+METIS,Metis Andromeda,unknown,https://www.metis.io/blog/the-metis-post-quantum-hybrid-rollup-goes-live-on-devnet https://docs.metis.io/andromeda
+MINA,Mina,proposal,https://minaprotocol.com/blog/mina-post-quantum-security-roadmap https://docs.minaprotocol.com/using-mina/how-to-send-and-receive https://docs.minaprotocol.com/mina-protocol
+MNT,Mantle,unknown,https://github.com/mantlenetworkio/documents
+MODE,Mode,unknown,https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml https://docs.mode.network/ https://docs.mode.network/user-guides/using-mode-mainnet
+NEAR,NEAR Protocol,optional,https://www.near.org/blog/near-quantum-safe-roadmap https://near-nodes.io/intro/keys
+NEO,Neo N3,unknown,https://docs.neo.org/docs/n3/foundation/Cryptography/encryption_algorithm.html https://github.com/neo-project/neo/issues/4239 https://github.com/neo-project/neo/blob/master-n3/docs/neo-core.md https://neo.org/dev
+ONE,Harmony,unknown,https://docs.harmony.one/home/developers/getting-started https://docs.harmony.one/home/general/introduction/what-is-harmony
+OP,OP Mainnet,proposal,https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains https://optimism.io/blog/a-post-quantum-roadmap-for-the-superchain https://docs.optimism.io/rust/kona/intro/why https://optimism.io/blog/what-is-op-mainnet
+OSMO,Osmosis,unknown,https://github.com/cosmos/chain-registry/blob/master/osmosis/chain.json https://github.com/cosmos/cosmos-sdk/blob/main/UPGRADING.md https://github.com/osmosis-labs/osmosis/releases https://docs.osmosis.zone/overview/educate/getting-started/ https://docs.osmosis.zone/learn/get-started/
+POL,Polygon PoS,proposal,https://www.polygon.technology/blog/polygon-post-quantum-readiness https://github.com/0xPolygon/bor https://docs.polygon.technology/pos/how-to/full-node/full-node-ansible
+QAN,QANplatform,testing,https://docs.qanplatform.com/testnet/what-is-the-qan-testnet
+QRL,Quantum Resistant Ledger,default,https://docs.theqrl.org/use/wallet/overview/ https://docs.theqrl.org/build/fundamentals/ots-keys/ https://github.com/theQRL/QRL/blob/master/README.md
+RBTC,Rootstock,proposal,https://rootstock.io/post-quantum-roadmap/ https://dev.rootstock.io/developers/requirements/ https://dev.rootstock.io/concepts/account-based-addresses/
+RON,Ronin,unknown,https://docs.roninchain.com/blog https://docs.roninchain.com/developers
+ROSE,Oasis Network,unknown,https://docs.oasis.io/general/manage-tokens/ https://docs.oasis.io/general/oasis-network/
+RVN,Ravencoin,proposal,https://github.com/RavenProject/Ravencoin/issues/1280 https://github.com/RavenProject/Ravencoin
+S,Sonic,proposal,https://www.soniclabs.com/blog/sonics-post-quantum-roadmap-what-changes-and-when/ https://docs.soniclabs.com/technology/evm-compatibility https://docs.soniclabs.com/
+SCR,Scroll,unknown,https://docs.scroll.io/en/developers/ https://docs.scroll.io/en/technology/chain/rollup/
+SCRT,Secret Network,unknown,https://docs.scrt.network/secret-zone/user-journey/ https://docs.scrt.network/operators/register/
+SEI,Sei,proposal,https://blog.sei.io/keeping-the-sei-network-safe-from-quantum-computers/ https://github.com/sei-protocol/sips/blob/main/sips/sip-5.md https://docs.sei.io/evm/precompiles/cosmwasm-precompiles/addr https://docs.sei.io/evm/sei-global-wallet
+SOL,Solana,testing,https://solana.com/news/post-quantum-update-december-14 https://solana.com/news/solana-is-going-post-quantum https://solana.com/news/announcing-solanas-post-quantum-working-group
+SONEIUM,Soneium,proposal,https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml https://docs.soneium.org/docs/users/faq https://docs.soneium.org/
+STRK,Starknet,testing,https://community.starknet.io/t/moving-existing-starknet-accounts-to-post-quantum-signatures-without-changing-address/116448 https://docs.starknet.io/build/starknet-by-example https://www.starknet.io/developers/
+STX,Stacks,proposal,https://www.stacks.co/blog/next-on-the-stacks-pq-roadmap-protected-block-production-and-assets-by-april-2027 https://docs.stacks.co/more-guides/onboarding/signing-with-turnkey https://docs.stacks.co/learn/transactions/how-transactions-work
+SUI,Sui,optional,https://www.sui.io/blog/post-quantum-signatures-mainnet https://docs.sui.io/develop/cryptography/
+TAIKO,Taiko,unknown,https://github.com/taikoxyz
+TIA,Celestia,proposal,https://blog.celestia.org/celestias-transition-to-post-quantum-cryptography/ https://docs.celestia.org/learn/TIA/staking-governance-supply/?view=full https://docs.celestia.org/
+TLOS,Telos EVM,unknown,https://telos.net/posts/telos-zero-quantum-testnet https://docs.telos.net/evm/about/evm-compatibility/ https://docs.telos.net/overview/what-is-telos/evm/
+TON,TON,unknown,https://github.com/ton-blockchain/docs/blob/main/content/contracts/techniques/signing.mdx https://docs.ton.org/contracts/standard/wallets/mnemonics
+TRX,TRON,proposal,https://github.com/tronprotocol/tips/issues/899 https://github.com/tron-nile-testnet/nile-testnet/releases https://developers.tron.network/docs/transaction-signature-validation
+UNI-CHAIN,Unichain,proposal,https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml https://developers.uniswap.org/docs/unichain/getting-started/set-up-a-node https://developers.uniswap.org/docs/unichain
+VET,VeChainThor,unknown,https://docs.vechain.org/developer-resources/sdks-and-providers/sdk/transactions https://vechain.org/vechain-roadmap-2026-agentic-foundations-for-tomorrow-beyond https://docs.vechain.org/developer-resources/how-to-build-on-vechain/read-data/read-transactions https://docs.vechain.org/core-concepts/transactions/transaction-model
+WAVES,Waves,unknown,https://docs.waves.tech/en/blockchain/waves-protocol/cryptographic-practical-details https://docs.waves.tech/en/blockchain/transaction/transaction-proof
+WAXP,WAX,unknown,https://docs.wax.io/learn/getting-started/anchor/ https://docs.wax.io/learn/about-wax/what-is-wax.html
+WORLD,World Chain,unknown,https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml https://github.com/worldcoin/world-chain/blob/main/README.md https://world.org/world-chain
+XDC,XDC Network,proposal,https://xdc.network/labs/quantum-faq/ https://docs.xdc.network/xdcchain/introduction/ https://docs.xdc.network/smartcontract/xdcstats/
+XLM,Stellar,proposal,https://stellar.org/blog/foundation-news/stellars-quantum-preparedness-update https://developers.stellar.org/docs/learn/fundamentals/contract-development/contract-interactions/tests
+XMR,Monero,proposal,https://github.com/monero-project/research-lab/issues/172 https://web.getmonero.org/resources/moneropedia/ringsignatures.html
+XNO,Nano,unknown,https://docs.nano.org/integration-guides/the-basics/ https://github.com/nanocurrency/nano-node/issues/2027 https://github.com/nanocurrency/roadmap https://docs.nano.org/protocol-design/signing-hashing-and-key-derivation/ https://docs.nano.org/protocol-design/blocks/
+XRP,XRP Ledger,proposal,https://ripple.com/insights/post-quantum-readiness-on-the-xrp-ledger/ https://xrpl.org/docs/concepts/accounts/cryptographic-keys
+XTZ,Tezos,testing,https://tezos.com/press/2026/tezos-evolves-for-the-post-quantum-era/ https://docs.tezos.com/architecture/governance/amendment-history https://docs.tezos.com/architecture/accounts
+XYM,Symbol,unknown,https://docs.symbol.dev/concepts/cryptography.html https://docs.symbol.dev/concepts/transfer-transaction.html
+ZEC,Zcash,proposal,https://zips.z.cash/zip-0273 https://zips.z.cash/protocol/nu7-dark.pdf https://balance0014.github.io/post-quantum-blockchains/changes/2026-12-16/
+ZIL,Zilliqa,proposal,https://gov.zilliqa.com/t/introduction-of-post-quantum-digital-signatures-via-pluggable-cryptography/1989 https://dev.zilliqa.com/zilliqa2/sdk/ https://www.zilliqa.com/
+ZK,ZKsync Era,unknown,https://docs.zksync.io/zksync-protocol/era-vm/account-abstraction/signature-validation https://docs.zksync.io/zksync-protocol/era-vm/account-abstraction https://docs.zksync.io/zksync-network/zksync-era
+ZORA,Zora Network,unknown,https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml https://nft-docs.zora.co/zora-network/intro
