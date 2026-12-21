@@ -1,5 +1,9 @@
 # LATTIVANE · Partner guide
 
+[Request a report privately](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=en) · [Заявка на отчёт](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=ru)
+
+Individual research brief for up to three networks (USD 49) or a team report for up to ten (USD 299). Prices are indicative. Submitting a request involves no payment. Please keep email addresses out of public issues.
+
 [Free sample](https://lattivane.com/brief/en) · [На русском](https://lattivane.com/brief/ru) · [Public survey](https://github.com/Lattivane/quantum-intelligence/issues/13)
 
 LATTIVANE helps product and research teams distinguish published proposals from documented tests and deployment claims. The free example links three entries to public sources, with a reviewer question for each professional role. The catalog is editorial and incomplete. It provides no certification.

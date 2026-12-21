@@ -1,5 +1,9 @@
 # LATTIVANE
 
+[Request a report privately](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=en) · [Заявка на отчёт](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=ru)
+
+Individual research brief for up to three networks (USD 49) or a team report for up to ten (USD 299). Prices are indicative. Submitting a request involves no payment. Please keep email addresses out of public issues.
+
 [Free sample report](https://lattivane.com/brief/en) · [Partner guide](pilot/README.md) · [Pricing survey](https://github.com/Lattivane/quantum-intelligence/issues/13)
 
 [Try the watchlist](https://lattivane.com/adoption/en.html#list=BTC,ETH,SOL) · [Reproduce the 100-network study](visibility/README.md) · [First contribution](https://github.com/Lattivane/quantum-intelligence/issues/8)
