@@ -50,3 +50,6 @@ execFileSync(process.execPath,['--check',new URL('../review-lab/review.js',impor
 
 await import('../growth/test.mjs');
 execFileSync(process.execPath,['--check',new URL('../growth/ui.js',import.meta.url).pathname]);
+
+execFileSync(process.execPath,[new URL('../ecosystem/test.cjs',import.meta.url).pathname]);
+execFileSync(process.execPath,['--check',new URL('../ecosystem/app.js',import.meta.url).pathname]);

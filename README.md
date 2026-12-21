@@ -1,5 +1,7 @@
 # LATTIVANE
 
+[Watchlist & Terminal](https://lattivane.com/ecosystem/en.html) · [Мой список](https://lattivane.com/ecosystem/ru.html) · [API Playground](https://lattivane.com/ecosystem/en.html#play) · [Roadmap and integrations](ecosystem/README.md)
+
 [Try the API](https://lattivane.com/growth/en.html) · [Python & JavaScript](growth/README.md) · [Good first issues](https://github.com/Lattivane/quantum-intelligence/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [Research briefs](https://lattivane.com/growth/feed.xml)
 
 [![BTC documentation stage](https://lattivane.com/growth/badges/BTC.svg)](https://lattivane.com/growth/en-BTC.html)
