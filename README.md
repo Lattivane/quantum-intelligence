@@ -1,5 +1,25 @@
 # LATTIVANE
 
+Check what blockchain projects have documented about post-quantum migration. Compare proposals, tests and mainnet features across 100 networks. No wallet address or account required.
+
+**[Compare Bitcoin, Ethereum and Solana for free](https://lattivane.com/brief/en#list=BTC,ETH,SOL)** · [Сравнить на русском](https://lattivane.com/brief/ru#list=BTC,ETH,SOL)
+
+| I want to | Start here |
+| --- | --- |
+| Check a network | [Filter all 100 records](https://lattivane.com/evidence/en) and open the cited sources |
+| Reproduce the counts | [Download the CSV and run the offline check](evidence/2026-12-18/README.md) |
+| Track changes | [Save a monthly baseline](monthly-brief/README.md) |
+| Contribute | [Check one translation](https://github.com/Lattivane/quantum-intelligence/issues/19) or [write a citation test](https://github.com/Lattivane/quantum-intelligence/issues/18) |
+
+[![Documentation snapshot on 18 December 2026. 47 unclassified, 41 proposals, 6 in testing, 5 optional on mainnet and 1 default on mainnet.](https://lattivane.com/evidence/chart-en.png)](https://lattivane.com/evidence/en)
+
+The snapshot describes public documentation. An unclassified record means evidence is insufficient. A feature in one application does not establish a network-wide default.
+
+**Read the summary** · [English](https://lattivane.com/visibility/en) · [Русский](https://lattivane.com/visibility/ru) · [العربية](https://lattivane.com/visibility/ar) · [Deutsch](https://lattivane.com/visibility/de) · [Español](https://lattivane.com/visibility/es) · [Français](https://lattivane.com/visibility/fr) · [Português](https://lattivane.com/visibility/pt) · [Türkçe](https://lattivane.com/visibility/tr)
+
+<details>
+<summary>Custom reports, developer tools and all project links</summary>
+
 [Request a report privately](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=en) · [Заявка на отчёт](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=ru)
 
 Individual research brief for up to three networks (USD 49) or a team report for up to ten (USD 299). Prices are indicative. Submitting a request involves no payment. Please keep email addresses out of public issues.
@@ -24,6 +44,8 @@ Individual research brief for up to three networks (USD 49) or a team report for
 [Network atlas](https://lattivane.com/observatory/en.html) · [Атлас сетей](https://lattivane.com/observatory/ru.html) · [SDK, widgets and community review](observatory/README.md)
 
 [Quantum Passport](https://lattivane.com/authority/en/index.html) · [Паспорта сетей](https://lattivane.com/authority/ru/index.html) · [Trust Center](https://lattivane.com/authority/en/center.html#trust) · [Developer guide](AUTHORITY.md) · [Whitepaper 2.0](https://lattivane.com/authority/whitepaper.pdf)
+
+</details>
 
 ## Check one source
 
