@@ -1,0 +1,11 @@
+{
+  "name":"lattivane-research-client",
+  "version":"0.1.0",
+  "description":"Read dated LATTIVANE network documentation records",
+  "type":"module",
+  "exports":"./index.mjs",
+  "files":["index.mjs","README.md"],
+  "engines":{"node":">=18"},
+  "homepage":"https://lattivane.com/growth/en.html",
+  "repository":{"type":"git","url":"git+https://github.com/Lattivane/quantum-intelligence.git","directory":"growth/js"}
+}

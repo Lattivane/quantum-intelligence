@@ -1,5 +1,9 @@
 # LATTIVANE
 
+[Try the API](https://lattivane.com/growth/en.html) · [Python & JavaScript](growth/README.md) · [Good first issues](https://github.com/Lattivane/quantum-intelligence/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [Research briefs](https://lattivane.com/growth/feed.xml)
+
+[![BTC documentation stage](https://lattivane.com/growth/badges/BTC.svg)](https://lattivane.com/growth/en-BTC.html)
+
 [15 languages](https://lattivane.com/expansion/en.html) · [Атлас и отчёты](https://lattivane.com/expansion/ru.html) · [Release guide](expansion/README.md) · [RSS](https://lattivane.com/expansion/rss.xml) · [Press kit](https://lattivane.com/expansion/press.zip)
 
 [Network atlas](https://lattivane.com/observatory/en.html) · [Атлас сетей](https://lattivane.com/observatory/ru.html) · [SDK, widgets and community review](observatory/README.md)

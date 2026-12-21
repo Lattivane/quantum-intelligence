@@ -47,3 +47,6 @@ assert.deepEqual(shared.selection('BTC,eip155-2741'),['btc','eip155-2741']);
 for(const text of ['btc,BTC','btc,unknown','','btc,','<img>'])assert.equal(shared.selection(text),null);
 
 execFileSync(process.execPath,['--check',new URL('../review-lab/review.js',import.meta.url).pathname]);
+
+await import('../growth/test.mjs');
+execFileSync(process.execPath,['--check',new URL('../growth/ui.js',import.meta.url).pathname]);

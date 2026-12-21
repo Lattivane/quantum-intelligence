@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lattivane-research-client"
+version = "0.1.0"
+description = "Read dated LATTIVANE network documentation records"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.urls]
+Homepage = "https://lattivane.com/growth/en.html"
+Repository = "https://github.com/Lattivane/quantum-intelligence"
+
+[tool.setuptools]
+py-modules = ["lattivane_client"]
