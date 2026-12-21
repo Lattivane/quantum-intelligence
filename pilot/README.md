@@ -28,3 +28,13 @@ For issue 13, count the latest unambiguous response per independent author. Excl
 ## Build and test
 
 Run `python3 pilot/build.py dist` with the version 72 site export, then `node pilot/test.cjs`. The report uses the dated visibility snapshot. No analytics or form submission service is required.
+
+## Reproduce a team brief
+
+[Exchange example](https://lattivane.com/brief/en#list=BTC,ETH,SOL&role=1) · [Пример для разработчика](https://lattivane.com/brief/ru#list=ADA,NEAR,SOL&role=2)
+
+Select 1–20 public tickers or start from [your watchlist](https://lattivane.com/adoption/en). Choose the team role, copy a link for a colleague, or print to PDF. Only tickers and the role index travel in the URL fragment. Anyone with the link can see that selection. The dated snapshot does not confer certification. The printout retains source URLs.
+
+For a reproducible review, ask a colleague to open the link in a different language and compare network order and original references. Report discrepancies with public examples in [issue 8](https://github.com/Lattivane/quantum-intelligence/issues/8).
+
+After running the original builder, run `python3 pilot/custom.py dist` then `node pilot/custom.test.cjs`. The export must include the adoption watchlist and the visibility snapshot.

@@ -1,0 +1,7 @@
+const parse=require('./custom.js')
+const assert=require('node:assert/strict')
+const allowed=new Set(['BTC','ETH','SOL','UNI-CHAIN',...Array.from({length:25},(_,i)=>'N'+i)])
+assert.deepEqual(parse('#list=btc,ETH,ETH,notreal,UNI-CHAIN&role=2',allowed),{keys:['BTC','ETH','UNI-CHAIN'],role:2})
+assert.deepEqual(parse('#list=%3Cimg%3E&role=999',allowed),{keys:['BTC','ETH','SOL'],role:0})
+assert.equal(parse('#list='+[...allowed].join(','),allowed).keys.length,20)
+console.log('URL parsing passed')
