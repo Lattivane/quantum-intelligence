@@ -10,7 +10,7 @@ Check what blockchain projects have documented about post-quantum migration. Com
 | Scope a team report | [Choose up to 10 networks](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=en&plan=team) · [Для команды](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=ru&plan=team) · Estimated USD 299 |
 | Check a network | [Filter all 100 records](https://lattivane.com/evidence/en) and open the cited sources |
 | Reproduce the counts | [Download the CSV and run the offline check](evidence/2026-12-18/README.md) |
-| Track changes | [Save a monthly baseline](monthly-brief/README.md) |
+| Track changes | [December 2026 report](monthly-brief/2026-12.md) · [Save a monthly baseline](monthly-brief/README.md) |
 | Contribute | [Check one translation](https://github.com/Lattivane/quantum-intelligence/issues/19) or [write a citation test](https://github.com/Lattivane/quantum-intelligence/issues/18) |
 
 Requests are free to submit and carry no purchase obligation. Use the private form for contact details. Keep personal information out of GitHub issues.
