@@ -5,139 +5,139 @@
     {
       "ticker": "A",
       "url": "https://docs.vaulta.com/docs/latest/advanced-topics/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "ACA",
       "url": "https://wiki.acala.network/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "ADA",
       "url": "https://cardano.org/roadmap/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "AKT",
       "url": "https://akash.network/roadmap/aep-97/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "ALGO",
       "url": "https://algorand.co/blog/algorand-post-quantum-cryptography-roadmap",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "ALPH",
       "url": "https://docs.alephium.org/frequently-asked-questions/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "APT",
       "url": "https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-137-post-quantum-aptos-accounts-via-slh-dsa-sha2-128s.md",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "ARB",
       "url": "https://forum.arbitrum.foundation/t/security-council-key-exposure-across-three-chains-draft-for-review/31491",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "ASTR",
       "url": "https://docs.astar.network/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "ATOM",
       "url": "https://forum.cosmos.network/t/the-cosmos-hub-and-post-quantum-readiness/17721",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "AVAX",
       "url": "https://www.avalanche.com/about/blog/avalanche-publishes-working-proof-of-concept-post-quantum-signature-verification",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "AXL",
       "url": "https://github.com/axelarnetwork/arcs",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "BASE",
       "url": "https://www.base.org/blog/post-quantum-roadmap",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "BCH",
       "url": "https://bitcoincashresearch.org/t/chip-2026-06-post-quantum-and-hybrid-signatures/1864",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "BERA",
       "url": "https://docs.berachain.com/build/guides/community/layerzero-oft",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "BLAST",
       "url": "https://github.com/blast-io/blast",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "BNB",
       "url": "https://www.bnbchain.org/en/blog/bnb-chains-next-steps-in-post-quantum-security",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "BNC",
       "url": "https://docs.bifrost.io/faq/what-are-vtokens/mint-redeem-vtoken-without-dapp",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "BOBA",
       "url": "https://docs.boba.network/notices/isthmus-jovian-breaking-changes",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "BTC",
       "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "BTTC",
       "url": "https://doc.bt.io/docs/quickstart",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "CELL",
       "url": "https://cellframe.net/blog/new-feature-in-cellframe-wallet/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
       "ticker": "CELO",
       "url": "https://forum.celo.org/t/quantum-safe-accounts-on-celo-ml-dsa-65-precompile-and-launch-partnership/14432",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excerpt"
     },
     {
@@ -239,7 +239,7 @@
     {
       "ticker": "GLMR",
       "url": "https://docs.moonbeam.network/learn/features/eth-compatibility/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "unconfirmed"
     },
     {
@@ -437,8 +437,8 @@
     {
       "ticker": "SCRT",
       "url": "https://docs.scrt.network/secret-zone/user-journey/",
-      "checked": "2026-12-21",
-      "status": "unconfirmed"
+      "checked": "2026-12-22",
+      "status": "excerpt"
     },
     {
       "ticker": "SEI",
