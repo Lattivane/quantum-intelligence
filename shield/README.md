@@ -29,3 +29,9 @@ A marker means that a city appears in a device advisory. It does not establish a
 ## Moderated pilot
 
 Use two public, non-sensitive notices. Assign each participant one version on the same device, then ask them to answer the three questions. Check the counts before handing the device to the next participant. Export before leaving or changing languages. The CSV contains version, session count and error counts for source, recovery words and release status. No notice text or participant identifiers are exported. Sessions need not represent unique people. Small samples are not proof of effectiveness.
+
+## Compare devices offline
+
+Use the Teams tab or run `node shield/report.js phone.csv laptop.csv > summary.csv` with Node 18+. Use one final counts export per device for the same notices in the same order. Include only disjoint sessions. The files have no identifiers, so overlap and changes in wording cannot be detected.
+
+For each question, the report divides total errors by total sessions for each version. A rate of 30% for A and 25% for B gives −5 percentage points (B minus A). Missing rates stay blank in CSV. Keep the original counts for future comparisons.
