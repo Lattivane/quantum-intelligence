@@ -6,10 +6,14 @@ Check what blockchain projects have documented about post-quantum migration. Com
 
 | I want to | Start here |
 | --- | --- |
+| Request a private brief | [BTC, ETH and SOL](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=en&plan=brief&list=BTC,ETH,SOL) · [На русском](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=ru&plan=brief&list=BTC,ETH,SOL) · Edit the selection before sending. Up to 3 networks, estimated USD 49 |
+| Scope a team report | [Choose up to 10 networks](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=en&plan=team) · [Для команды](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=ru&plan=team) · Estimated USD 299 |
 | Check a network | [Filter all 100 records](https://lattivane.com/evidence/en) and open the cited sources |
 | Reproduce the counts | [Download the CSV and run the offline check](evidence/2026-12-18/README.md) |
 | Track changes | [Save a monthly baseline](monthly-brief/README.md) |
 | Contribute | [Check one translation](https://github.com/Lattivane/quantum-intelligence/issues/19) or [write a citation test](https://github.com/Lattivane/quantum-intelligence/issues/18) |
+
+Requests are free to submit and carry no purchase obligation. Use the private form for contact details. Keep personal information out of GitHub issues.
 
 [![Documentation snapshot on 18 December 2026. 47 unclassified, 41 proposals, 6 in testing, 5 optional on mainnet and 1 default on mainnet.](https://lattivane.com/evidence/chart-en.png)](https://lattivane.com/evidence/en)
 
