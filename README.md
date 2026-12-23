@@ -6,6 +6,7 @@ Check what blockchain projects have documented about post-quantum migration. Com
 
 | I want to | Start here |
 | --- | --- |
+| Compare a post-quantum claim | [Quantum Verify](https://lattivane.com/verify/) · [На русском](https://lattivane.com/verify/ru.html) · [Evidence cards, local alerts, enterprise API and pilot](verify/README.md) |
 | Check wallet messages | [Quantum Shield](https://lattivane.com/shield/?lang=en) · [На русском](https://lattivane.com/shield/?lang=ru) · [Local rules, team drill and JSON feed](shield/README.md) |
 | Request a private brief | [BTC, ETH and SOL](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=en&plan=brief&list=BTC,ETH,SOL) · [На русском](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=ru&plan=brief&list=BTC,ETH,SOL) · Edit the selection before sending. Up to 3 networks, estimated USD 49 |
 | Scope a team report | [Choose up to 10 networks](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=en&plan=team) · [Для команды](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=ru&plan=team) · Estimated USD 299 |
