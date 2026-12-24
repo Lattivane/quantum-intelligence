@@ -35,3 +35,19 @@ The industry [joint statement of 14 December 2026](https://trustwallet.com/blog/
 
 [Commercial research options](https://lattivane-reports.neatbadge515.chatgpt.site/#lang=en) are indicative research requests, not checkout. No subscriptions or payments are enabled by Partner Studio.
 
+## Repeatable pilot reviews
+
+Four example scopes (bank, exchange, wallet, infrastructure) prefill two network records and a separate supplier disclosure. These are fictional research scenarios, not actual partners or endorsements. The three `network`, `network1`, `network2` URL parameters select at most three distinct tickers; no artifact claims are included in a shared link.
+
+Export a brief using **Download JSON**. Later, select that file under **Review a previous pilot**. The browser compares the saved, unverified file to the current published dataset, listing network stage or source-list differences and independent supplier disclosure field differences. A missing current record is not a stage-zero finding. A saved file claiming a newer date is flagged. The old checklist is still only self-report; no status, assurance, or scientific conclusion is inferred from a difference. The upload control reads the file locally (256 KB limit); it does not transmit it. Download a separate comparison JSON if desired.
+
+The comparison module is also dependency-free:
+
+```js
+const followup = require('./followup.js');
+const prior = followup.parse(require('node:fs').readFileSync('./prior-pilot.json', 'utf8'));
+const result = followup.compare(prior, net, vendors);
+console.log(result);
+```
+
+Run both offline checks using `node --test core.test.cjs followup.test.cjs`. Only the current published datasets are used for current values. Always reopen primary sources before treating a reported difference as actual evidence of change.
