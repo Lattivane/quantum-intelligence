@@ -6,6 +6,7 @@ Check what blockchain projects have documented about post-quantum migration. Com
 
 | I want to | Start here |
 | --- | --- |
+| Verify dataset consistency | [Evidence Integrity Desk](https://lattivane.com/integration/) · [На русском](https://lattivane.com/integration/ru.html) · [Node CLI and offline tests](integration/README.md) |
 | Plan a corporate pilot | [Partner Studio](https://lattivane.com/partner-studio/) · [На русском](https://lattivane.com/partner-studio/ru.html) · [Free offline developer guide](partner-studio/README.md) |
 | Compare a post-quantum claim | [Quantum Verify](https://lattivane.com/verify/) · [На русском](https://lattivane.com/verify/ru.html) · [Evidence cards, local alerts, enterprise API and pilot](verify/README.md) |
 | Check wallet messages | [Quantum Shield](https://lattivane.com/shield/?lang=en) · [На русском](https://lattivane.com/shield/?lang=ru) · [Local rules, team drill and JSON feed](shield/README.md) |

@@ -1,0 +1,1087 @@
+{
+  "schema": 1,
+  "snapshot": {
+    "reviewed": "2026-12-18",
+    "file": "2026-12-18.csv",
+    "total": 100,
+    "classified": 53,
+    "mainnet": 6,
+    "percent": 11.3
+  },
+  "networks": [
+    {
+      "ticker": "A",
+      "network": "Vaulta",
+      "stage": null,
+      "sources": [
+        "https://docs.vaulta.com/docs/latest/advanced-topics/",
+        "https://docs.vaulta.com/"
+      ],
+      "question": "Which algorithms can authorize a multisig action?"
+    },
+    {
+      "ticker": "ACA",
+      "network": "Acala",
+      "stage": null,
+      "sources": [
+        "https://wiki.acala.network/",
+        "https://developer.acala.network/"
+      ],
+      "question": "Compare EVM+ and native extrinsics."
+    },
+    {
+      "ticker": "ADA",
+      "network": "Cardano",
+      "stage": 1,
+      "sources": [
+        "https://cardano.org/roadmap/",
+        "https://docs.cardano.org/about-cardano/evolution/upgrades/valentine"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "AKT",
+      "network": "Akash",
+      "stage": 1,
+      "sources": [
+        "https://akash.network/roadmap/aep-97/",
+        "https://akash.network/docs/developers/akt/queries-and-transactions/",
+        "https://akash.network/docs/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "ALGO",
+      "network": "Algorand",
+      "stage": 3,
+      "sources": [
+        "https://algorand.co/blog/algorand-post-quantum-cryptography-roadmap",
+        "https://algorand.co/blog/pq-matters-december-2026",
+        "https://specs.algorand.co/crypto/crypto-falcon"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "ALPH",
+      "network": "Alephium",
+      "stage": null,
+      "sources": [
+        "https://docs.alephium.org/frequently-asked-questions/",
+        "https://docs.alephium.org/wallet/Basic%20functions/"
+      ],
+      "question": "Separate address generation from spend verification."
+    },
+    {
+      "ticker": "APT",
+      "network": "Aptos",
+      "stage": 2,
+      "sources": [
+        "https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-137-post-quantum-aptos-accounts-via-slh-dsa-sha2-128s.md",
+        "https://aptos.dev/network/blockchain/accounts",
+        "https://balance0014.github.io/post-quantum-blockchains/changes/2026-12-16/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "ARB",
+      "network": "Arbitrum One",
+      "stage": null,
+      "sources": [
+        "https://forum.arbitrum.foundation/t/security-council-key-exposure-across-three-chains-draft-for-review/31491",
+        "https://docs.arbitrum.io/stylus/gentle-introduction",
+        "https://docs.arbitrum.io/chain-info"
+      ],
+      "question": "Distinguish council keys from user accounts."
+    },
+    {
+      "ticker": "ASTR",
+      "network": "Astar",
+      "stage": null,
+      "sources": [
+        "https://docs.astar.network/docs/build/wasm/chainide-for-astar-wasm/setup/",
+        "https://docs.astar.network/"
+      ],
+      "question": "Find current EVM and WASM verification rules."
+    },
+    {
+      "ticker": "ATOM",
+      "network": "Cosmos Hub",
+      "stage": 1,
+      "sources": [
+        "https://forum.cosmos.network/t/the-cosmos-hub-and-post-quantum-readiness/17721",
+        "https://github.com/cosmos/gaia/releases",
+        "https://github.com/cosmos/cosmos-sdk/blob/main/proto/cosmos/crypto/secp256k1/keys.proto"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "AVAX",
+      "network": "Avalanche",
+      "stage": 1,
+      "sources": [
+        "https://www.avalanche.com/about/blog/avalanche-publishes-working-proof-of-concept-post-quantum-signature-verification",
+        "https://academy.avax.network/docs/rpcs/p-chain/txn-format",
+        "https://docs.avax.network/docs/rpcs/c-chain/txn-format"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "AXL",
+      "network": "Axelar",
+      "stage": null,
+      "sources": [
+        "https://github.com/axelarnetwork/arcs",
+        "https://github.com/axelarnetwork/audits",
+        "https://docs.axelar.dev/infrastructure"
+      ],
+      "question": "Identify an adopted ARC covering user signatures."
+    },
+    {
+      "ticker": "BASE",
+      "network": "Base",
+      "stage": 1,
+      "sources": [
+        "https://www.base.org/blog/post-quantum-roadmap",
+        "https://docs.base.org/base-chain/api-reference/ethereum-json-rpc-api/eth_getTransactionCount",
+        "https://docs.base.org/base-chain/api-reference/ethereum-json-rpc-api/eth_chainId"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "BCH",
+      "network": "Bitcoin Cash",
+      "stage": 1,
+      "sources": [
+        "https://bitcoincashresearch.org/t/chip-2026-06-post-quantum-and-hybrid-signatures/1864",
+        "https://documentation.cash/protocol/blockchain/cryptography/signatures",
+        "https://reference.cash/protocol/blockchain/transaction/transaction-signing"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "BERA",
+      "network": "Berachain",
+      "stage": null,
+      "sources": [
+        "https://docs.berachain.com/build/guides/community/layerzero-oft",
+        "https://github.com/berachain/docs"
+      ],
+      "question": "Check native verification independently of Solidity tooling."
+    },
+    {
+      "ticker": "BLAST",
+      "network": "Blast",
+      "stage": null,
+      "sources": [
+        "https://github.com/blast-io/blast"
+      ],
+      "question": "Compare deployed client rules with upstream OP Stack."
+    },
+    {
+      "ticker": "BNB",
+      "network": "BNB Smart Chain",
+      "stage": 1,
+      "sources": [
+        "https://www.bnbchain.org/en/blog/bnb-chains-next-steps-in-post-quantum-security",
+        "https://docs.bnbchain.org/bnb-smart-chain/developers/quick-guide/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "BNC",
+      "network": "Bifrost (Polkadot ecosystem)",
+      "stage": null,
+      "sources": [
+        "https://docs.bifrost.io/faq/what-are-vtokens/mint-redeem-vtoken-without-dapp",
+        "https://docs.bifrost.io/"
+      ],
+      "question": "Identify the signature type for the mint extrinsic."
+    },
+    {
+      "ticker": "BOBA",
+      "network": "Boba Network",
+      "stage": null,
+      "sources": [
+        "https://docs.boba.network/notices/isthmus-jovian-breaking-changes",
+        "https://docs.boba.network/"
+      ],
+      "question": "Check which transaction types the migrated client accepts."
+    },
+    {
+      "ticker": "BTC",
+      "network": "Bitcoin",
+      "stage": 1,
+      "sources": [
+        "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+        "https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "BTTC",
+      "network": "BitTorrent Chain",
+      "stage": null,
+      "sources": [
+        "https://doc.bt.io/docs/quickstart",
+        "https://doc.bt.io/"
+      ],
+      "question": "Locate active sender recovery code."
+    },
+    {
+      "ticker": "CELL",
+      "network": "Cellframe",
+      "stage": 3,
+      "sources": [
+        "https://cellframe.net/blog/new-feature-in-cellframe-wallet/",
+        "https://github.com/demlabs-cellframe/cellframe-sdk",
+        "https://quantumalliance.foundation/registry/blockchains/cellframe/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "CELO",
+      "network": "Celo",
+      "stage": 1,
+      "sources": [
+        "https://forum.celo.org/t/quantum-safe-accounts-on-celo-ml-dsa-65-precompile-and-launch-partnership/14432",
+        "https://github.com/celo-org/charts/blob/main/charts/op-node/README.md",
+        "https://github.com/celo-org/docs"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "CHZ",
+      "network": "Chiliz Chain",
+      "stage": null,
+      "sources": [
+        "https://docs.chiliz.com/develop/developers-faq",
+        "https://docs.chiliz.com/"
+      ],
+      "question": "Compare signature validation with the BSC base version."
+    },
+    {
+      "ticker": "CKB",
+      "network": "Nervos CKB",
+      "stage": 3,
+      "sources": [
+        "https://docs.nervos.org/docs/ckb-features/native-quantum-resistance",
+        "https://docs.nervos.org/docs/getting-started/ckb-networks"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "CORE",
+      "network": "Core",
+      "stage": null,
+      "sources": [
+        "https://docs.coredao.org/",
+        "https://docs.coredao.org/docs/learn/core-concepts/overview"
+      ],
+      "question": "Find an active client release and signed transaction format."
+    },
+    {
+      "ticker": "CRO",
+      "network": "Cronos EVM",
+      "stage": null,
+      "sources": [
+        "https://blog.cronos.com/p/whats-coming-on-cronos-network-v19",
+        "https://github.com/crypto-org-chain/cronos/pull/2263",
+        "https://cronos.com/?r=zUSwx",
+        "https://cronos.com/network/"
+      ],
+      "question": "Separate Cosmos account keys from EVM authorization."
+    },
+    {
+      "ticker": "DASH",
+      "network": "Dash",
+      "stage": 1,
+      "sources": [
+        "https://www.dash.org/blog/dash-post-quantum-cryptography/",
+        "https://docs.dash.org/en/stable/docs/core/dips/dip-0006/bls_signature_scheme.html",
+        "https://docs.dash.org/en/stable/docs/core/guide/transactions.html"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "DCR",
+      "network": "Decred",
+      "stage": null,
+      "sources": [
+        "https://docs.decred.org/research/elliptic-curve-signature-algorithms/",
+        "https://docs.decred.org/glossary/"
+      ],
+      "question": "Check which alternative signature IDs are active."
+    },
+    {
+      "ticker": "DGB",
+      "network": "DigiByte",
+      "stage": null,
+      "sources": [
+        "https://github.com/digibyte/digibyte"
+      ],
+      "question": "Trace current script checks in the maintained repository."
+    },
+    {
+      "ticker": "DOGE",
+      "network": "Dogecoin",
+      "stage": 1,
+      "sources": [
+        "https://github.com/dogecoinfoundation/libdogecoin/blob/0.1.5-dev/doc/spec/bip-post-quantum-signature-commitments.mediawiki",
+        "https://github.com/dogecoin/dogecoin/blob/master/src/pubkey.h",
+        "https://github.com/dogecoin/dogecoin/blob/master/src/secp256k1/README.md"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "DOT",
+      "network": "Polkadot",
+      "stage": 1,
+      "sources": [
+        "https://forum.polkadot.network/t/our-post-quantum-and-ai-resilience-transition-after-the-advances-in-nov-2026/19829",
+        "https://developers.polkadot.com/chain-interactions/accounts/create-account/",
+        "https://docs.polkadot.com/develop/toolkit/api-libraries/polkadart/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "EGLD",
+      "network": "MultiversX",
+      "stage": 1,
+      "sources": [
+        "https://multiversx.com/quantum-proof",
+        "https://docs.multiversx.com/developers/signing-transactions/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "ERG",
+      "network": "Ergo",
+      "stage": null,
+      "sources": [
+        "https://ergoforum.org/t/post-quantum-readiness-on-ergo-measured-exposure-a-no-fork-hash-based-spend-and-what-it-costs/5369",
+        "https://docs.ergoplatform.com/fud-faq/",
+        "https://docs.ergoplatform.com/crypto/",
+        "https://www.ergoblockchain.org/docs/introduction/faq"
+      ],
+      "question": "Verify mainnet script costs and wallet support."
+    },
+    {
+      "ticker": "ETC",
+      "network": "Ethereum Classic",
+      "stage": 1,
+      "sources": [
+        "https://github.com/ethereumclassic/ECIPs/pull/592",
+        "https://github.com/ethereumclassic/ECIPs/pull/557",
+        "https://docs.ethereumclassic.org/docs/doc1",
+        "https://www.ethereumclassic.org/faqs/researchers/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "ETH",
+      "network": "Ethereum",
+      "stage": 2,
+      "sources": [
+        "https://ethereum.org/roadmap/security/quantum-resistance/",
+        "https://pq.ethereum.org/plan/",
+        "https://pq.ethereum.org/transition/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "FIL",
+      "network": "Filecoin",
+      "stage": 1,
+      "sources": [
+        "https://filecoin.io/blog/filecoins-plan-for-quantum-safety",
+        "https://docs.filecoin.io/reference/exchanges/exchange-integration"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "FLOW",
+      "network": "Flow",
+      "stage": null,
+      "sources": [
+        "https://www.flow.com/post/what-makes-flow-different-a-safe-resource-oriented-approach-to-digital-assets",
+        "https://developers.flow.com/build/tools/clients/flow-go-sdk",
+        "https://developers.flow.com/build/cadence/basics/transactions"
+      ],
+      "question": "List enabled algorithms separately from key rotation."
+    },
+    {
+      "ticker": "FUEL",
+      "network": "Fuel Ignition",
+      "stage": null,
+      "sources": [
+        "https://docs.fuel.network/docs/specs/protocol/tx-validity/",
+        "https://docs.fuel.network/docs/specs/fuel-vm/",
+        "https://docs.fuel.network/docs/sway/blockchain-development/hashing_and_cryptography/",
+        "https://docs.fuel.network/docs/node-operator/fuel-ignition/"
+      ],
+      "question": "Distinguish predicates from default signed inputs."
+    },
+    {
+      "ticker": "GLMR",
+      "network": "Moonbeam",
+      "stage": null,
+      "sources": [
+        "https://docs.moonbeam.network/learn/features/eth-compatibility/",
+        "https://docs.moonbeam.network/"
+      ],
+      "question": "Compare native and Ethereum transaction paths."
+    },
+    {
+      "ticker": "GNO",
+      "network": "Gnosis Chain",
+      "stage": null,
+      "sources": [
+        "https://forum.gnosis.io/t/should-gnosisdao-prepare-its-safes-and-infrastructure-for-post-quantum-keys-before-hegota/12894",
+        "https://www.gnosis.io/blog/building-one-ethereum-at-gnosis-chain",
+        "https://docs.gnosis.io/developers",
+        "https://docs.gnosis.io/about/"
+      ],
+      "question": "Check Safe owner migration independently of EOA changes."
+    },
+    {
+      "ticker": "HASH",
+      "network": "Provenance Blockchain",
+      "stage": 1,
+      "sources": [
+        "https://investors.figure.com/node/8441/pdf#page=1",
+        "https://docs.provenance.io/22c23393565480149684e834217e6bf5",
+        "https://developer.provenance.io/docs/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "HBAR",
+      "network": "Hedera",
+      "stage": 1,
+      "sources": [
+        "https://hedera.com/blog/roadmap-to-post-quantum-cryptography-on-hedera/",
+        "https://hashgraph.github.io/hedera-protobufs/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "ICP",
+      "network": "Internet Computer",
+      "stage": 1,
+      "sources": [
+        "https://github.com/dfinity/ic/pull/12460",
+        "https://github.com/dfinity/ic/actions/workflows/ci-kickoff.yml",
+        "https://docs.internetcomputer.org/references/ic-interface-spec/https-interface/",
+        "https://legacy.internetcomputer.org/docs/references/ic-interface-spec"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "INJ",
+      "network": "Injective",
+      "stage": null,
+      "sources": [
+        "https://devnet.docs.injective.dev/learn/basic-concepts/accounts/",
+        "https://docs.injective.network/developers/modules/injective/evm/08_params",
+        "https://docs.injective.network/developers-native/injective/exchange/04_state_transitions"
+      ],
+      "question": "Check enabled key types of the custom account."
+    },
+    {
+      "ticker": "INK",
+      "network": "Ink",
+      "stage": 1,
+      "sources": [
+        "https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains",
+        "https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml",
+        "https://docs.inkonchain.com/faq",
+        "https://docs.inkonchain.com/general/about"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "IOTA",
+      "network": "IOTA",
+      "stage": 1,
+      "sources": [
+        "https://blog.iota.org/iota-looking-ahead-2027/",
+        "https://docs.iota.org/developer/iota-sdk/references/wasm/types/SignatureScheme",
+        "https://docs.iota.org/developer/iota-sdk/references/python/classes/TRANSACTIONS_SIGNATURES"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "IOTX",
+      "network": "IoTeX",
+      "stage": 1,
+      "sources": [
+        "https://docs.iotex.io/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "KAIA",
+      "network": "Kaia",
+      "stage": 1,
+      "sources": [
+        "https://blog.kaia.io/how-kaia-becomes-post-quantum-ready-by-q1-2027/",
+        "https://docs.kaia.io/references/json-rpc/kaia/sign-transaction/",
+        "https://docs.kaia.io/build/get-started/foundation-setup/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "KAS",
+      "network": "Kaspa",
+      "stage": 1,
+      "sources": [
+        "https://github.com/kaspanet/kips/pull/37",
+        "https://github.com/kaspanet/kips/pull/48",
+        "https://kaspanet.github.io/kaspa-python-sdk/2.0.2.rc2/learn/transactions/signing/",
+        "https://github.com/kaspanet/go-secp256k1"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "KAVA",
+      "network": "Kava",
+      "stage": null,
+      "sources": [
+        "https://docs.kava.io/docs/ethereum/overview/",
+        "https://docs.kava.io/docs/using-kava-endpoints/endpoints/"
+      ],
+      "question": "Separate Cosmos SDK and EVM signing modes."
+    },
+    {
+      "ticker": "KSM",
+      "network": "Kusama",
+      "stage": null,
+      "sources": [
+        "https://forum.polkadot.network/t/our-post-quantum-and-ai-resilience-transition-after-the-advances-in-nov-2026/19829",
+        "https://forum.polkadot.network/t/a-proposal-for-a-kusama-future-on-jam-prime/18683",
+        "https://forum.polkadot.network/t/post-quantum-cryptography-roadmap-for-polkadot-and-jam/13232",
+        "https://kusama.network/smart-contracts",
+        "https://kusama.network/"
+      ],
+      "question": "Distinguish consensus key trials from extrinsic signing."
+    },
+    {
+      "ticker": "LINEA",
+      "network": "Linea",
+      "stage": null,
+      "sources": [
+        "https://linea.build/security",
+        "https://docs.linea.build/network"
+      ],
+      "question": "Distinguish proof verification from sender authorization."
+    },
+    {
+      "ticker": "LTC",
+      "network": "Litecoin",
+      "stage": null,
+      "sources": [
+        "https://github.com/litecoin-project/litecoin/issues/1104",
+        "https://github.com/AMA-CSharp-Code/blazecoin-pq-toolkit/tree/v1.1/litecoin",
+        "https://github.com/litecoin-project/litecoin/blob/master/doc/README.md",
+        "https://github.com/tectonic-labs/quantum-tracker-data/blob/main/chains/l1/litecoin.md"
+      ],
+      "question": "Check upstream inclusion and public activation flags."
+    },
+    {
+      "ticker": "METIS",
+      "network": "Metis Andromeda",
+      "stage": null,
+      "sources": [
+        "https://www.metis.io/blog/the-metis-post-quantum-hybrid-rollup-goes-live-on-devnet",
+        "https://docs.metis.io/andromeda"
+      ],
+      "question": "Verify the user signing path outside the sequencer."
+    },
+    {
+      "ticker": "MINA",
+      "network": "Mina",
+      "stage": 1,
+      "sources": [
+        "https://minaprotocol.com/blog/mina-post-quantum-security-roadmap",
+        "https://docs.minaprotocol.com/using-mina/how-to-send-and-receive",
+        "https://docs.minaprotocol.com/mina-protocol"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "MNT",
+      "network": "Mantle",
+      "stage": null,
+      "sources": [
+        "https://github.com/mantlenetworkio/documents"
+      ],
+      "question": "Separate threshold operator keys from account validation."
+    },
+    {
+      "ticker": "MODE",
+      "network": "Mode",
+      "stage": null,
+      "sources": [
+        "https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains",
+        "https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml",
+        "https://docs.mode.network/",
+        "https://docs.mode.network/user-guides/using-mode-mainnet"
+      ],
+      "question": "Check chain-specific activation of OP Stack changes."
+    },
+    {
+      "ticker": "NEAR",
+      "network": "NEAR Protocol",
+      "stage": 3,
+      "sources": [
+        "https://www.near.org/blog/near-quantum-safe-roadmap",
+        "https://near-nodes.io/intro/keys"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "NEO",
+      "network": "Neo N3",
+      "stage": null,
+      "sources": [
+        "https://docs.neo.org/docs/n3/foundation/Cryptography/encryption_algorithm.html",
+        "https://github.com/neo-project/neo/issues/4239",
+        "https://github.com/neo-project/neo/blob/master-n3/docs/neo-core.md",
+        "https://neo.org/dev"
+      ],
+      "question": "Inspect enabled verification contracts beyond curve support."
+    },
+    {
+      "ticker": "ONE",
+      "network": "Harmony",
+      "stage": null,
+      "sources": [
+        "https://docs.harmony.one/home/developers/getting-started",
+        "https://docs.harmony.one/home/general/introduction/what-is-harmony"
+      ],
+      "question": "Separate staking signatures and user transactions."
+    },
+    {
+      "ticker": "OP",
+      "network": "OP Mainnet",
+      "stage": 1,
+      "sources": [
+        "https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains",
+        "https://optimism.io/blog/a-post-quantum-roadmap-for-the-superchain",
+        "https://docs.optimism.io/rust/kona/intro/why",
+        "https://optimism.io/blog/what-is-op-mainnet"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "OSMO",
+      "network": "Osmosis",
+      "stage": null,
+      "sources": [
+        "https://github.com/cosmos/chain-registry/blob/master/osmosis/chain.json",
+        "https://github.com/cosmos/cosmos-sdk/blob/main/UPGRADING.md",
+        "https://github.com/osmosis-labs/osmosis/releases",
+        "https://docs.osmosis.zone/overview/educate/getting-started/",
+        "https://docs.osmosis.zone/learn/get-started/"
+      ],
+      "question": "Inspect account key registration in the Osmosis SDK fork."
+    },
+    {
+      "ticker": "POL",
+      "network": "Polygon PoS",
+      "stage": 1,
+      "sources": [
+        "https://www.polygon.technology/blog/polygon-post-quantum-readiness",
+        "https://github.com/0xPolygon/bor",
+        "https://docs.polygon.technology/pos/how-to/full-node/full-node-ansible"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "QAN",
+      "network": "QANplatform",
+      "stage": 2,
+      "sources": [
+        "https://docs.qanplatform.com/testnet/what-is-the-qan-testnet"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "QRL",
+      "network": "Quantum Resistant Ledger",
+      "stage": 4,
+      "sources": [
+        "https://docs.theqrl.org/use/wallet/overview/",
+        "https://docs.theqrl.org/build/fundamentals/ots-keys/",
+        "https://github.com/theQRL/QRL/blob/master/README.md"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "RBTC",
+      "network": "Rootstock",
+      "stage": 1,
+      "sources": [
+        "https://rootstock.io/post-quantum-roadmap/",
+        "https://dev.rootstock.io/developers/requirements/",
+        "https://dev.rootstock.io/concepts/account-based-addresses/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "RON",
+      "network": "Ronin",
+      "stage": null,
+      "sources": [
+        "https://docs.roninchain.com/blog",
+        "https://docs.roninchain.com/developers"
+      ],
+      "question": "Compare legacy Ronin and rollup account rules."
+    },
+    {
+      "ticker": "ROSE",
+      "network": "Oasis Network",
+      "stage": null,
+      "sources": [
+        "https://docs.oasis.io/general/manage-tokens/",
+        "https://docs.oasis.io/general/oasis-network/"
+      ],
+      "question": "Separate consensus accounts and EVM ParaTimes."
+    },
+    {
+      "ticker": "RVN",
+      "network": "Ravencoin",
+      "stage": 1,
+      "sources": [
+        "https://github.com/RavenProject/Ravencoin/issues/1280",
+        "https://github.com/RavenProject/Ravencoin"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "S",
+      "network": "Sonic",
+      "stage": 1,
+      "sources": [
+        "https://www.soniclabs.com/blog/sonics-post-quantum-roadmap-what-changes-and-when/",
+        "https://docs.soniclabs.com/technology/evm-compatibility",
+        "https://docs.soniclabs.com/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "SCR",
+      "network": "Scroll",
+      "stage": null,
+      "sources": [
+        "https://docs.scroll.io/en/developers/",
+        "https://docs.scroll.io/en/technology/chain/rollup/"
+      ],
+      "question": "Identify wallet verification outside the zk proof."
+    },
+    {
+      "ticker": "SCRT",
+      "network": "Secret Network",
+      "stage": null,
+      "sources": [
+        "https://docs.scrt.network/secret-zone/user-journey/",
+        "https://docs.scrt.network/operators/register/"
+      ],
+      "question": "Compare public and Secret Money signing paths."
+    },
+    {
+      "ticker": "SEI",
+      "network": "Sei",
+      "stage": 1,
+      "sources": [
+        "https://blog.sei.io/keeping-the-sei-network-safe-from-quantum-computers/",
+        "https://github.com/sei-protocol/sips/blob/main/sips/sip-5.md",
+        "https://docs.sei.io/evm/precompiles/cosmwasm-precompiles/addr",
+        "https://docs.sei.io/evm/sei-global-wallet"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "SOL",
+      "network": "Solana",
+      "stage": 2,
+      "sources": [
+        "https://solana.com/news/post-quantum-update-december-14",
+        "https://solana.com/news/solana-is-going-post-quantum",
+        "https://solana.com/news/announcing-solanas-post-quantum-working-group"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "SONEIUM",
+      "network": "Soneium",
+      "stage": 1,
+      "sources": [
+        "https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains",
+        "https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml",
+        "https://docs.soneium.org/docs/users/faq",
+        "https://docs.soneium.org/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "STRK",
+      "network": "Starknet",
+      "stage": 2,
+      "sources": [
+        "https://community.starknet.io/t/moving-existing-starknet-accounts-to-post-quantum-signatures-without-changing-address/116448",
+        "https://docs.starknet.io/build/starknet-by-example",
+        "https://www.starknet.io/developers/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "STX",
+      "network": "Stacks",
+      "stage": 1,
+      "sources": [
+        "https://www.stacks.co/blog/next-on-the-stacks-pq-roadmap-protected-block-production-and-assets-by-april-2027",
+        "https://docs.stacks.co/more-guides/onboarding/signing-with-turnkey",
+        "https://docs.stacks.co/learn/transactions/how-transactions-work"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "SUI",
+      "network": "Sui",
+      "stage": 3,
+      "sources": [
+        "https://www.sui.io/blog/post-quantum-signatures-mainnet",
+        "https://docs.sui.io/develop/cryptography/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "TAIKO",
+      "network": "Taiko",
+      "stage": null,
+      "sources": [
+        "https://github.com/taikoxyz"
+      ],
+      "question": "Check which L2 transaction envelopes are active."
+    },
+    {
+      "ticker": "TIA",
+      "network": "Celestia",
+      "stage": 1,
+      "sources": [
+        "https://blog.celestia.org/celestias-transition-to-post-quantum-cryptography/",
+        "https://docs.celestia.org/learn/TIA/staking-governance-supply/?view=full",
+        "https://docs.celestia.org/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "TLOS",
+      "network": "Telos EVM",
+      "stage": null,
+      "sources": [
+        "https://telos.net/posts/telos-zero-quantum-testnet",
+        "https://docs.telos.net/evm/about/evm-compatibility/",
+        "https://docs.telos.net/overview/what-is-telos/evm/"
+      ],
+      "question": "Find direct Telos EVM evidence beyond Zero testnet."
+    },
+    {
+      "ticker": "TON",
+      "network": "TON",
+      "stage": null,
+      "sources": [
+        "https://github.com/ton-blockchain/docs/blob/main/content/contracts/techniques/signing.mdx",
+        "https://docs.ton.org/contracts/standard/wallets/mnemonics"
+      ],
+      "question": "Compare standard and highload wallet contract versions."
+    },
+    {
+      "ticker": "TRX",
+      "network": "TRON",
+      "stage": 1,
+      "sources": [
+        "https://github.com/tronprotocol/tips/issues/899",
+        "https://github.com/tron-nile-testnet/nile-testnet/releases",
+        "https://developers.tron.network/docs/transaction-signature-validation"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "UNI-CHAIN",
+      "network": "Unichain",
+      "stage": 1,
+      "sources": [
+        "https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains",
+        "https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml",
+        "https://developers.uniswap.org/docs/unichain/getting-started/set-up-a-node",
+        "https://developers.uniswap.org/docs/unichain"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "VET",
+      "network": "VeChainThor",
+      "stage": null,
+      "sources": [
+        "https://docs.vechain.org/developer-resources/sdks-and-providers/sdk/transactions",
+        "https://vechain.org/vechain-roadmap-2026-agentic-foundations-for-tomorrow-beyond",
+        "https://docs.vechain.org/developer-resources/how-to-build-on-vechain/read-data/read-transactions",
+        "https://docs.vechain.org/core-concepts/transactions/transaction-model"
+      ],
+      "question": "Check signature rules for delegated fee transactions."
+    },
+    {
+      "ticker": "WAVES",
+      "network": "Waves",
+      "stage": null,
+      "sources": [
+        "https://docs.waves.tech/en/blockchain/waves-protocol/cryptographic-practical-details",
+        "https://docs.waves.tech/en/blockchain/transaction/transaction-proof"
+      ],
+      "question": "Distinguish scripted and ordinary accounts."
+    },
+    {
+      "ticker": "WAXP",
+      "network": "WAX",
+      "stage": null,
+      "sources": [
+        "https://docs.wax.io/learn/getting-started/anchor/",
+        "https://docs.wax.io/learn/about-wax/what-is-wax.html"
+      ],
+      "question": "Identify accepted key prefixes in the deployed client."
+    },
+    {
+      "ticker": "WORLD",
+      "network": "World Chain",
+      "stage": null,
+      "sources": [
+        "https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains",
+        "https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml",
+        "https://github.com/worldcoin/world-chain/blob/main/README.md",
+        "https://world.org/world-chain"
+      ],
+      "question": "Check wallet-specific deployment beyond OP Stack plans."
+    },
+    {
+      "ticker": "XDC",
+      "network": "XDC Network",
+      "stage": 1,
+      "sources": [
+        "https://xdc.network/labs/quantum-faq/",
+        "https://docs.xdc.network/xdcchain/introduction/",
+        "https://docs.xdc.network/smartcontract/xdcstats/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "XLM",
+      "network": "Stellar",
+      "stage": 1,
+      "sources": [
+        "https://stellar.org/blog/foundation-news/stellars-quantum-preparedness-update",
+        "https://developers.stellar.org/docs/learn/fundamentals/contract-development/contract-interactions/tests"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "XMR",
+      "network": "Monero",
+      "stage": 1,
+      "sources": [
+        "https://github.com/monero-project/research-lab/issues/172",
+        "https://web.getmonero.org/resources/moneropedia/ringsignatures.html"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "XNO",
+      "network": "Nano",
+      "stage": null,
+      "sources": [
+        "https://docs.nano.org/integration-guides/the-basics/",
+        "https://github.com/nanocurrency/nano-node/issues/2027",
+        "https://github.com/nanocurrency/roadmap",
+        "https://docs.nano.org/protocol-design/signing-hashing-and-key-derivation/",
+        "https://docs.nano.org/protocol-design/blocks/"
+      ],
+      "question": "Confirm the verifier used for signed state blocks."
+    },
+    {
+      "ticker": "XRP",
+      "network": "XRP Ledger",
+      "stage": 1,
+      "sources": [
+        "https://ripple.com/insights/post-quantum-readiness-on-the-xrp-ledger/",
+        "https://xrpl.org/docs/concepts/accounts/cryptographic-keys"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "XTZ",
+      "network": "Tezos",
+      "stage": 2,
+      "sources": [
+        "https://tezos.com/press/2026/tezos-evolves-for-the-post-quantum-era/",
+        "https://docs.tezos.com/architecture/governance/amendment-history",
+        "https://docs.tezos.com/architecture/accounts"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "XYM",
+      "network": "Symbol",
+      "stage": null,
+      "sources": [
+        "https://docs.symbol.dev/concepts/cryptography.html",
+        "https://docs.symbol.dev/concepts/transfer-transaction.html"
+      ],
+      "question": "Check active transaction versions and signing rules."
+    },
+    {
+      "ticker": "ZEC",
+      "network": "Zcash",
+      "stage": 1,
+      "sources": [
+        "https://zips.z.cash/zip-0273",
+        "https://zips.z.cash/protocol/nu7-dark.pdf",
+        "https://balance0014.github.io/post-quantum-blockchains/changes/2026-12-16/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "ZIL",
+      "network": "Zilliqa",
+      "stage": 1,
+      "sources": [
+        "https://gov.zilliqa.com/t/introduction-of-post-quantum-digital-signatures-via-pluggable-cryptography/1989",
+        "https://dev.zilliqa.com/zilliqa2/sdk/",
+        "https://www.zilliqa.com/"
+      ],
+      "question": null
+    },
+    {
+      "ticker": "ZK",
+      "network": "ZKsync Era",
+      "stage": null,
+      "sources": [
+        "https://docs.zksync.io/zksync-protocol/era-vm/account-abstraction/signature-validation",
+        "https://docs.zksync.io/zksync-protocol/era-vm/account-abstraction",
+        "https://docs.zksync.io/zksync-network/zksync-era"
+      ],
+      "question": "Compare custom validation with default EraVM accounts."
+    },
+    {
+      "ticker": "ZORA",
+      "network": "Zora Network",
+      "stage": null,
+      "sources": [
+        "https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains",
+        "https://github.com/ethereum-optimism/superchain-registry/blob/main/chainList.toml",
+        "https://nft-docs.zora.co/zora-network/intro"
+      ],
+      "question": "Find a Zora release enabling specific account changes."
+    }
+  ]
+}
