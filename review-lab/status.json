@@ -143,97 +143,97 @@
     {
       "ticker": "CHZ",
       "url": "https://docs.chiliz.com/develop/developers-faq",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "CKB",
       "url": "https://docs.nervos.org/docs/ckb-features/native-quantum-resistance",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "CORE",
       "url": "https://docs.coredao.org/docs/learn/core-concepts/overview",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "CRO",
       "url": "https://blog.cronos.com/p/whats-coming-on-cronos-network-v19",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "DASH",
       "url": "https://www.dash.org/blog/dash-post-quantum-cryptography/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "DCR",
       "url": "https://docs.decred.org/research/elliptic-curve-signature-algorithms/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "DGB",
       "url": "https://github.com/digibyte/digibyte",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "DOGE",
       "url": "https://github.com/dogecoinfoundation/libdogecoin/blob/0.1.5-dev/doc/spec/bip-post-quantum-signature-commitments.mediawiki",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "DOT",
       "url": "https://forum.polkadot.network/t/our-post-quantum-and-ai-resilience-transition-after-the-advances-in-nov-2026/19829",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "EGLD",
       "url": "https://multiversx.com/quantum-proof",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "ERG",
       "url": "https://ergoforum.org/t/post-quantum-readiness-on-ergo-measured-exposure-a-no-fork-hash-based-spend-and-what-it-costs/5369",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "ETC",
       "url": "https://github.com/ethereumclassic/ECIPs/pull/557",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "ETH",
       "url": "https://pq.ethereum.org/plan/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "FIL",
       "url": "https://filecoin.io/blog/filecoins-plan-for-quantum-safety",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "FLOW",
       "url": "https://www.flow.com/post/what-makes-flow-different-a-safe-resource-oriented-approach-to-digital-assets",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "FUEL",
       "url": "https://docs.fuel.network/docs/specs/protocol/tx-validity/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
@@ -245,55 +245,55 @@
     {
       "ticker": "GNO",
       "url": "https://forum.gnosis.io/t/should-gnosisdao-prepare-its-safes-and-infrastructure-for-post-quantum-keys-before-hegota/12894",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "HASH",
       "url": "https://docs.provenance.io/22c23393565480149684e834217e6bf5",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "HBAR",
       "url": "https://hedera.com/blog/roadmap-to-post-quantum-cryptography-on-hedera/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "ICP",
       "url": "https://github.com/dfinity/ic/actions/workflows/ci-kickoff.yml",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "INJ",
       "url": "https://devnet.docs.injective.dev/learn/basic-concepts/accounts/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "INK",
       "url": "https://optimism.io/blog/accelerating-the-post-quantum-roadmap-for-op-stack-chains",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "IOTA",
       "url": "https://blog.iota.org/iota-looking-ahead-2027/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "IOTX",
       "url": "https://docs.iotex.io/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
       "ticker": "KAIA",
       "url": "https://blog.kaia.io/how-kaia-becomes-post-quantum-ready-by-q1-2027/",
-      "checked": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "excerpt"
     },
     {
