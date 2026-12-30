@@ -4,6 +4,8 @@ Check what blockchain projects have documented about post-quantum migration. Com
 
 **[Compare Bitcoin, Ethereum and Solana for free](https://lattivane.com/brief/en#list=BTC,ETH,SOL)** · [Сравнить на русском](https://lattivane.com/brief/ru#list=BTC,ETH,SOL)
 
+**[Join the first 10 independent reviewers](pilot/fieldwork.md)** · Choose one reproducible developer task or a free team desk pilot. [На русском](pilot/fieldwork.md#free-team-desk-pilot--пробный-разбор-для-команды) · [Six-network cross-source comparison](pilot/fieldwork.md#six-network-comparison-with-another-public-tracker)
+
 | I want to | Start here |
 | --- | --- |
 | Compare deployment stages | [100 networks](breakthrough/RANKING.md) · [Free JSON API, passport widget and pilot proposals](breakthrough/README.md) |
