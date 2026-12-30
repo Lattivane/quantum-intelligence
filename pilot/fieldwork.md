@@ -54,6 +54,19 @@ The scales are not identical: LATTIVANE uses 0–4 plus unclassified, while the 
 
 These are upstream leads, not an independent validation of the underlying sources or a new assessment. We did not run external code, contact chain nodes, change classifications, or create a new readiness score. Future revisions should cite their own date and keep this comparison reproducible.
 
+## Primary-source follow-up · 31 December 2026
+
+Maintainer desk review of the two candidates D09–D10. The 18 December snapshot and the 30 December cross-source table remain unchanged.
+
+| Candidate | Primary documentation observed | Evidence still needed |
+| --- | --- | --- |
+| Aptos (APT) | [AIP-137](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-137-post-quantum-aptos-accounts-via-slh-dsa-sha2-128s.md) is marked Accepted (file blob `763981fb699893224caeacbaccad975bdf7a84c4`). [Aptos governance proposal 208](https://governance.aptosfoundation.org/proposal/208) records execution on 21 December 2026 and identifies flag 107 for SLH-DSA-SHA2-128s account authorization. This provides dated official documentation of a later activation initiative. | The [version-specific feature resource](https://archive.mainnet.aptoslabs.com/v1/accounts/0x1/resource/0x1::features::Features?ledger_version=8596849777) was not retrievable in this review. Confirm the chain state, scope and an applicable authorization record before making a new deployment assessment. Wallet support and default adoption remain unverified. |
+| Starknet (STRK) | [Starknet.js 11.x account documentation](https://starknet-js.com/docs/guides/account/postQuantum/) describes optional contract-based account signing and identifies classes declared on mainnet and Sepolia. The guide also describes variants with different hashes, gives explicit limitations about audits and standards conformance, and retains the S2morrow class for legacy compatibility. | The [S2morrow class explorer record](https://voyager.online/class/0x37c7626b50ba517835c9556b53bce57cb6633704bb702f8c2f13a44cf151d5) was not retrievable in this review. Verify class declaration date, account deployment and a relevant authorization record. A declared class alone cannot establish network-wide default use or implementation assurance. |
+
+The official governance record and SDK guide were readable on 31 December (Dubai). The two chain-state/explorer links above remain unconfirmed via this review's tools; this is not evidence that they are unavailable to other readers. For D09 or D10, submit a public, read-only reproduction in [pilot issue #6](https://github.com/Lattivane/quantum-intelligence/issues/6), separating the source date from the date checked. No credentials, funds, wallet connection, transaction submission or external code execution are needed. These observations are maintainer work; independent participation is still unconfirmed.
+
+**По-русски:** Aptos документирует исполнение предложения 208 от 21 декабря. Starknet.js описывает опциональные типы аккаунтов с постквантовыми подписями и ограничения реализации. Два источника состояния сети не удалось получить через текущий инструмент. Для новой классификации требуется проверка области применения и дополнительных первичных данных. Исторические оценки и индекс не изменены.
+
 ## Free team desk pilot / Пробный разбор для команды
 
 A team can use the existing public documents to perform a read-only exercise, without sharing its systems or data. The three scopes are suggested starting points, not signed customers:
