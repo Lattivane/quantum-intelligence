@@ -57,7 +57,9 @@ for lang,l in langs.items():
     options=''.join(f'<option value="{k}" {"selected" if k==lang else ""}>{v[1]}</option>' for k,v in langs.items())
     steps=''.join(f'<option value="{i}">{l[i+4]}</option>' for i in range(5))
     desc=f'{l[3]} · 100 / 53 · {l[16]} × 47 · {l[20]} 2026-12-18'
-    meta={'@context':'https://schema.org','@type':'Dataset','name':'LATTIVANE · '+l[2],'description':desc,'url':base+lang+'.html','inLanguage':lang,'dateModified':'2026-12-21','creator':{'@type':'Organization','name':'LATTIVANE'},'distribution':[{'@type':'DataDownload','contentUrl':base+'records.'+ext,'encodingFormat':mime} for ext,mime in [('csv','text/csv'),('json','application/json')]]}
+    dataset_desc=f'{l[2]} · {desc} · {l[21]}'
+    assert 50<=len(dataset_desc)<=5000, (lang,len(dataset_desc))
+    meta={'@context':'https://schema.org','@type':'Dataset','name':'LATTIVANE · '+l[2],'description':dataset_desc,'url':base+lang+'.html','inLanguage':lang,'dateModified':'2026-12-21','creator':{'@type':'Organization','name':'LATTIVANE'},'distribution':[{'@type':'DataDownload','contentUrl':base+'records.'+ext,'encodingFormat':mime} for ext,mime in [('csv','text/csv'),('json','application/json')]]}
     directory=''.join(f'<a href="{lang}.html?net={r["ticker"]}">{h(r["network"])} · {l[4+(r["stage"] or 0)]}</a>' for r in rows)
     write(lang+'.html',f'''<!doctype html><html lang="{lang}" dir="{'rtl' if lang=='ar' else 'ltr'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{l[2]} · {l[3]} | LATTIVANE</title><meta name="description" content="{desc}"><meta property="og:title" content="{l[2]} · LATTIVANE"><meta property="og:description" content="{desc}">
