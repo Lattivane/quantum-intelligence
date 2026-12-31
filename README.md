@@ -4,6 +4,8 @@ Check what blockchain projects have documented about post-quantum migration. Com
 
 **[Compare Bitcoin, Ethereum and Solana for free](https://lattivane.com/brief/en#list=BTC,ETH,SOL)** · [Сравнить на русском](https://lattivane.com/brief/ru#list=BTC,ETH,SOL)
 
+**[Enterprise migration evidence brief](commercial/enterprise-brief.md)** · For wallet, custody, exchange and infrastructure teams: see a worked evidence-gap example, report scope and private request links.
+
 **[Join the first 10 independent reviewers](pilot/fieldwork.md)** · Choose one reproducible developer task or a free team desk pilot. [На русском](pilot/fieldwork.md#free-team-desk-pilot--пробный-разбор-для-команды) · [Six-network cross-source comparison](pilot/fieldwork.md#six-network-comparison-with-another-public-tracker)
 
 | I want to | Start here |
